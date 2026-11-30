@@ -1,0 +1,369 @@
+{
+  "slug": "custom-fightwear-sku-assortment-guide",
+  "title": "Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ",
+  "seoTitle": "Custom Fightwear SKU Assortment | Lean MMA/BJJ Guide",
+  "builderProduct": "Coordinated Team Kit",
+  "category": "Brand Planning",
+  "description": "Plan a custom fightwear SKU assortment with a lean first architecture for MMA and BJJ teams, academies, private-label brands, and e-commerce sellers.",
+  "answer": "A custom fightwear SKU assortment is a deliberately limited range of combat-sports styles, colorways, sizes, and constructions organized around one buyer need. Many new MMA/BJJ programs can start with one hero short and one coordinated rash guard; add a 2-in-1 short only when built-in coverage is needed. Count size-color variants separately, distinguish training from competition and retail requirements, and sample the highest-risk construction before expanding.",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "author": "TONTON",
+  "hero": {
+    "src": "/assets/process/03-stitching-size-inspection.webp",
+    "alt": "TONTON staff inspecting garment stitching and measurements",
+    "caption": "Existing TONTON production inspection reference: approve the selected sample and written specification before expanding the assortment."
+  },
+  "basis": "Product-architecture planning guidance based on TONTON custom-development and sampling pages and official IBJJF and IMMAF sources, checked November 30, 2026. Variant-count examples are illustrative, not MOQ offers. No product testing or competition approval is implied.",
+  "sections": [
+    {
+      "id": "why-lean",
+      "title": "Why should a first custom fightwear range be lean?",
+      "paragraphs": [
+        "A first collection has more variables than a logo and a garment photo. Every additional style, colorway, size block, liner, sleeve option, label version, and packaging format can add another approval and inventory decision. A lean architecture makes it easier to answer five practical questions:",
+        "A first assortment should prove one or two repeatable product ideas before adding complexity."
+      ],
+      "bullets": [
+        "Who will wear it? Members, athletes, coaches, retail customers, or several groups?",
+        "What will they do in it? Daily training, no-gi grappling, striking, a named competition, or casual gym use?",
+        "Which construction solves that use case? Outer short, close-fitting rash guard, or layered 2-in-1 garment?",
+        "Can the buyer stock the size curve? A broad range is not useful if the quantity is spread too thinly to test fit and demand.",
+        "Can the approved product be reordered? Retain materials, construction, artwork, measurements, labels, and quantity allocation."
+      ]
+    },
+    {
+      "id": "style-versus-sku",
+      "title": "How many styles—and how many actual SKUs—are you planning?",
+      "paragraphs": [
+        "A product role or style is not the same as an inventory SKU. In a stock system, each separately tracked style, colorway, and size combination normally needs its own SKU. One hero short and one coordinated rash guard are two styles, but they can create many sellable variants.",
+        "Illustrative planning arithmetic: two styles × one colorway × five sizes = ten inventory SKUs. A second colorway across both styles doubles that to twenty. Adding a 2-in-1 style in the same five sizes adds five more variants to the original ten. These examples describe variant counts, not recommended size ranges, order quantities, or supplier minimums.",
+        "List quantity against each variant, then total it by style and colorway for the supplier. Do not confuse ten inventory SKUs with ten pieces or assume that different products share one MOQ."
+      ],
+      "table": {
+        "caption": "Illustrative inventory SKU expansion—not an MOQ or size recommendation",
+        "columns": [
+          "Architecture",
+          "Calculation",
+          "Inventory SKUs"
+        ],
+        "rows": [
+          [
+            "Two coordinated styles",
+            "2 styles × 1 colorway × 5 sizes",
+            "10"
+          ],
+          [
+            "Add a second colorway to both",
+            "2 styles × 2 colorways × 5 sizes",
+            "20"
+          ],
+          [
+            "Instead add one 2-in-1 style",
+            "3 styles × 1 colorway × 5 sizes",
+            "15"
+          ]
+        ]
+      },
+      "links": [
+        [
+          "Plan quantity by size",
+          "/resources/custom-fightwear-size-quantity-planning"
+        ]
+      ]
+    },
+    {
+      "id": "first-architecture",
+      "title": "What should a lean custom fightwear SKU assortment include?",
+      "paragraphs": [
+        "Use the following architecture as a decision framework, not as a universal product prescription. For many buyers, the first two rows are enough. Add the specialized 2-in-1 product only if customer research, athlete feedback, or the brand concept depends on an inner compression layer. Do not add a second short silhouette merely because it appears in a supplier catalog.",
+        "TONTON’s official custom pages can be used to brief custom sublimated BJJ and MMA shorts and custom sublimated rash guards. Product-specific materials and construction still need confirmation for the selected style and sample."
+      ],
+      "table": {
+        "caption": "Lean first-range product architecture",
+        "columns": [
+          "First-range role",
+          "Product direction",
+          "Best initial use",
+          "Reason to include it",
+          "Risk to control"
+        ],
+        "rows": [
+          [
+            "Hero style",
+            "Custom MMA or BJJ fight shorts",
+            "Mixed training, team identity, or first retail product",
+            "Broad outer-garment appeal and a clear product story",
+            "Waistband, split, length, fit, event restrictions"
+          ],
+          [
+            "Coordinated top",
+            "Custom BJJ/MMA rash guard",
+            "No-gi classes, grappling, academy identity",
+            "Connects the brand system to a close-fitting garment",
+            "Torso coverage, sleeve/body fit, seams, opacity under stretch"
+          ],
+          [
+            "Specialized add-on",
+            "2-in-1 grappling shorts",
+            "Training where a built-in liner is wanted",
+            "A differentiated layered product",
+            "Liner comfort, heat, fit interaction, competition limitations"
+          ],
+          [
+            "Commercial extension",
+            "Second colorway or size depth",
+            "Validated demand after the first sample/order",
+            "Choice without a new construction",
+            "Inventory fragmentation and reorder complexity"
+          ]
+        ]
+      },
+      "links": [
+        [
+          "Custom sublimated BJJ and MMA shorts",
+          "/customization/sublimated-bjj-mma-shorts"
+        ],
+        [
+          "Custom sublimated rash guards",
+          "/customization/sublimated-rash-guards"
+        ],
+        [
+          "High-split grappling shorts: a specialized reference",
+          "/products/high-split-grappling-shorts"
+        ]
+      ]
+    },
+    {
+      "id": "buyer-model",
+      "title": "How should teams, academies, brands, and sellers choose the first architecture?",
+      "paragraphs": [
+        "Match the assortment to the operating model. Teams should prioritize coordinated identity and a manageable size allocation. Academies should anchor the range in the product used most consistently in class. Private-label brands should launch one clear hero style before adding a materially different construction. E-commerce sellers should choose the product they can explain accurately through measurements, fit notes, care information, and realistic photography. In every case, separate training, competition-oriented, and retail claims."
+      ],
+      "links": [
+        [
+          "Broader gym-line planning guide",
+          "/blog/custom-mma-gym-fightwear-line-planning-guide"
+        ]
+      ]
+    },
+    {
+      "id": "shorts-or-rash-guard",
+      "title": "Should the first product be shorts, a rash guard, or 2-in-1 grappling shorts?",
+      "paragraphs": [
+        "Choose custom MMA or BJJ shorts first when broad training and retail flexibility matter most. Choose a rash guard first when academy identity and no-gi use dominate. Choose 2-in-1 grappling shorts first only when built-in liner coverage is central to the product brief.",
+        "This table is a product-planning tool, not a competition ruling. Rules belong to the relevant organizer, division, and event."
+      ],
+      "table": {
+        "caption": "Choose the first construction by the buyer’s use case",
+        "columns": [
+          "Decision question",
+          "Start with shorts",
+          "Start with a rash guard",
+          "Start with 2-in-1 shorts"
+        ],
+        "rows": [
+          [
+            "Mixed striking and grappling audience?",
+            "Usually a practical starting point",
+            "Add as the coordinated top",
+            "Only if liner demand is clear"
+          ],
+          [
+            "No-gi grappling is primary?",
+            "Compare with the rash guard",
+            "Often a strong identity product",
+            "Useful when built-in coverage is required"
+          ],
+          [
+            "First retail hero product?",
+            "Often easier to position as an outer garment",
+            "Understand close-fit sizing",
+            "More product education is needed"
+          ],
+          [
+            "Named competition?",
+            "Check length, colors, pockets, closures, hardware",
+            "Check coverage and color rules",
+            "Check the complete layered garment"
+          ],
+          [
+            "Small first run?",
+            "Keep construction simple",
+            "Sample fit and stretch carefully",
+            "Confirm liner construction before scaling"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "competition-gate",
+      "title": "How do competition rules affect product architecture?",
+      "paragraphs": [
+        "Treat competition suitability as a separate gate before final artwork and bulk approval. Checked November 30, 2026: the IBJJF uniform page requires body-fitting elastic no-gi shirts with torso coverage to the shorts waistband and specified colors. Men’s shorts have requirements for length, pockets, closures, exposed cords, and potentially hazardous hardware.",
+        "The separately published IBJJF 2027 No-Gi Uniform Photo Guide explains future belt-color and shorts-length requirements. Use the exact guidance applicable to the event date; do not apply the 2027 guide automatically to a 2026 event or turn a guide into a universal product approval.",
+        "For adult amateur MMA, the IMMAF 2026 Adult MMA Competition Rules and Procedures summary lists rash guards and shorts as mandatory equipment and identifies assigned red/blue corner colors, with approved gold kit allowed where the full rules permit. It is a non-controlling summary: the full rules or authorized procedure prevail. A team may therefore need a distinct competition colorway rather than one all-purpose retail design.",
+        "One garment may overlap training, competition-oriented, and retail roles, but the buyer should prove the overlap instead of assuming it."
+      ],
+      "bullets": [
+        "Training product: specify the gym’s normal use and brand identity.",
+        "Competition-oriented product or colorway: specify a named rule set, division, and event date.",
+        "Retail product: document copy, sizing, packaging, and returns."
+      ],
+      "links": [
+        [
+          "IBJJF current uniform requirements",
+          "https://ibjjf.com/uniform"
+        ],
+        [
+          "IBJJF separate 2027 no-gi photo guide",
+          "https://ibjjf.com/rule-changes-2027/no-gi-uniform"
+        ],
+        [
+          "IMMAF 2026 adult rules summary (PDF)",
+          "https://immaf.org/wp-content/uploads/2026/10/ENG_2026_IMMAF_Adult_MMA_Rules_Summary.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "supplier-brief",
+      "title": "What should be in the supplier brief before sampling?",
+      "paragraphs": [
+        "A supplier cannot reliably quote an assortment described only as “a custom fightwear collection.” Send a short product architecture brief containing:",
+        "TONTON states that selected projects start from 10 pieces, offers a free mockup, and gives a 3–7 day sample target after details and usable artwork are confirmed. Confirm the actual MOQ by style, design, colorway, and sample, and use the written project response as the controlling reference. Sourcing, new patterns, and revisions can change timing. TONTON also describes OEM/ODM development support; define which construction, material, artwork, and approval decisions are fixed."
+      ],
+      "bullets": [
+        "Intended buyer and use: team, academy, private label, e-commerce, training, or competition-oriented.",
+        "Product roles: hero short, rash guard, 2-in-1 option, and any future extension.",
+        "Construction: shell or liner, waistband, side opening, sleeves, seams, hems, and closure direction.",
+        "Material direction: hand feel, stretch, opacity, and confirmed component requirements; request the selected material record.",
+        "Artwork system: shared logo hierarchy, colorways, sponsor placement, and product-specific panel maps.",
+        "Size plan: quantity by style, colorway, and size, with a unique inventory code for each tracked variant.",
+        "Labels and packaging: brand, size, care, product code, hangtag, and packing requirements where applicable.",
+        "Sampling gate: measurements, movement, artwork, construction, and revision sign-off.",
+        "Reorder record: approved sample, artwork revision, material record, size chart, tolerances, and packing instructions."
+      ],
+      "links": [
+        [
+          "Custom fightwear sampling and MOQ",
+          "/resources/custom-fightwear-sampling-moq"
+        ],
+        [
+          "Sample approval checklist",
+          "/blog/custom-fightwear-sample-approval-checklist#checklist"
+        ]
+      ]
+    },
+    {
+      "id": "inventory-risk",
+      "title": "How can a lean assortment reduce inventory risk?",
+      "paragraphs": [
+        "Use a staged launch rather than spreading the same budget over many weakly differentiated products. First, sample the highest-risk construction with representative users and record measurements, movement notes, artwork placement, labels, and corrections. Next, launch one or two styles with a focused colorway plan and realistic quantity-by-size breakdown.",
+        "Add colors or products only when demand justifies them. Review which size-color variants sold or were allocated, which remain, and which customers requested but could not obtain. Expand size depth or a validated colorway before adding an unrelated construction. Compare every reorder with the controlled specification and reconfirm MOQ, materials, construction, artwork, packaging, and timing."
+      ]
+    },
+    {
+      "id": "key-takeaways",
+      "title": "Key takeaways",
+      "paragraphs": [],
+      "bullets": [
+        "Build a custom fightwear SKU assortment around use cases, not a long catalog list.",
+        "One hero short plus one coordinated rash guard is a practical first architecture for many buyers; count their size-color variants separately.",
+        "Add 2-in-1 grappling shorts only when the built-in liner is central to customer demand or positioning.",
+        "Separate training, competition-oriented, and retail requirements before sampling.",
+        "Keep size, colorway, material, construction, artwork, labels, packaging, and reorder details in one controlled specification.",
+        "Confirm project-specific MOQ, sample details, and timing in writing."
+      ]
+    },
+    {
+      "id": "build-your-brief",
+      "title": "Build your custom fightwear SKU assortment brief",
+      "paragraphs": [
+        "Ready to reduce first-order complexity? Use the TONTON Project Builder to submit your intended use, product roles, size range, artwork status, target quantity, destination, and sample priorities. Review TONTON’s custom fightwear sampling and MOQ guide before requesting a project response. Build your custom fightwear SKU assortment around an approved product record, not an untested list of options."
+      ],
+      "links": [
+        [
+          "Build your assortment brief with TONTON",
+          "/project-builder?source=blog&reference=custom-fightwear-sku-assortment-guide&product=Coordinated%20Team%20Kit"
+        ],
+        [
+          "Review sampling and MOQ",
+          "/resources/custom-fightwear-sampling-moq"
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "How many fightwear SKUs should a new brand launch first?",
+      "Start with one hero style and, when justified, one complementary style. A common lean architecture is one short plus one rash guard. Count each tracked style-color-size combination as a separate inventory SKU; add a 2-in-1 style only when its liner serves a clearly different need."
+    ],
+    [
+      "Should a BJJ academy start with rash guards or shorts?",
+      "Start with rash guards when no-gi training and close-fit academy identity dominate; start with shorts when the gym needs a more flexible outer garment across mixed training or retail. Sample the product most central to actual use."
+    ],
+    [
+      "Are 2-in-1 grappling shorts automatically competition legal?",
+      "No. Built-in compression is a construction feature, not an approval. Check current rules of the named organizer, including length, color, pockets, closures, hardware, coverage, and underlayer requirements."
+    ],
+    [
+      "How many colorways belong in a lean first assortment?",
+      "Use the fewest colorways that express the brand and support the forecast. One core colorway is easier to sample, stock, explain, and reorder; add another only when the size and demand plan can support it."
+    ],
+    [
+      "What is the most important product to sample first?",
+      "Sample the product with the greatest fit or construction risk. This is often a close-fitting rash guard, a high-split short, or a 2-in-1 short with a liner. Approve measurements, movement, artwork, and construction before grading the range."
+    ],
+    [
+      "Does TONTON offer a universal MOQ and sample timeline?",
+      "No universal commercial term should be assumed. TONTON states that selected projects start from 10 pieces, provides a free mockup, and gives a 3–7 day sample target after details and usable artwork are confirmed. Confirm MOQ by style, design, colorway, and sample, plus the actual project schedule."
+    ],
+    [
+      "Can one artwork system cover a whole fightwear assortment?",
+      "Yes, a shared visual system can coordinate the range, but each garment needs its own panel layout, construction notes, size chart, labels, and sample approval. A rash guard file is not a complete shorts specification."
+    ]
+  ],
+  "related": [
+    "custom-mma-gym-fightwear-line-planning-guide",
+    "custom-fightwear-quality-control-checklist",
+    "private-label-fightwear-brand-capsule-collection"
+  ],
+  "links": [
+    [
+      "Custom sublimated BJJ and MMA shorts",
+      "/customization/sublimated-bjj-mma-shorts"
+    ],
+    [
+      "Custom sublimated rash guards",
+      "/customization/sublimated-rash-guards"
+    ],
+    [
+      "High-split grappling shorts",
+      "/products/high-split-grappling-shorts"
+    ],
+    [
+      "Custom fightwear sampling and MOQ",
+      "/resources/custom-fightwear-sampling-moq"
+    ],
+    [
+      "TONTON Project Builder",
+      "/project-builder"
+    ]
+  ],
+  "sources": [
+    {
+      "label": "IBJJF Uniform Requirements",
+      "url": "https://ibjjf.com/uniform",
+      "note": "Official current no-gi guidance; confirm event applicability. Checked November 30, 2026."
+    },
+    {
+      "label": "IBJJF 2027 No-Gi Uniform Photo Guide",
+      "url": "https://ibjjf.com/rule-changes-2027/no-gi-uniform",
+      "note": "Separate future-facing guidance, not universal approval. Checked November 30, 2026."
+    },
+    {
+      "label": "IMMAF 2026 Adult MMA Rules Summary",
+      "url": "https://immaf.org/wp-content/uploads/2026/10/ENG_2026_IMMAF_Adult_MMA_Rules_Summary.pdf",
+      "note": "Official non-controlling summary; full rules or authorized procedure prevail. Checked November 30, 2026."
+    }
+  ]
+}
