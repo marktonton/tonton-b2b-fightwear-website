@@ -21,6 +21,27 @@
   ],
   "products": [
     {
+      "id": "aero-block-short-sleeve-rash-guard",
+      "categoryId": "sublimated-rash-guards",
+      "name": "Aero-Block Short-Sleeve Mesh Rash Guard",
+      "image": "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-front-v1.webp",
+      "images": [
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-front-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-model-front-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-model-back-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-model-fit-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-underarm-mesh-detail-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-back-crest-detail-v1.webp"
+      ],
+      "description": "Develop custom black-and-white BJJ and MMA rash guards with underarm mesh, raglan sleeves and shaped panels. TONTON private-label sample planning.",
+      "features": [
+        "Black and White Ergonomic Panels",
+        "Underarm Mesh Gussets",
+        "Raglan Short Sleeves",
+        "OEM / ODM Sample Development"
+      ]
+    },
+    {
       "id": "urban-shadow-short-sleeve-rash-guard",
       "categoryId": "sublimated-rash-guards",
       "name": "Urban Shadow Short-Sleeve Rash Guard",
@@ -412,7 +433,7 @@
       "description": "Matte white compression training top with raglan sleeves and flat seams, developed for private-label BJJ, MMA and gym collections.",
       "features": [
         "85% Polyester / 15% Spandex Brief",
-        "220–250 GSM Development Range",
+        "220\u2013250 GSM Development Range",
         "Private Label OEM/ODM",
         "Sample Opacity & Fit Checks"
       ]
@@ -517,7 +538,7 @@
     {
       "id": "custom-logo-shorts",
       "categoryId": "sublimated-bjj-mma-shorts",
-      "name": "Men’s Custom MMA Fight Shorts",
+      "name": "Men\u2019s Custom MMA Fight Shorts",
       "image": "assets/products/grappling-shorts-products/custom-competition-shorts-main-v3.webp",
       "images": [
         "assets/products/grappling-shorts-products/custom-competition-shorts-main-v3.webp",

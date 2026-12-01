@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://www.tontongear.com/products/aero-block-short-sleeve-rash-guard#product",
+      "name": "Aero-Block Short-Sleeve Mesh Rash Guard",
+      "description": "Develop custom black-and-white BJJ and MMA rash guards with underarm mesh, raglan sleeves and shaped panels. TONTON private-label sample planning.",
+      "url": "https://www.tontongear.com/products/aero-block-short-sleeve-rash-guard",
+      "image": [
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-front-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-model-front-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-model-back-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-model-fit-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-underarm-mesh-detail-v1.webp",
+        "https://assets.tontongear.com/assets/products/aero-block-short-sleeve-rash-guard/aero-block-back-crest-detail-v1.webp"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "TONTON"
+      },
+      "manufacturer": {
+        "@id": "https://www.tontongear.com/#organization"
+      },
+      "category": "Custom short-sleeve BJJ and MMA rash guard",
+      "color": "Black / white / grey"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tontongear.com/products/aero-block-short-sleeve-rash-guard#webpage",
+      "url": "https://www.tontongear.com/products/aero-block-short-sleeve-rash-guard",
+      "name": "Aero-Block Short-Sleeve Mesh Rash Guard",
+      "dateModified": "2026-12-01",
+      "mainEntity": {
+        "@id": "https://www.tontongear.com/products/aero-block-short-sleeve-rash-guard#product"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tontongear.com/products/aero-block-short-sleeve-rash-guard#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can the colors, mesh panels and branding be customized?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send your authorized logos, color references and panel requirements. Approve the mesh position, sleeve artwork, chest branding, labels and size grading on a physical sample."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the body and mesh composition and GSM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Final composition, weight, stretch and recovery require confirmation for both fabrics. The example blend and GSM in the supplied brief are not a confirmed specification for this style."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the mesh prove cooling or anti-mat-burn performance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The supplied photographs show mesh inserts. Airflow, moisture management, abrasion resistance and compression performance require agreed sample checks or testing; no numerical result or protective guarantee is stated."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the exact stitch construction and logo method confirmed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The reference shows flat seam lines and chest and back branding. Confirm needle/thread construction, logo application, seam comfort and wash behavior on the selected sample."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Aero-Block approved for competition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the named organizer\u2019s current color, coverage, branding and garment requirements before approving a competition version. A black-and-white colorway alone does not establish approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I request a quote and sample?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send quantity by size, intended use, artwork status, destination and target date through the project builder. Confirm project-specific MOQ, materials, sample costs, timing, labels and packaging in writing."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Products",
+          "item": "https://www.tontongear.com/products"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rash Guards",
+          "item": "https://www.tontongear.com/products/category/rash-guards"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Aero-Block Short-Sleeve Mesh Rash Guard",
+          "item": "https://www.tontongear.com/products/aero-block-short-sleeve-rash-guard"
+        }
+      ]
+    }
+  ]
+}
