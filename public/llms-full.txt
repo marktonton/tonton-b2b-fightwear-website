@@ -35,8 +35,14 @@ THE ARTICLE LIBRARY
 
 Search articles
 
-All articlesBrand PlanningSampling & QualityTeamwear Buying GuideFightwear Buying GuidePrinting & CraftAcademy Buying GuideConstructionMaterialsCost & Procurement
-20 articles
+All articlesSampling & QualityBrand PlanningTeamwear Buying GuideFightwear Buying GuidePrinting & CraftAcademy Buying GuideConstructionMaterialsCost & Procurement
+21 articles
+Sampling & Quality · 10 min read
+
+### Custom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote
+Build a clearer custom fightwear tech pack with 12 fields for MMA shorts, BJJ rash guards, team kits, sampling, MOQ, artwork, and manufacturer quotes.
+2026-12-01Read the guide →
+
 Brand Planning · 9 min read
 
 ### Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ
@@ -163,6 +169,209 @@ FROM READING TO SPECIFYING
 Choose a product reference, collect your priorities, then share artwork, quantities and the size allocation for review.
 
 Build your project brief →Compare product references →
+
+---
+
+Canonical URL: https://www.tontongear.com/blog/custom-fightwear-tech-pack-mma-bjj-design-brief
+Page title: Custom Fightwear Tech Pack: 12-Field MMA & BJJ Brief
+
+Home/Blog/Sampling & QualitySampling & Quality
+
+# Custom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote
+Build a clearer custom fightwear tech pack with 12 fields for MMA shorts, BJJ rash guards, team kits, sampling, MOQ, artwork, and manufacturer quotes.
+By TONTON · Published December 1, 2026 · 10 min read
+IN THIS GUIDE
+What is a custom fightwear tech pack?What should be included in a custom fightwear tech pack?How do you write the construction section for MMA and BJJ products?How should a tech pack handle materials and performance language?Which competition details belong in the brief?What is the difference between a mockup, a sample, and an approved specification?How can teams and private-label brands make the RFQ easier to compare?Key takeawaysSend your custom fightwear tech pack to TONTONBuyer questionsDiscuss your specification →THE SHORT ANSWER
+
+## What buyers need to know
+A custom fightwear tech pack is a structured product brief recording intended use, construction, materials, measurements, artwork, labels, quantity by size and color, sampling, delivery information, and approval criteria. A mockup confirms visual layout; a physical sample and approved specification are needed to review fit, materials, construction, and workmanship before bulk production.
+
+Existing TONTON production inspection reference. A tech pack connects the approved sample to materials, measurements, construction, and artwork records.
+
+## What is a custom fightwear tech pack?
+A custom fightwear tech pack is a written product specification that turns a design idea into a shared manufacturing reference. It should explain not only how the garment looks, but also how it is constructed, who will wear it, how it will be used, how many pieces are needed, and what must be approved before production.
+For MMA and BJJ products, this distinction matters because a single visual may not show the split height, liner length, waistband system, seam construction, pocket treatment, logo placement, label, or size allocation. A manufacturer may be able to create a mockup from a logo and reference image, but a quote and sample review become more reliable when the brief separates appearance from construction.
+TONTON’s Project Builder reflects this type of early information gathering by asking for product type, estimated quantity, intended use, artwork status, size range, destination, and additional requirements. Its site also states that final artwork is not required to start, which is useful for a brand that has a product direction but is still developing production artwork.
+
+- Prepare your project brief →
+
+## What should be included in a custom fightwear tech pack?
+Use the following 12-field structure as a practical starting point. The goal is not to create a complicated fashion-industry document; it is to make the decisions that affect price, sample approval, compliance review, and repeat orders visible to every supplier you contact.
+12-field custom fightwear tech pack and RFQ checklistField | What to record | Why it matters |
+1. Product route and intended use | MMA shorts, BJJ shorts, 2-in-1 grappling shorts, rash guard, training shorts, or team kit; training, competition review, retail, or private label | Construction and rule checks depend on use |
+2. Garment construction | Outer short, liner, sleeve, split, waistband, seams, ventilation, reinforcement, and closure details | Prevents a visual mockup from being treated as a full specification |
+3. Material record | Material name, supplied composition or GSM if confirmed, stretch direction, hand-feel target, and areas needing confirmation | Separates verified data from a material nickname or assumption |
+4. Fit and measurements | Fit direction, size chart, key points of measure, tolerances, and adult/youth separation | Creates a measurable sample-review standard |
+5. Branding and artwork version | Logo files, panel artwork, color references, sponsor placement, print zones, and version number | Reduces artwork-version errors |
+6. Labels and packaging | Neck or waist labels, care labels, hangtags, polybags, carton marks, and private-label requirements | Avoids late packaging and labeling changes |
+7. Competition or training use | Target event or association, rule set, date checked, and items requiring official review | Rules differ across organizations and events |
+8. Size range | Adult and youth sizes, size ratio, and quantity by size | A total piece count alone is not enough for production planning |
+9. Quantity by style, color, and size | Initial order, colorways, size allocation, and expected reorder pattern | Helps suppliers evaluate MOQ and quote consistently |
+10. Sample and approval route | Mockup, physical sample, fit comments, revision limit, and approval owner | Defines when a product is ready for bulk review |
+11. Destination and target date | Delivery country, required arrival date, launch date, and shipping assumptions | Makes timing discussions more specific |
+12. Quote and reorder fields | Unit price, sample charge, development work, labels, packaging, production timing, shipping basis, and reorder minimums | Makes supplier comparisons fairer |
+
+## How do you write the construction section for MMA and BJJ products?
+Start with the garment’s functional building blocks instead of a general phrase such as “premium fight shorts.” For shorts, specify the intended length, side split, outer fabric, optional compression liner, waistband system, drawcord treatment, pockets, reinforcement points, and label method. For a rash guard, record sleeve length, fit direction, fabric record, seams, ventilation, hem treatment, logo zones, and whether adult and youth measurements are reviewed separately.
+TONTON’s custom shorts page recommends confirming details such as short length, side split, outer fabric, optional compression liner, waistband system, size chart, and reinforcement points. Its rash guard page separates decisions around fabric, flatlock seams, optional hem grip, artwork, labels, and fit. These are useful examples of why the construction section should not be replaced by a single product name.
+A 2-in-1 product needs two records: the outer short and the built-in liner. For example, TONTON’s high-split 2-in-1 product page lists an outer layer, compression liner, high split, adjustable drawstring waistband, silicone grip, reinforced stitching, and tagless printed label. Whether those details suit your product is a separate decision; the procurement lesson is to record each component independently. Confirm waist, outseam, liner length, leg opening, and split height rather than relying on a front-view image.
+
+- Custom BJJ and MMA shorts →
+
+- Custom rash guards →
+
+- High-split 2-in-1 construction reference →
+
+## How should a tech pack handle materials and performance language?
+Use three labels in your material record: confirmed, target, and to be confirmed. A supplier’s published reference should still be tied to the exact selected style, material record, and approved sample.
+This prevents a trade name from being mistaken for a fiber composition. For instance, TONTON’s high-split product page identifies “milk silk” as a supplied trade name and separately notes that the exact outer-fabric fiber ratio and GSM require confirmation. That is the correct level of caution for an RFQ: record the reference, then ask the manufacturer to confirm the production material record.
+Avoid unsupported claims such as “injury-proof,” “competition-approved,” “sweat-proof,” or “guaranteed compression.” Replace them with measurable review points: opacity under stretch, seam comfort, recovery after washing, waistband stability, print appearance, and fit at the intended movement range. These are sample-review criteria, not promises.
+
+- Confirmed: composition, GSM, or construction documented for the selected style and material record; identify its source and revision.
+
+- Target: the feel, stretch, coverage, or support you want the sample to achieve.
+
+- To be confirmed: any specification that depends on the selected fabric, construction, colorway, or physical sample.
+
+## Which competition details belong in the brief?
+Add a ruleset checkpoint, not a blanket statement that the garment is legal everywhere. The brief should name the target event or association, the rule document checked, the date checked, and the features that need review.
+For example, the IBJJF uniform requirements state specific No-Gi shirt and shorts requirements, including a skin-tight elastic shirt with torso coverage and restrictions involving pockets, exposed drawstrings, zippers, plastic, or metal. Those requirements should not automatically be presented as universal rules for every BJJ event.
+For MMA projects, IMMAF’s Rules & Policies page is an official entry point for competitor documents. Its linked Championships equipment document, hosted in a 2021 upload path, describes rashguard tops and shorts without pockets, zips, or fasteners. Treat this as an older reference, not proof of current event approval. The separate 2026 adult rules summary lists rash guards and shorts as mandatory equipment and specifies corner-color requirements, with approved gold kit where the full rules permit. That summary is non-controlling: full rules or authorized procedures prevail. Record the exact document and recheck with the organizer before production and competition use.
+
+- IBJJF uniform requirements →
+
+- IMMAF Rules & Policies page →
+
+- IMMAF Championships equipment and apparel document →
+
+- IMMAF 2026 adult rules summary (non-controlling) →
+
+## What is the difference between a mockup, a sample, and an approved specification?
+A mockup checks visual direction: artwork layout, colors, logos, sponsor placement, and general appearance. A physical sample checks the things a screen cannot reliably show: fit, hand feel, opacity, stretch, seam comfort, workmanship, and the relationship between measurements and movement. An approved specification combines the accepted sample with the final measurements, materials, artwork version, labels, and construction notes used for bulk production and reorders.
+TONTON’s sampling and MOQ guidance makes the same practical distinction: a mockup helps approve layout, but it cannot confirm fit, hand feel, opacity, stretch, seam comfort, or finished workmanship. Treat these as separate approval gates in the brief:
+
+- Approve the visual mockup.
+
+- Review the physical sample against measurements and intended use.
+
+- Record revisions and the final artwork version.
+
+- Approve the specification for bulk production.
+
+- Keep the approved reference for reorders.
+
+- Review sampling and MOQ →
+
+- Sample approval checklist →
+
+## How can teams and private-label brands make the RFQ easier to compare?
+Send the same brief structure to every shortlisted manufacturer. Do not send one supplier a complete size breakdown and another only a logo. Ask every supplier to separate sample charges, unit price, development work, labels, packaging, shipping basis, production schedule, MOQ assumptions, and reorder minimums.
+For a gym or academy, the most important fields are usually intended use, team color system, size range, quantity by size, delivery date, and the approval owner. For a private-label brand or ecommerce seller, add label architecture, packaging, SKU or colorway plan, product photography needs, and reorder assumptions. A smaller initial order may still require a clear size and color allocation; the total piece count alone does not define the project.
+TONTON states that selected custom projects start from 10 pieces on several relevant pages, while the applicable MOQ depends on factors such as style, design, colorway, and size allocation. Use that information as a starting point for a conversation, not as a universal promise for every construction.
+
+- Plan quantity by style, color, and size →
+
+- Check project-specific MOQ →
+
+## Key takeaways
+
+- A custom fightwear tech pack is a shared procurement brief, not just an artwork file.
+
+- Separate product appearance from construction: shorts, liners, splits, waistbands, seams, labels, and measurements need their own fields.
+
+- Use confirmed, target, and to-be-confirmed labels for materials and performance language.
+
+- Treat mockup approval, physical-sample approval, and bulk-specification approval as different gates.
+
+- Record the target competition ruleset and recheck the latest official requirements before production or competition use.
+
+- A consistent 12-field brief helps gyms, teams, private-label brands, ecommerce sellers, and manufacturers compare the same project assumptions.
+
+## Send your custom fightwear tech pack to TONTON
+Send your product type, intended use, estimated quantity, references, artwork status, size range, destination market, and target date through the TONTON Project Builder. The construction, sample route, MOQ, and quotation can then be reviewed against the same brief. Final production artwork is not required to begin the discussion.
+
+- Build your 12-field project brief →
+
+BUYER QUESTIONS
+
+## Before you approve the next step
+Do I need final artwork before requesting a quote?
+No, not always. A manufacturer may begin reviewing a project from a product type, quantity estimate, logo or reference image, target colors, and timing. Final artwork is still needed before production approval, and the artwork version should be recorded in the approved specification.
+Is a product mockup enough to order custom MMA shorts?
+No. A mockup mainly checks appearance. You should separately confirm construction, measurements, material record, waistband, split, liner, labels, quantity by size and color, and the physical-sample approval route.
+What information does a rash guard manufacturer need?
+At minimum, provide sleeve length, fit direction, fabric target or confirmed record, seams, ventilation, hem treatment, artwork, labels, size range, and intended use. Adult and youth measurements should be separated when both ranges are required.
+Should I specify the exact fabric composition in the brief?
+Specify it when it has been confirmed; otherwise label it as a target or a point for confirmation. A trade name, feel description, or reference GSM should not be presented as a verified fiber composition without supplier confirmation.
+How should I write competition requirements in an RFQ?
+Name the event or association and link the current official ruleset. Record the date checked and the features requiring review, such as pockets, drawstrings, zippers, fasteners, torso coverage, or rashguard requirements. Do not assume one organization’s requirements apply to all events.
+What should I approve before bulk production?
+Approve the physical sample and the written specification together. Check fit, measurements, materials, construction, branding, labels, workmanship, and any required ruleset details, then lock the artwork and revision version for bulk production.
+What should be included for a reorder?
+Keep the approved sample, measurement chart, tolerances, material record, artwork version, label files, packaging instructions, color references, and size/color allocation. This gives the supplier a stable reference instead of relying on memory or an old chat attachment.
+
+PRODUCTS · MATERIALS · SAMPLE APPROVAL
+
+## Next steps for your order
+Connect product choices with material decisions, production evidence and practical documents for your buying team.
+
+### Custom rash guards
+Start with fabric, compression fit, sleeve length and artwork placement.
+Rash guard manufacturing and customization →How to choose rash guard fabric →
+
+### Custom MMA and BJJ shorts
+Compare shells, gussets, liners, side openings and closure systems.
+BJJ and MMA shorts manufacturing →MMA shorts construction guide →
+
+### Custom training shorts
+Plan functional details, logo methods and a complete quote brief.
+Training shorts manufacturing →What affects custom fightwear cost? →
+
+Inspect factory equipment and production evidence →Browse buyer downloads →
+
+## Sources & product references
+A practical procurement framework based on TONTON development and sampling references and the official competition sources listed below. Checked December 1, 2026 (Asia/Shanghai). Product-specific specifications and applicable event rules require confirmation; no testing or competition approval is implied.
+
+- Custom sublimated BJJ and MMA shorts →
+
+- Custom sublimated rash guards →
+
+- High-split grappling shorts →
+
+- Custom fightwear sampling and MOQ →
+
+- TONTON Project Builder →
+
+- IBJJF Uniform Requirements ↗Official no-gi shirt and shorts reference; applicability depends on event, division, and date. Checked December 1, 2026.
+
+- IMMAF Rules & Policies ↗Official competitor-document entry point. Checked December 1, 2026.
+
+- IMMAF Championships equipment and apparel document ↗Older document linked from the official policies page, hosted under a 2021 upload path; not a universal current approval. Checked December 1, 2026.
+
+- IMMAF 2026 Adult MMA Rules Summary ↗Non-controlling adult equipment summary; full rules or authorized procedures prevail. Checked December 1, 2026.
+YOUR NEXT FIGHTWEAR PROJECT
+
+## Turn these decisions into a clear brief.
+Send your product reference, quantity, artwork status, sizes and the details that matter most. We will review the material, construction and sample route with your project.
+Request a Quote →WhatsApp Us →
+
+CONTINUE READING
+
+## Connect the next decision.
+Brand Planning
+
+### Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ
+Plan a custom fightwear SKU assortment with a lean first architecture for MMA and BJJ teams, academies, private-label brands, and e-commerce sellers.
+Read the guide →Sampling & Quality
+
+### Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production
+Use this custom fightwear quality control checklist to inspect MMA shorts, BJJ rash guards, team kits, artwork, sizing, samples and bulk-order documents.
+Read the guide →Printing & Craft
+
+### Custom Fightwear Artwork: MMA and BJJ Production Guide
+Prepare custom fightwear artwork for MMA shorts, BJJ rash guards and team kits with file formats, logo placement, seam checks, color approval and a supplier-ready checklist.
+Read the guide →
+← All articles
 
 ---
 
@@ -5996,6 +6205,11 @@ Prepare logos, colors, panel artwork and approval notes for custom sublimated Ra
 A practical guide to preparing artwork, specifications, samples and quantity information for a custom fightwear project.
 
 ## Blog articles
+
+-
+
+### Custom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote
+Build a clearer custom fightwear tech pack with 12 fields for MMA shorts, BJJ rash guards, team kits, sampling, MOQ, artwork, and manufacturer quotes.
 
 -
 
@@ -15012,7 +15226,7 @@ DOWNLOAD & USE WITH YOUR TEAM
 - Download Custom Fightwear Project Brief ↓Fillable PDF · 2 pages · English · v1.0
 Browse all downloadable resources →Source basisTONTON project-brief fields and sample-review workflow. The 24-member allocation is a clearly labeled illustrative calculation; no unverified body or garment dimensions are published.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: November 18, 2026Continue this topicCustom Rash Guard & Shorts Team Kit Buying Guide →Custom Fightwear Sampling & MOQ Guide →Custom Fightwear Quality Inspection Checklist →
 Choose your buying routeBJJ academy uniforms →Private-label fightwear development →Blue Team Rash Guard specification →White Pro Rash Guard specification →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -15147,7 +15361,7 @@ Inspect factory equipment and production evidence →Browse buyer downloads →
 
 Source basisTONTON published Blue Team and White Pro Rash Guard references, High-Split 2-in-1 Grappling Shorts product evidence, and the existing sampling and QC workflow. Kit pairings remain subject to project-specific sample review.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: October 15, 2026Continue this topicCustom Fightwear Size & Quantity Planning Guide →Rash Guard Fabric & Construction Guide →High-Split Grappling Shorts Specification Guide →How to Prepare Artwork for Sublimation →
 Choose your buying routeBJJ academy uniforms →Private-label fightwear development →Blue Team Rash Guard specification →White Pro Rash Guard specification →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -15259,7 +15473,7 @@ DOWNLOAD & USE WITH YOUR TEAM
 
 - Download Fabric & Construction Selection Guide ↓PDF Guide · 4 pages · English · v1.0
 Browse all downloadable resources →Source basisTONTON approved product specifications for selected 220gsm Rash Guard styles and physical sample review criteria.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 15, 2026Continue this topic220gsm Rash Guard Fabric: Weight, Stretch & Opacity →Flatlock vs Overlock Seams for Rash Guards →Rash Guard Silicone Anti-Slip Band Guide →Rash Guard Sublimation & Logo Placement Guide →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -15358,7 +15572,7 @@ DOWNLOAD & USE WITH YOUR TEAM
 
 - Download Fabric & Construction Selection Guide ↓PDF Guide · 4 pages · English · v1.0
 Browse all downloadable resources →Source basisTONTON selected 220gsm Rash Guard specifications and physical-sample evaluation criteria.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 15, 2026Continue this topicRash Guard Fabric & Construction Guide →Rash Guard Silicone Anti-Slip Band Guide →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -15454,7 +15668,7 @@ Sample approval checklist guide →Download the sample approval PDF →
 Inspect factory equipment and production evidence →Browse buyer downloads →
 
 Source basisTONTON selected Rash Guard sample details showing an interior silicone anti-slip elastic band.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 15, 2026Continue this topicRash Guard Fabric & Construction Guide →220gsm Rash Guard Fabric: Weight, Stretch & Opacity →How to Prepare Artwork for Sublimation →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -15568,7 +15782,7 @@ Sample approval checklist guide →Download the sample approval PDF →
 Inspect factory equipment and production evidence →Browse buyer downloads →
 
 Source basisTONTON physical Rash Guard sample review and production checks for stretch seams, panel junctions and close-contact construction.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 22, 2026Continue this topicRash Guard Fabric & Construction Guide →220gsm Rash Guard Fabric: Weight, Stretch & Opacity →Custom Fightwear Quality Inspection Checklist →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -15664,7 +15878,7 @@ Sample approval checklist guide →Download the sample approval PDF →
 Inspect factory equipment and production evidence →Browse buyer downloads →
 
 Source basisTONTON Rash Guard mockup workflow and real sample review of chest, sleeve, back and neck branding positions.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 15, 2026Continue this topicRash Guard Fabric & Construction Guide →220gsm Rash Guard Fabric: Weight, Stretch & Opacity →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -15765,7 +15979,7 @@ DOWNLOAD & USE WITH YOUR TEAM
 
 - Download Fabric & Construction Selection Guide ↓PDF Guide · 4 pages · English · v1.0
 Browse all downloadable resources →Source basisTONTON High-Split 2-in-1 Grappling Shorts approved construction brief and real sample-detail review.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 15, 2026Continue this topicHigh-Split vs Standard-Split Grappling Shorts →2-in-1 Grappling Shorts Liner Construction Guide →Grappling Shorts Waistband & Silicone Grip Guide →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -15866,7 +16080,7 @@ DOWNLOAD & USE WITH YOUR TEAM
 
 - Download Fabric & Construction Selection Guide ↓PDF Guide · 4 pages · English · v1.0
 Browse all downloadable resources →Source basisTONTON high-split 2-in-1 sample construction and movement review criteria.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 15, 2026Continue this topicHigh-Split Grappling Shorts Specification Guide →2-in-1 Grappling Shorts Liner Construction Guide →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -15967,7 +16181,7 @@ DOWNLOAD & USE WITH YOUR TEAM
 
 - Download Fabric & Construction Selection Guide ↓PDF Guide · 4 pages · English · v1.0
 Browse all downloadable resources →Source basisTONTON High-Split 2-in-1 Grappling Shorts sample with verified 250gsm milk-silk liner.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 15, 2026Continue this topicHigh-Split Grappling Shorts Specification Guide →Grappling Shorts Waistband & Silicone Grip Guide →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -16065,7 +16279,7 @@ What affects custom fightwear cost? →Download the project brief PDF →
 Inspect factory equipment and production evidence →Browse buyer downloads →
 
 Source basisTONTON high-split grappling shorts waistband sample showing drawstring adjustment and an interior silicone grip strip.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 15, 2026Continue this topicHigh-Split Grappling Shorts Specification Guide →2-in-1 Grappling Shorts Liner Construction Guide →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -16183,7 +16397,7 @@ Sublimation versus heat transfer →Download the fabric and construction PDF →
 Inspect factory equipment and production evidence →Browse buyer downloads →
 
 Source basisTONTON functional training shorts sample details covering ventilation, zip-pocket, waistband and reinforced construction review.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 22, 2026Continue this topicCustom Fightwear Quality Inspection Checklist →Custom Fightwear Sampling & MOQ Guide →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -16306,7 +16520,7 @@ DOWNLOAD & USE WITH YOUR TEAM
 
 - Download Sample Approval Checklist ↓Fillable PDF · 3 pages · English · v1.0
 Browse all downloadable resources →Source basisTONTON production workflow covering print, stitching, measurement, finished-garment QC and packing review.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 22, 2026Continue this topicCustom Fightwear Sampling & MOQ Guide →How to Prepare Artwork for Sublimation →Flatlock vs Overlock Seams for Rash Guards →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -16424,7 +16638,7 @@ Training shorts manufacturing →What affects custom fightwear cost? →
 Inspect factory equipment and production evidence →Browse buyer downloads →
 
 Source basisTONTON design-confirmation and sublimation workflow from project brief through artwork layout, print and sample review.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: September 22, 2026Continue this topicRash Guard Sublimation & Logo Placement Guide →Custom Fightwear Sampling & MOQ Guide →Custom Fightwear Quality Inspection Checklist →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief
@@ -16569,7 +16783,7 @@ DOWNLOAD & USE WITH YOUR TEAM
 
 - Download Sample Approval Checklist ↓Fillable PDF · 3 pages · English · v1.0
 Browse all downloadable resources →Source basisTONTON OEM/ODM project briefing, mockup, sample-approval and bulk-production workflow.Reviewed by: TONTON Product Development & Quality Control TeamLast reviewed: October 28, 2026Continue this topicHow to Prepare Artwork for Sublimation →Custom Fightwear Quality Inspection Checklist →Training Shorts Fabric, Ventilation & Pocket Guide →
-Read the full buying guidesCustom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
+Read the full buying guidesCustom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote →Custom Fightwear SKU Assortment: A Lean First Product Architecture for MMA and BJJ →Custom Fightwear Quality Control Checklist: What to Inspect Before Bulk Production →How to Build a Custom MMA Gym Fightwear Line: Training, Team and Retail Planning Guide →Custom High-Split Grappling Shorts: Design, Sizing and Sample Approval Guide →Sublimated Fightwear: Printing, Durability and Procurement Guide →Custom MMA Fight Shorts vs 2-in-1 Grappling Shorts: How to Choose the Right Product →Custom No-Gi Grappling Shorts: Competition Rules, Fit, and Sample Approval Guide →Custom Fightwear Artwork: MMA and BJJ Production Guide →Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands →Custom MMA and BJJ Fightwear Sizing: How to Build a Reliable Size Set →How to Choose Custom MMA and BJJ Fightwear Fabric and Fit →Custom MMA Team Kits: A Buying Guide for Gyms, Academies and Fightwear Brands →How to Build a Private-Label Fightwear Brand Capsule Collection →How to Plan Custom BJJ Rash Guards for an Academy Team →How to Choose Custom MMA Shorts for Your Brand, Gym, or Team →MMA Shorts Construction Guide: Shell, Gusset, Liner & Waist →How to Choose Fabric for Custom Rash Guards →Sublimation vs Heat Transfer for Custom Fightwear →Custom Rash Guard & MMA Shorts Sample Approval Checklist →What Affects the Cost of Custom Fightwear? →
 NEXT STEP
 
 ## Turn the guide into a product brief

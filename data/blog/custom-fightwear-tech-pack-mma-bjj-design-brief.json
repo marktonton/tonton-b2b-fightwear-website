@@ -1,0 +1,325 @@
+{
+  "slug": "custom-fightwear-tech-pack-mma-bjj-design-brief",
+  "title": "Custom MMA & BJJ Fightwear Tech Pack: The 12-Field Design Brief to Send Before Requesting a Quote",
+  "seoTitle": "Custom Fightwear Tech Pack: 12-Field MMA & BJJ Brief",
+  "builderProduct": "Coordinated Team Kit",
+  "category": "Sampling & Quality",
+  "description": "Build a clearer custom fightwear tech pack with 12 fields for MMA shorts, BJJ rash guards, team kits, sampling, MOQ, artwork, and manufacturer quotes.",
+  "answer": "A custom fightwear tech pack is a structured product brief recording intended use, construction, materials, measurements, artwork, labels, quantity by size and color, sampling, delivery information, and approval criteria. A mockup confirms visual layout; a physical sample and approved specification are needed to review fit, materials, construction, and workmanship before bulk production.",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "author": "TONTON",
+  "hero": {
+    "src": "/assets/process/03-stitching-size-inspection.webp",
+    "alt": "TONTON staff inspecting garment stitching and measurements",
+    "caption": "Existing TONTON production inspection reference. A tech pack connects the approved sample to materials, measurements, construction, and artwork records."
+  },
+  "basis": "A practical procurement framework based on TONTON development and sampling references and the official competition sources listed below. Checked December 1, 2026 (Asia/Shanghai). Product-specific specifications and applicable event rules require confirmation; no testing or competition approval is implied.",
+  "sections": [
+    {
+      "id": "what-is-a-custom-fightwear-tech-pack",
+      "title": "What is a custom fightwear tech pack?",
+      "paragraphs": [
+        "A custom fightwear tech pack is a written product specification that turns a design idea into a shared manufacturing reference. It should explain not only how the garment looks, but also how it is constructed, who will wear it, how it will be used, how many pieces are needed, and what must be approved before production.",
+        "For MMA and BJJ products, this distinction matters because a single visual may not show the split height, liner length, waistband system, seam construction, pocket treatment, logo placement, label, or size allocation. A manufacturer may be able to create a mockup from a logo and reference image, but a quote and sample review become more reliable when the brief separates appearance from construction.",
+        "TONTON’s Project Builder reflects this type of early information gathering by asking for product type, estimated quantity, intended use, artwork status, size range, destination, and additional requirements. Its site also states that final artwork is not required to start, which is useful for a brand that has a product direction but is still developing production artwork."
+      ],
+      "links": [
+        [
+          "Prepare your project brief",
+          "/project-builder"
+        ]
+      ]
+    },
+    {
+      "id": "what-should-be-included-in-a-custom-fightwear-tech-pack",
+      "title": "What should be included in a custom fightwear tech pack?",
+      "paragraphs": [
+        "Use the following 12-field structure as a practical starting point. The goal is not to create a complicated fashion-industry document; it is to make the decisions that affect price, sample approval, compliance review, and repeat orders visible to every supplier you contact."
+      ],
+      "table": {
+        "caption": "12-field custom fightwear tech pack and RFQ checklist",
+        "columns": [
+          "Field",
+          "What to record",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "1. Product route and intended use",
+            "MMA shorts, BJJ shorts, 2-in-1 grappling shorts, rash guard, training shorts, or team kit; training, competition review, retail, or private label",
+            "Construction and rule checks depend on use"
+          ],
+          [
+            "2. Garment construction",
+            "Outer short, liner, sleeve, split, waistband, seams, ventilation, reinforcement, and closure details",
+            "Prevents a visual mockup from being treated as a full specification"
+          ],
+          [
+            "3. Material record",
+            "Material name, supplied composition or GSM if confirmed, stretch direction, hand-feel target, and areas needing confirmation",
+            "Separates verified data from a material nickname or assumption"
+          ],
+          [
+            "4. Fit and measurements",
+            "Fit direction, size chart, key points of measure, tolerances, and adult/youth separation",
+            "Creates a measurable sample-review standard"
+          ],
+          [
+            "5. Branding and artwork version",
+            "Logo files, panel artwork, color references, sponsor placement, print zones, and version number",
+            "Reduces artwork-version errors"
+          ],
+          [
+            "6. Labels and packaging",
+            "Neck or waist labels, care labels, hangtags, polybags, carton marks, and private-label requirements",
+            "Avoids late packaging and labeling changes"
+          ],
+          [
+            "7. Competition or training use",
+            "Target event or association, rule set, date checked, and items requiring official review",
+            "Rules differ across organizations and events"
+          ],
+          [
+            "8. Size range",
+            "Adult and youth sizes, size ratio, and quantity by size",
+            "A total piece count alone is not enough for production planning"
+          ],
+          [
+            "9. Quantity by style, color, and size",
+            "Initial order, colorways, size allocation, and expected reorder pattern",
+            "Helps suppliers evaluate MOQ and quote consistently"
+          ],
+          [
+            "10. Sample and approval route",
+            "Mockup, physical sample, fit comments, revision limit, and approval owner",
+            "Defines when a product is ready for bulk review"
+          ],
+          [
+            "11. Destination and target date",
+            "Delivery country, required arrival date, launch date, and shipping assumptions",
+            "Makes timing discussions more specific"
+          ],
+          [
+            "12. Quote and reorder fields",
+            "Unit price, sample charge, development work, labels, packaging, production timing, shipping basis, and reorder minimums",
+            "Makes supplier comparisons fairer"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-do-you-write-the-construction-section-for-mma-and-bjj-products",
+      "title": "How do you write the construction section for MMA and BJJ products?",
+      "paragraphs": [
+        "Start with the garment’s functional building blocks instead of a general phrase such as “premium fight shorts.” For shorts, specify the intended length, side split, outer fabric, optional compression liner, waistband system, drawcord treatment, pockets, reinforcement points, and label method. For a rash guard, record sleeve length, fit direction, fabric record, seams, ventilation, hem treatment, logo zones, and whether adult and youth measurements are reviewed separately.",
+        "TONTON’s custom shorts page recommends confirming details such as short length, side split, outer fabric, optional compression liner, waistband system, size chart, and reinforcement points. Its rash guard page separates decisions around fabric, flatlock seams, optional hem grip, artwork, labels, and fit. These are useful examples of why the construction section should not be replaced by a single product name.",
+        "A 2-in-1 product needs two records: the outer short and the built-in liner. For example, TONTON’s high-split 2-in-1 product page lists an outer layer, compression liner, high split, adjustable drawstring waistband, silicone grip, reinforced stitching, and tagless printed label. Whether those details suit your product is a separate decision; the procurement lesson is to record each component independently. Confirm waist, outseam, liner length, leg opening, and split height rather than relying on a front-view image."
+      ],
+      "links": [
+        [
+          "Custom BJJ and MMA shorts",
+          "/customization/sublimated-bjj-mma-shorts"
+        ],
+        [
+          "Custom rash guards",
+          "/customization/sublimated-rash-guards"
+        ],
+        [
+          "High-split 2-in-1 construction reference",
+          "/products/high-split-grappling-shorts"
+        ]
+      ]
+    },
+    {
+      "id": "how-should-a-tech-pack-handle-materials-and-performance-language",
+      "title": "How should a tech pack handle materials and performance language?",
+      "paragraphs": [
+        "Use three labels in your material record: confirmed, target, and to be confirmed. A supplier’s published reference should still be tied to the exact selected style, material record, and approved sample.",
+        "This prevents a trade name from being mistaken for a fiber composition. For instance, TONTON’s high-split product page identifies “milk silk” as a supplied trade name and separately notes that the exact outer-fabric fiber ratio and GSM require confirmation. That is the correct level of caution for an RFQ: record the reference, then ask the manufacturer to confirm the production material record.",
+        "Avoid unsupported claims such as “injury-proof,” “competition-approved,” “sweat-proof,” or “guaranteed compression.” Replace them with measurable review points: opacity under stretch, seam comfort, recovery after washing, waistband stability, print appearance, and fit at the intended movement range. These are sample-review criteria, not promises."
+      ],
+      "bullets": [
+        "Confirmed: composition, GSM, or construction documented for the selected style and material record; identify its source and revision.",
+        "Target: the feel, stretch, coverage, or support you want the sample to achieve.",
+        "To be confirmed: any specification that depends on the selected fabric, construction, colorway, or physical sample."
+      ]
+    },
+    {
+      "id": "which-competition-details-belong-in-the-brief",
+      "title": "Which competition details belong in the brief?",
+      "paragraphs": [
+        "Add a ruleset checkpoint, not a blanket statement that the garment is legal everywhere. The brief should name the target event or association, the rule document checked, the date checked, and the features that need review.",
+        "For example, the IBJJF uniform requirements state specific No-Gi shirt and shorts requirements, including a skin-tight elastic shirt with torso coverage and restrictions involving pockets, exposed drawstrings, zippers, plastic, or metal. Those requirements should not automatically be presented as universal rules for every BJJ event.",
+        "For MMA projects, IMMAF’s Rules & Policies page is an official entry point for competitor documents. Its linked Championships equipment document, hosted in a 2021 upload path, describes rashguard tops and shorts without pockets, zips, or fasteners. Treat this as an older reference, not proof of current event approval. The separate 2026 adult rules summary lists rash guards and shorts as mandatory equipment and specifies corner-color requirements, with approved gold kit where the full rules permit. That summary is non-controlling: full rules or authorized procedures prevail. Record the exact document and recheck with the organizer before production and competition use."
+      ],
+      "links": [
+        [
+          "IBJJF uniform requirements",
+          "https://ibjjf.com/uniform"
+        ],
+        [
+          "IMMAF Rules & Policies page",
+          "https://immaf.org/events/rules-and-policies/"
+        ],
+        [
+          "IMMAF Championships equipment and apparel document",
+          "https://immaf.org/wp-content/uploads/2021/04/IMMAF-Championships.pdf"
+        ],
+        [
+          "IMMAF 2026 adult rules summary (non-controlling)",
+          "https://immaf.org/wp-content/uploads/2026/10/ENG_2026_IMMAF_Adult_MMA_Rules_Summary.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "what-is-the-difference-between-a-mockup-a-sample-and-an-approved-specification",
+      "title": "What is the difference between a mockup, a sample, and an approved specification?",
+      "paragraphs": [
+        "A mockup checks visual direction: artwork layout, colors, logos, sponsor placement, and general appearance. A physical sample checks the things a screen cannot reliably show: fit, hand feel, opacity, stretch, seam comfort, workmanship, and the relationship between measurements and movement. An approved specification combines the accepted sample with the final measurements, materials, artwork version, labels, and construction notes used for bulk production and reorders.",
+        "TONTON’s sampling and MOQ guidance makes the same practical distinction: a mockup helps approve layout, but it cannot confirm fit, hand feel, opacity, stretch, seam comfort, or finished workmanship. Treat these as separate approval gates in the brief:"
+      ],
+      "bullets": [
+        "Approve the visual mockup.",
+        "Review the physical sample against measurements and intended use.",
+        "Record revisions and the final artwork version.",
+        "Approve the specification for bulk production.",
+        "Keep the approved reference for reorders."
+      ],
+      "links": [
+        [
+          "Review sampling and MOQ",
+          "/resources/custom-fightwear-sampling-moq"
+        ],
+        [
+          "Sample approval checklist",
+          "/blog/custom-fightwear-sample-approval-checklist#checklist"
+        ]
+      ]
+    },
+    {
+      "id": "how-can-teams-and-private-label-brands-make-the-rfq-easier-to-compare",
+      "title": "How can teams and private-label brands make the RFQ easier to compare?",
+      "paragraphs": [
+        "Send the same brief structure to every shortlisted manufacturer. Do not send one supplier a complete size breakdown and another only a logo. Ask every supplier to separate sample charges, unit price, development work, labels, packaging, shipping basis, production schedule, MOQ assumptions, and reorder minimums.",
+        "For a gym or academy, the most important fields are usually intended use, team color system, size range, quantity by size, delivery date, and the approval owner. For a private-label brand or ecommerce seller, add label architecture, packaging, SKU or colorway plan, product photography needs, and reorder assumptions. A smaller initial order may still require a clear size and color allocation; the total piece count alone does not define the project.",
+        "TONTON states that selected custom projects start from 10 pieces on several relevant pages, while the applicable MOQ depends on factors such as style, design, colorway, and size allocation. Use that information as a starting point for a conversation, not as a universal promise for every construction."
+      ],
+      "links": [
+        [
+          "Plan quantity by style, color, and size",
+          "/blog/custom-fightwear-sku-assortment-guide"
+        ],
+        [
+          "Check project-specific MOQ",
+          "/resources/custom-fightwear-sampling-moq"
+        ]
+      ]
+    },
+    {
+      "id": "key-takeaways",
+      "title": "Key takeaways",
+      "paragraphs": [],
+      "bullets": [
+        "A custom fightwear tech pack is a shared procurement brief, not just an artwork file.",
+        "Separate product appearance from construction: shorts, liners, splits, waistbands, seams, labels, and measurements need their own fields.",
+        "Use confirmed, target, and to-be-confirmed labels for materials and performance language.",
+        "Treat mockup approval, physical-sample approval, and bulk-specification approval as different gates.",
+        "Record the target competition ruleset and recheck the latest official requirements before production or competition use.",
+        "A consistent 12-field brief helps gyms, teams, private-label brands, ecommerce sellers, and manufacturers compare the same project assumptions."
+      ]
+    },
+    {
+      "id": "send-your-tech-pack",
+      "title": "Send your custom fightwear tech pack to TONTON",
+      "paragraphs": [
+        "Send your product type, intended use, estimated quantity, references, artwork status, size range, destination market, and target date through the TONTON Project Builder. The construction, sample route, MOQ, and quotation can then be reviewed against the same brief. Final production artwork is not required to begin the discussion."
+      ],
+      "links": [
+        [
+          "Build your 12-field project brief",
+          "/project-builder?source=blog&reference=custom-fightwear-tech-pack-mma-bjj-design-brief&product=Coordinated%20Team%20Kit"
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Do I need final artwork before requesting a quote?",
+      "No, not always. A manufacturer may begin reviewing a project from a product type, quantity estimate, logo or reference image, target colors, and timing. Final artwork is still needed before production approval, and the artwork version should be recorded in the approved specification."
+    ],
+    [
+      "Is a product mockup enough to order custom MMA shorts?",
+      "No. A mockup mainly checks appearance. You should separately confirm construction, measurements, material record, waistband, split, liner, labels, quantity by size and color, and the physical-sample approval route."
+    ],
+    [
+      "What information does a rash guard manufacturer need?",
+      "At minimum, provide sleeve length, fit direction, fabric target or confirmed record, seams, ventilation, hem treatment, artwork, labels, size range, and intended use. Adult and youth measurements should be separated when both ranges are required."
+    ],
+    [
+      "Should I specify the exact fabric composition in the brief?",
+      "Specify it when it has been confirmed; otherwise label it as a target or a point for confirmation. A trade name, feel description, or reference GSM should not be presented as a verified fiber composition without supplier confirmation."
+    ],
+    [
+      "How should I write competition requirements in an RFQ?",
+      "Name the event or association and link the current official ruleset. Record the date checked and the features requiring review, such as pockets, drawstrings, zippers, fasteners, torso coverage, or rashguard requirements. Do not assume one organization’s requirements apply to all events."
+    ],
+    [
+      "What should I approve before bulk production?",
+      "Approve the physical sample and the written specification together. Check fit, measurements, materials, construction, branding, labels, workmanship, and any required ruleset details, then lock the artwork and revision version for bulk production."
+    ],
+    [
+      "What should be included for a reorder?",
+      "Keep the approved sample, measurement chart, tolerances, material record, artwork version, label files, packaging instructions, color references, and size/color allocation. This gives the supplier a stable reference instead of relying on memory or an old chat attachment."
+    ]
+  ],
+  "related": [
+    "custom-fightwear-sku-assortment-guide",
+    "custom-fightwear-quality-control-checklist",
+    "custom-fightwear-artwork-production-guide"
+  ],
+  "links": [
+    [
+      "Custom sublimated BJJ and MMA shorts",
+      "/customization/sublimated-bjj-mma-shorts"
+    ],
+    [
+      "Custom sublimated rash guards",
+      "/customization/sublimated-rash-guards"
+    ],
+    [
+      "High-split grappling shorts",
+      "/products/high-split-grappling-shorts"
+    ],
+    [
+      "Custom fightwear sampling and MOQ",
+      "/resources/custom-fightwear-sampling-moq"
+    ],
+    [
+      "TONTON Project Builder",
+      "/project-builder"
+    ]
+  ],
+  "sources": [
+    {
+      "label": "IBJJF Uniform Requirements",
+      "url": "https://ibjjf.com/uniform",
+      "note": "Official no-gi shirt and shorts reference; applicability depends on event, division, and date. Checked December 1, 2026."
+    },
+    {
+      "label": "IMMAF Rules & Policies",
+      "url": "https://immaf.org/events/rules-and-policies/",
+      "note": "Official competitor-document entry point. Checked December 1, 2026."
+    },
+    {
+      "label": "IMMAF Championships equipment and apparel document",
+      "url": "https://immaf.org/wp-content/uploads/2021/04/IMMAF-Championships.pdf",
+      "note": "Older document linked from the official policies page, hosted under a 2021 upload path; not a universal current approval. Checked December 1, 2026."
+    },
+    {
+      "label": "IMMAF 2026 Adult MMA Rules Summary",
+      "url": "https://immaf.org/wp-content/uploads/2026/10/ENG_2026_IMMAF_Adult_MMA_Rules_Summary.pdf",
+      "note": "Non-controlling adult equipment summary; full rules or authorized procedures prevail. Checked December 1, 2026."
+    }
+  ]
+}
