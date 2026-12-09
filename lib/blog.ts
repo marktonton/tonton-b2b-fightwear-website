@@ -1,3 +1,4 @@
+import womensCapsule from '../data/blog/womens-custom-mma-fightwear-capsule-guide.json';
 import orderTimeline from '../data/blog/custom-fightwear-order-timeline-2027-events.json';
 import quoteComparison from '../data/blog/custom-fightwear-manufacturer-quote-comparison.json';
 import ibjjf2027 from '../data/blog/2027-ibjjf-no-gi-uniform-rules-rash-guard-shorts.json';
@@ -35,7 +36,7 @@ export type BlogPost = {
   download?: { href: string; label: string };
 };
 // Register one JSON content file here to publish another article. Dates live in the content.
-export const BLOG_POSTS: BlogPost[] = [orderTimeline, quoteComparison, ibjjf2027, techPack, skuAssortment, qualityControl, gymLine, highsplit, sublimated, comparison, grappling, artwork, nogi, sizing, fabricFit, teamKits, capsule, academy, selection, construction, fabric, printing, approval, cost];
+export const BLOG_POSTS: BlogPost[] = [womensCapsule, orderTimeline, quoteComparison, ibjjf2027, techPack, skuAssortment, qualityControl, gymLine, highsplit, sublimated, comparison, grappling, artwork, nogi, sizing, fabricFit, teamKits, capsule, academy, selection, construction, fabric, printing, approval, cost];
 export const getBlogPost = (slug: string) => BLOG_POSTS.find(post => post.slug === slug);
 export const blogReadTime = (post: BlogPost) => {
   const words = [post.answer, ...post.sections.flatMap(section => [

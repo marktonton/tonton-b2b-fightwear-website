@@ -1,0 +1,353 @@
+{
+  "slug": "womens-custom-mma-fightwear-capsule-guide",
+  "title": "Women’s Custom MMA Fightwear: How to Build a BJJ & MMA Capsule",
+  "seoTitle": "Women’s Custom MMA Fightwear Capsule Guide",
+  "description": "Learn how to plan women’s custom MMA fightwear for gyms, teams and private labels, from rash guards and grappling shorts to fit, samples, rules and reorders.",
+  "builderProduct": "Coordinated Team Kit",
+  "category": "Teamwear Buying Guide",
+  "answer": "A women’s custom MMA fightwear capsule should be planned as a coordinated system rather than a single garment: a rash guard, grappling or fight shorts, a clear size allocation, rule checks for the target events, and a sample-approval process. Gyms and private-label brands should separate training use from competition use, then confirm fit, coverage, stretch, artwork placement and repeat-order specifications before bulk production.",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "author": "TONTON",
+  "hero": {
+    "src": "/assets/process/01-project-brief-design.webp",
+    "alt": "TONTON garment project brief and design planning process",
+    "caption": "TONTON development-process reference. Women’s patterns and fit must be reviewed on the selected sample; this image is not a women’s fit test."
+  },
+  "basis": "Official IBJJF uniform and 2027 change guidance, the non-controlling IMMAF 2026 adult rules summary, and AATCC testing resources checked December 9, 2026 (Asia/Shanghai). Fit and procurement advice is editorial guidance; selected materials, pattern development, testing, MOQ and timing need project-specific confirmation.",
+  "sections": [
+    {
+      "id": "what-should-a-women-s-custom-mma-fightwear-capsule-include",
+      "title": "What should a women’s custom MMA fightwear capsule include?",
+      "paragraphs": [
+        "A practical starter capsule normally has three layers:",
+        "The right mix depends on the buyer. An academy may need a consistent team uniform in several sizes. A private-label brand may need a narrow launch range that is easy to restock. An e-commerce seller may need strong product differentiation without creating too many SKUs at launch.",
+        "TONTON’s current website describes custom sublimated rash guards, training shorts and BJJ/MMA shorts for brands, gyms and teams. These pages are development references; confirm the women’s pattern, material composition, fabric weight, optional hem grip and full size grading for the selected sample rather than applying one reference specification to every style."
+      ],
+      "bullets": [
+        "A custom rash guard for grappling, striking, conditioning and coordinated team identity.",
+        "A short option for MMA training, strength work and general fightwear use.",
+        "A competition-aware grappling short or layered option when the target event allows and the construction matches the applicable rules."
+      ]
+    },
+    {
+      "id": "capsule-planning-table",
+      "title": "Capsule planning table",
+      "paragraphs": [],
+      "table": {
+        "caption": "Women’s fightwear capsule planning",
+        "columns": [
+          "Buyer situation",
+          "Recommended starting capsule",
+          "Main decision to resolve"
+        ],
+        "rows": [
+          [
+            "BJJ academy or women’s class",
+            "Short- or long-sleeve rash guard plus coordinated grappling shorts",
+            "Size distribution, coverage and team artwork"
+          ],
+          [
+            "MMA gym",
+            "Rash guard plus training or fight shorts",
+            "Training mobility, corner colors and easy replacement"
+          ],
+          [
+            "Private-label brand",
+            "One hero rash guard, one short, optional 2-in-1 style",
+            "SKU discipline, sample quality and repeatability"
+          ],
+          [
+            "E-commerce seller",
+            "Small color story with clear product roles",
+            "Product-page clarity, size guidance and inventory risk"
+          ],
+          [
+            "Competition-focused team",
+            "Event-specific rash guard and shorts specification",
+            "Official rules, inspection risk and approval by event"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-do-you-separate-training-use-from-competition-use",
+      "title": "How do you separate training use from competition use?",
+      "paragraphs": [
+        "Training apparel can prioritize personal preference, movement and durability. Competition apparel has an additional approval layer: the event’s current uniform and equipment rules take priority over a brand’s artwork concept.",
+        "For IBJJF No-Gi events, the current official uniform page says rash guards must be elastic, skin-tight and long enough to cover the torso to the shorts’ waistband. Its women’s section permits specified shorts, compression shorts and/or compression pants, with color, length and construction restrictions. Review the women’s division wording rather than copying a men’s shorts specification. The IBJJF’s 2027 rule-change page states that the changes take effect on January 1, 2027 and adds specific color and length guidance for No-Gi uniforms.",
+        "For amateur MMA, the official IMMAF 2026 adult rules summary lists approved gloves, shin guards, rash guard and shorts as mandatory equipment and states that gloves, shin guards, rash guards and shorts must match the assigned red or blue corner, subject to the full rules and authorized procedures. The summary also notes that approved gold kit may be used where the full rules permit.",
+        "These are not interchangeable design briefs. A women’s team that trains in one coordinated set may still need a separate competition specification for a particular event. Before production, create a rule-check column in the tech pack:",
+        "Rule status: The facts above are taken from official IBJJF and IMMAF pages checked on December 9, 2026. Event organizers may apply different or newer requirements. Confirm the latest official rules before approving competition artwork or production."
+      ],
+      "bullets": [
+        "Target federation or event",
+        "Applicable rule-book version and check date",
+        "Rash guard coverage and color requirements",
+        "Shorts length and hardware restrictions",
+        "Corner-color or team-color requirements",
+        "Inspection responsibility before the event"
+      ],
+      "links": [
+        [
+          "IBJJF uniform requirements",
+          "https://ibjjf.com/uniform"
+        ],
+        [
+          "Official 2027 rule changes",
+          "https://ibjjf.com/rule-changes-2027"
+        ],
+        [
+          "2027 No-Gi photo guide",
+          "https://ibjjf.com/rule-changes-2027/no-gi-uniform"
+        ],
+        [
+          "IMMAF adult rules summary",
+          "https://immaf.org/wp-content/uploads/2026/10/ENG_2026_IMMAF_Adult_MMA_Rules_Summary.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "how-should-you-specify-fit-for-women-s-custom-fightwear",
+      "title": "How should you specify fit for women’s custom fightwear?",
+      "paragraphs": [
+        "Fit should be documented as a measurable product requirement, not described only as “tight” or “comfortable.” For a women’s capsule, confirm the following points during sample review:",
+        "Use a fit-test group with different body proportions. One athlete can identify hem movement; another can reveal waistband pressure; a third can test how the garment behaves under pads or a Gi jacket. Record comments by size and movement instead of relying on one general approval.",
+        "A TONTON reference for a high-split 2-in-1 grappling short shows an outer shell, inner liner, high split and waistband details. Treat these as the listed reference construction for that product, not a universal promise for every custom style."
+      ],
+      "bullets": [
+        "Rash guard length: Does the hem stay over the waistband during pummeling, scrambling and sprawls?",
+        "Chest and torso coverage: Does the front remain secure without excessive compression or gaping?",
+        "Armhole and sleeve comfort: Can the athlete raise the arms without seam pressure?",
+        "Waistband behavior: Does the short stay in place during hip escapes, shots and kicking drills?",
+        "Rise and gusset: Does the pattern allow movement without pulling across the front or inner thigh?",
+        "Liner choice: If a 2-in-1 short is used, does the liner provide secure coverage without overheating or restricting stride?",
+        "Size grading: Does the same fit logic work across the complete size range, rather than scaling one base size mechanically?"
+      ],
+      "links": [
+        [
+          "High-split product construction reference",
+          "/products/high-split-grappling-shorts"
+        ]
+      ]
+    },
+    {
+      "id": "which-is-better-separate-shorts-or-2-in-1-grappling-shorts",
+      "title": "Which is better: separate shorts or 2-in-1 grappling shorts?",
+      "paragraphs": [
+        "Neither is automatically better. Choose based on the athlete’s use case, event requirements and product positioning.",
+        "Suitable for: A 2-in-1 option is useful for a training-led capsule where the liner and outer short are intentionally developed together. Less suitable for: a buyer who needs the simplest possible SKU, the lowest construction complexity or a competition garment governed by a different event specification. The final choice should come from sample testing, not from the product name alone."
+      ],
+      "table": {
+        "caption": "Separate shorts and layered construction comparison",
+        "columns": [
+          "Option",
+          "Best for",
+          "Advantages",
+          "Watch-outs"
+        ],
+        "rows": [
+          [
+            "Separate fight or grappling shorts",
+            "Teams wanting simple replacement and flexible styling",
+            "Easier to order by role; can pair with multiple tops",
+            "Coverage and waistband fit must be checked on their own"
+          ],
+          [
+            "2-in-1 grappling shorts",
+            "Athletes who prefer a layered feel for grappling and training",
+            "Built-in liner, coordinated appearance and layered coverage",
+            "More construction details to test; liner fit and heat need review"
+          ],
+          [
+            "Training shorts",
+            "Conditioning, strength and mixed gym sessions",
+            "Can prioritize pockets, ventilation or general training details where appropriate",
+            "May not meet a competition-specific brief"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-should-a-private-label-sample-include",
+      "title": "What should a private-label sample include?",
+      "paragraphs": [
+        "A sample should answer commercial and technical questions at the same time. Ask the manufacturer to confirm:",
+        "TONTON’s website states that selected styles start from 10 pieces and that a target sample window of 3–7 days applies after product details and usable artwork are confirmed. The same site notes that final quantity, timing and price depend on the product brief. Use the sampling and MOQ guide to prepare the information needed for a product-specific discussion rather than treating a headline MOQ as a guaranteed term for every style."
+      ],
+      "links": [
+        [
+          "sampling and MOQ guide",
+          "/resources/custom-fightwear-sampling-moq"
+        ]
+      ],
+      "bullets": [
+        "Product style and intended use",
+        "Fabric composition and weight for the selected reference",
+        "Pattern, size chart and grading assumptions",
+        "Artwork placement, logo scale and color direction",
+        "Stitching, waistband, hem, liner and closure details",
+        "Care-label and private-label requirements",
+        "Size-set or fit-test plan",
+        "Sample lead-time target and revision process",
+        "MOQ by style, color and size breakdown",
+        "Bulk approval standard and repeat-order reference"
+      ]
+    },
+    {
+      "id": "how-can-a-team-avoid-a-women-s-fightwear-sku-problem",
+      "title": "How can a team avoid a women’s fightwear SKU problem?",
+      "paragraphs": [
+        "The most common planning mistake is launching too many combinations before understanding size demand. Start with a size-and-quantity worksheet for each garment, then separate:",
+        "Keep the first capsule visually coherent: one logo system, one color family and a small number of construction options. Add new artwork only after fit, size allocation and reorder documentation are stable. Record the approved sample, fabric reference, size chart, artwork version, labels and packaging so repeat orders do not rely on memory."
+      ],
+      "bullets": [
+        "Core sizes expected in most orders",
+        "Extended sizes that need reliable grading and stock planning",
+        "Athlete names or numbers that make reorders more complex",
+        "Competition colors versus training colors",
+        "Garments sold as sets versus garments sold separately"
+      ]
+    },
+    {
+      "id": "how-should-you-check-fabric-and-print-claims",
+      "title": "How should you check fabric and print claims?",
+      "paragraphs": [
+        "Do not turn a material name into an unsupported performance promise. “Four-way stretch,” “quick-dry,” “opaque” or “colorfast” should connect to the selected construction and, where needed, supplier documentation or a test method. AATCC’s official resources cover colorfastness and moisture-management evaluation areas. In the buyer brief, label each point as confirmed for the selected reference, a development target or a general recommendation requiring testing."
+      ],
+      "links": [
+        [
+          "AATCC Testing and Standards",
+          "https://www.aatcc.org/testing"
+        ]
+      ]
+    },
+    {
+      "id": "women-s-custom-fightwear-procurement-checklist",
+      "title": "Women’s custom fightwear procurement checklist",
+      "paragraphs": [
+        "Before approving the bulk order, confirm:"
+      ],
+      "bullets": [
+        "The primary use is defined: training, competition, retail or mixed use.",
+        "The target rule set and version have been checked.",
+        "Rash guard coverage and short construction have been fit-tested.",
+        "The size distribution comes from real team or customer demand.",
+        "Artwork and logos are legible at actual garment scale.",
+        "Fabric and performance claims have a confirmed basis.",
+        "Sample comments are recorded by size and movement.",
+        "MOQ, sampling window, bulk timing and price are project-specific.",
+        "Labels, care instructions, packaging and reorder files are documented.",
+        "The approved sample is the reference for bulk QC."
+      ]
+    },
+    {
+      "id": "key-takeaways",
+      "title": "Key takeaways",
+      "paragraphs": [],
+      "bullets": [
+        "Women’s custom MMA fightwear is a system of fit, use case, rules, artwork and reorder documentation.",
+        "Separate training requirements from competition requirements before choosing the garment construction.",
+        "Use a rash guard and short as the core capsule, then add a 2-in-1 option only when its layered construction serves the buyer.",
+        "Treat fabric, performance and delivery statements as product-specific facts that require confirmation.",
+        "Approve the sample, size logic and production reference before scaling a team or private-label order."
+      ]
+    },
+    {
+      "id": "start-your-womens-fightwear-brief",
+      "title": "Build your women’s fightwear project brief",
+      "paragraphs": [
+        "Send the intended use, women’s fit requirements, product mix, quantity by size, artwork direction, target date and destination. Confirm the pattern-development and fit-test route for the selected sample before committing to bulk production."
+      ],
+      "links": [
+        [
+          "Build a women’s team-kit brief",
+          "/project-builder?source=blog&reference=womens-custom-mma-fightwear-capsule-guide&product=Coordinated%20Team%20Kit"
+        ],
+        [
+          "Plan a lean first assortment",
+          "/blog/custom-fightwear-sku-assortment-guide"
+        ],
+        [
+          "Prepare a measurable tech pack",
+          "/blog/custom-fightwear-tech-pack-mma-bjj-design-brief"
+        ],
+        [
+          "Review the 2027 No-Gi rule-planning guide",
+          "/blog/2027-ibjjf-no-gi-uniform-rules-rash-guard-shorts"
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "What is women’s custom MMA fightwear?",
+      "Women’s custom MMA fightwear is made-to-order training or competition apparel developed around a women’s fit, team or brand identity and a defined use case. It may include rash guards, MMA shorts, grappling shorts, training shorts or coordinated kits."
+    ],
+    [
+      "What should a women’s BJJ team kit include?",
+      "A practical women’s BJJ team kit usually includes a fitted rash guard and a coordinated short, plus a documented size allocation. For competition use, add a rule check for the target federation or event before approving the artwork."
+    ],
+    [
+      "Are women’s rash guards different from men’s rash guards?",
+      "They can require different pattern and fit decisions, even when the fabric and artwork method are similar. Review torso coverage, chest fit, hem movement, sleeve comfort and grading across the actual athlete group."
+    ],
+    [
+      "Are 2-in-1 grappling shorts suitable for competition?",
+      "They may be suitable for some events, but suitability cannot be assumed from the product name. Check the event’s current uniform rules for length, color, pockets, closures, compression layers and hardware before production."
+    ],
+    [
+      "What is a sensible first order for a private-label women’s fightwear line?",
+      "A sensible first order is a small, coherent capsule with one hero rash guard and one short style, supported by a clear size breakdown and approved sample. The correct quantity and MOQ depend on the selected style and supplier confirmation."
+    ],
+    [
+      "How many samples should a gym test?",
+      "Select representative sizes across the intended range and athletes with different body proportions and movement patterns. Agree the sample quantity and size-set scope with the manufacturer; do not rely on one base-size sample to approve every size."
+    ],
+    [
+      "What should be included in a custom fightwear quote request?",
+      "Include the product type, intended use, estimated quantity, size breakdown, artwork or logo references, color direction, label needs, target date and destination. A structured project brief helps turn these inputs into product-specific questions."
+    ]
+  ],
+  "related": [
+    "custom-fightwear-sku-assortment-guide",
+    "custom-fightwear-tech-pack-mma-bjj-design-brief",
+    "custom-fightwear-order-timeline-2027-events"
+  ],
+  "links": [
+    [
+      "Custom sublimated rash guards",
+      "/customization/sublimated-rash-guards"
+    ],
+    [
+      "Custom BJJ and MMA shorts",
+      "/customization/sublimated-bjj-mma-shorts"
+    ],
+    [
+      "Sampling and project-specific MOQ",
+      "/resources/custom-fightwear-sampling-moq"
+    ]
+  ],
+  "sources": [
+    {
+      "label": "IBJJF Uniform Requirements",
+      "url": "https://ibjjf.com/uniform",
+      "note": "Official reference checked December 9, 2026. Rule and testing references do not establish product approval or tested performance."
+    },
+    {
+      "label": "IBJJF 2027 No-Gi Uniform Photo Guide",
+      "url": "https://ibjjf.com/rule-changes-2027/no-gi-uniform",
+      "note": "Official reference checked December 9, 2026. Rule and testing references do not establish product approval or tested performance."
+    },
+    {
+      "label": "IMMAF Adult MMA Competition Rules and Procedures summary",
+      "url": "https://immaf.org/wp-content/uploads/2026/10/ENG_2026_IMMAF_Adult_MMA_Rules_Summary.pdf",
+      "note": "Official reference checked December 9, 2026. Rule and testing references do not establish product approval or tested performance."
+    },
+    {
+      "label": "AATCC Testing and Standards",
+      "url": "https://www.aatcc.org/testing",
+      "note": "Official reference checked December 9, 2026. Rule and testing references do not establish product approval or tested performance."
+    }
+  ]
+}
