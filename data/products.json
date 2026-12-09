@@ -21,6 +21,28 @@
   ],
   "products": [
     {
+      "id": "ice-mesh-silicone-grip-rash-guard",
+      "categoryId": "sublimated-rash-guards",
+      "name": "Ice-Mesh Silicone-Grip Rash Guard",
+      "image": "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/front-v1.webp",
+      "images": [
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/front-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/back-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/hem-grip-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/hem-overview-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/mesh-hem-junction-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/collar-detail-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/mesh-seam-v1.webp"
+      ],
+      "description": "Develop custom BJJ and MMA rash guards with side mesh, raglan sleeves and a silicone-grip hem reference. Plan colors, authorized branding, fit and samples with TONTON.",
+      "features": [
+        "Full-Length Side Mesh",
+        "Internal Silicone-Grip Hem Reference",
+        "Raglan Short Sleeves",
+        "OEM / ODM Sample Development"
+      ]
+    },
+    {
       "id": "aero-block-short-sleeve-rash-guard",
       "categoryId": "sublimated-rash-guards",
       "name": "Aero-Block Short-Sleeve Mesh Rash Guard",
@@ -433,7 +455,7 @@
       "description": "Matte white compression training top with raglan sleeves and flat seams, developed for private-label BJJ, MMA and gym collections.",
       "features": [
         "85% Polyester / 15% Spandex Brief",
-        "220\u2013250 GSM Development Range",
+        "220–250 GSM Development Range",
         "Private Label OEM/ODM",
         "Sample Opacity & Fit Checks"
       ]
@@ -538,7 +560,7 @@
     {
       "id": "custom-logo-shorts",
       "categoryId": "sublimated-bjj-mma-shorts",
-      "name": "Men\u2019s Custom MMA Fight Shorts",
+      "name": "Men’s Custom MMA Fight Shorts",
       "image": "assets/products/grappling-shorts-products/custom-competition-shorts-main-v3.webp",
       "images": [
         "assets/products/grappling-shorts-products/custom-competition-shorts-main-v3.webp",

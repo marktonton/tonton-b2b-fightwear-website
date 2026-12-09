@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://www.tontongear.com/products/ice-mesh-silicone-grip-rash-guard#product",
+      "name": "Ice-Mesh Silicone-Grip Rash Guard",
+      "description": "Develop custom BJJ and MMA rash guards with side mesh, raglan sleeves and a silicone-grip hem reference. Plan colors, authorized branding, fit and samples with TONTON.",
+      "url": "https://www.tontongear.com/products/ice-mesh-silicone-grip-rash-guard",
+      "image": [
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/front-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/back-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/hem-grip-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/hem-overview-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/mesh-hem-junction-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/collar-detail-v1.webp",
+        "https://assets.tontongear.com/assets/products/ice-mesh-silicone-grip-rash-guard/mesh-seam-v1.webp"
+      ],
+      "category": "Custom short-sleeve BJJ and MMA rash guard",
+      "color": "Navy / ice-grey / ice-blue / neon yellow"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tontongear.com/products/ice-mesh-silicone-grip-rash-guard#webpage",
+      "url": "https://www.tontongear.com/products/ice-mesh-silicone-grip-rash-guard",
+      "name": "Ice-Mesh Silicone-Grip Rash Guard",
+      "dateModified": "2026-12-09",
+      "mainEntity": {
+        "@id": "https://www.tontongear.com/products/ice-mesh-silicone-grip-rash-guard#product"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tontongear.com/products/ice-mesh-silicone-grip-rash-guard#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can the colors and branding be customized?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send your authorized logos, color references and panel map. The supplied photographs show FlowTek and Yippy Yayas sample markings; they are reference details, not a claim of brand ownership or partnership. Confirm branding rights before reproduction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the hem grip guarantee that the shirt will not ride up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The supplied sample includes an internal silicone-grip hem reference. Check grip comfort, hem tension, movement and compatibility with the intended shorts during sample fitting. Performance depends on the approved construction and fit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are composition, fabric weight and stitch count confirmed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No fiber percentages, GSM or exact four-needle six-thread construction are confirmed here. Agree the body and mesh specifications, seam method, measurements and tolerances in the written sample record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this rash guard approved for competition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No competition approval is claimed. Check the current rules of the named organizer and division for color, coverage and permitted construction before approving a competition version."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should be checked on the physical sample?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check body and sleeve fit, mesh position, stretch opacity, seam comfort, hem grip tension, artwork, labels and washing behavior. Record corrections before bulk approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I request quantities and a sample schedule?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send the intended use, style, colorway, quantity by size, artwork status, destination and sample requirements through the Project Builder. Confirm project-specific MOQ, pricing and timing in the written response."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Products",
+          "item": "https://www.tontongear.com/products"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rash Guards",
+          "item": "https://www.tontongear.com/products/category/rash-guards"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ice-Mesh Silicone-Grip Rash Guard",
+          "item": "https://www.tontongear.com/products/ice-mesh-silicone-grip-rash-guard"
+        }
+      ]
+    }
+  ]
+}
