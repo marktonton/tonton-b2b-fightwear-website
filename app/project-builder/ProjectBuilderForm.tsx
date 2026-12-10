@@ -2,7 +2,7 @@
 
 import { parseAllocation, allocationSummary, allocationTotals } from '../../lib/size-allocation';
 
-import { getDiscoveryAttribution } from '../../lib/traffic-attribution';
+import { getDiscoveryAttribution, REPORTED_DISCOVERY } from '../../lib/traffic-attribution';
 
 import { sendAnalyticsEvent } from '../../lib/analytics';
 
@@ -90,6 +90,7 @@ function recordBuilderEvent(action: string, product: string, source: string, ref
 
 export default function ProjectBuilderForm() {
   const [form, setForm] = useState(initial);
+  const [reportedDiscovery, setReportedDiscovery] = useState('');
   const [copyState, setCopyState] = useState('Copy specification');
   const [referenceProduct, setReferenceProduct] = useState('');
   const [entrySource, setEntrySource] = useState('Direct visit');
@@ -150,6 +151,7 @@ export default function ProjectBuilderForm() {
     `Product: ${form.product}`,
     `Reference product: ${referenceProduct || 'Not specified'}`,
     `Entry source: ${entrySource}`,
+    `How you found TONTON (self-reported): ${reportedDiscovery || 'Not provided'}`,
     `Estimated quantity: ${form.quantity}`,
     `Intended use: ${form.use}`,
     `Construction direction: ${form.construction}`,
@@ -159,7 +161,7 @@ export default function ProjectBuilderForm() {
     `Size range: ${form.sizes || 'To be confirmed'}`,
     `Destination: ${form.destination || 'To be confirmed'}`,
     `Additional notes: ${form.notes || 'None'}`,
-  ].join('\n'), [form, contact, referenceProduct, entrySource]);
+  ].join('\n'), [form, contact, referenceProduct, entrySource, reportedDiscovery]);
   const whatsapp = `https://wa.me/8617722438678?text=${encodeURIComponent(summary)}`;
   const email = `mailto:gary@tontonsportswear.com?subject=${encodeURIComponent(`Custom ${form.product} project brief`)}&body=${encodeURIComponent(summary)}`;
 
@@ -214,6 +216,7 @@ export default function ProjectBuilderForm() {
     payload.set('notes', form.notes.trim());
     payload.set('referenceProduct', referenceProduct);
     payload.set('entrySource', entrySource);
+    payload.set('reportedDiscovery', reportedDiscovery);
     const discovery = getDiscoveryAttribution();
     payload.set('discoverySource', discovery.discovery_source);
     payload.set('discoveryLanding', discovery.discovery_landing);
@@ -279,6 +282,7 @@ export default function ProjectBuilderForm() {
           <label>Company <span>optional</span><input value={contact.company} onChange={(event) => setContactValue('company', event.target.value)} autoComplete="organization" placeholder="Brand, gym or company" /></label>
           <label>Email<input type="email" value={contact.email} onChange={(event) => setContactValue('email', event.target.value)} autoComplete="email" placeholder="you@company.com" required /></label>
           <label>WhatsApp / phone <span>optional</span><input type="tel" value={contact.phone} onChange={(event) => setContactValue('phone', event.target.value)} autoComplete="tel" placeholder="+1 234 567 8900" /></label>
+          <label>How did you find TONTON? <span>optional</span><select value={reportedDiscovery} onChange={(event) => setReportedDiscovery(event.target.value)}><option value="">Prefer not to say</option>{REPORTED_DISCOVERY.map(source => <option key={source}>{source}</option>)}</select></label>
           <label className="project-builder-contact-file">Logo or reference file <span>optional · PNG, JPG, WEBP, PDF or AI · max 4MB</span><input ref={attachmentInput} type="file" aria-invalid={!!fileError} aria-describedby={fileError ? 'project-builder-file-error' : undefined} accept=".png,.jpg,.jpeg,.webp,.pdf,.ai,image/png,image/jpeg,image/webp,application/pdf,application/postscript" onChange={(event) => selectAttachment(event.target.files?.[0] ?? null)} />{attachment && <span>Selected: {attachment.name}</span>}{fileError && <span id="project-builder-file-error" role="alert">{fileError}</span>}{(attachment || fileError) && <button type="button" onClick={() => { if (attachmentInput.current) attachmentInput.current.value = ''; selectAttachment(null); }}>Remove file</button>}</label>
           <label className="project-builder-honeypot" aria-hidden="true">Website<input value={website} onChange={(event) => setWebsite(event.target.value)} tabIndex={-1} autoComplete="off" /></label>
         </div>

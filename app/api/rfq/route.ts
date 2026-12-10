@@ -1,4 +1,4 @@
-import { DISCOVERY_SOURCES } from '../../../lib/traffic-attribution';
+import { DISCOVERY_SOURCES, REPORTED_DISCOVERY } from '../../../lib/traffic-attribution';
 import { randomUUID } from 'node:crypto';
 import { NextResponse } from 'next/server';
 
@@ -77,6 +77,7 @@ export async function POST(request: Request) {
     referenceProduct: readText(formData, 'referenceProduct', 240),
     entrySource: readText(formData, 'entrySource', 160),
     discoverySource: readText(formData, 'discoverySource', 30),
+    reportedDiscovery: readText(formData, 'reportedDiscovery', 80),
     discoveryLanding: readText(formData, 'discoveryLanding', 200),
   };
 
@@ -123,8 +124,10 @@ export async function POST(request: Request) {
     ['WhatsApp / phone', fields.phone || 'Not provided'],
     ['Product', fields.product],
     ['Reference product', fields.referenceProduct || 'Not specified'],
-    ['Entry source', fields.entrySource || 'Direct visit'],
+    ['Entry source (website CTA)', fields.entrySource || 'Direct visit'],
+    ['How the buyer found TONTON (self-reported)', REPORTED_DISCOVERY.find(source => source === fields.reportedDiscovery) || 'Not provided'],
     ['Discovery source (browser-reported)', DISCOVERY_SOURCES.find(source => source === fields.discoverySource) || 'Unknown'],
+    ['Attribution note', 'Browser-reported direct means no recognized external source was available in this session. It does not rule out search, AI, email or a shared link. Self-reported discovery is separate and unverified.'],
     ['Discovery landing page', /^\/[a-zA-Z0-9/_-]*$/.test(fields.discoveryLanding) ? fields.discoveryLanding : 'Unknown'],
     ['Estimated quantity', fields.quantity],
     ['Intended use', fields.intendedUse],

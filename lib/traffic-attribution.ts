@@ -1,5 +1,6 @@
 // Store only a controlled source label and a path, never prompts, contact data or raw queries.
 export const DISCOVERY_SOURCES = ['chatgpt', 'claude', 'perplexity', 'copilot', 'gemini', 'google', 'bing', 'other', 'direct'] as const;
+export const REPORTED_DISCOVERY = ['Google search', 'Bing search', 'ChatGPT / AI assistant', 'Instagram / social media', 'Alibaba', 'Referral', 'Returning customer', 'Other'] as const;
 export type DiscoverySource = (typeof DISCOVERY_SOURCES)[number];
 type Attribution = { discovery_source: DiscoverySource; discovery_landing: string };
 const STORAGE_KEY = 'tonton-discovery-v1';

@@ -13,7 +13,7 @@ function ConversionTracker() {
   useEffect(() => {
     getDiscoveryAttribution();
     sendEvent('page_view', {
-      page_location: window.location.href,
+      page_location: `${window.location.origin}${pathname}`,
       page_path: pathname,
       page_title: document.title,
     });

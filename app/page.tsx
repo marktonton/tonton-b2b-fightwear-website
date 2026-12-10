@@ -497,7 +497,7 @@ export default function HomePage() {
                 key={i} 
                 src={resolveImage(src)} 
                 className={i === currentFactory ? 'active' : ''} 
-                alt={`Factory ${i}`} 
+                alt={`TONTON garment manufacturing facility — supplied workshop photograph ${i + 1}`}
               />
             ))}
           </div>
