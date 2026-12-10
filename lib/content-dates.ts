@@ -1,6 +1,7 @@
 export const CONTENT_REVIEW_DATE = '2026-09-15';
 
 export const ROUTE_LAST_MODIFIED: Record<string, string> = {
+  '/products/mono-script-grip-hem-rash-guard': '2026-12-10',
   '/products/ice-mesh-silicone-grip-rash-guard': '2026-12-09',
   '/products/aero-block-short-sleeve-rash-guard': '2026-12-01',
   '/products/urban-shadow-short-sleeve-rash-guard': '2026-11-27',

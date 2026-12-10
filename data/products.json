@@ -21,6 +21,29 @@
   ],
   "products": [
     {
+      "id": "mono-script-grip-hem-rash-guard",
+      "categoryId": "sublimated-rash-guards",
+      "name": "Mono-Script Grip-Hem Rash Guard",
+      "image": "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/front-v1.webp",
+      "images": [
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/front-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/back-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/printed-sleeve-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/hem-detail-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/grip-hem-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/back-raglan-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/plain-sleeve-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/sleeve-fit-v1.webp"
+      ],
+      "description": "Develop custom black BJJ and MMA rash guards with asymmetric sleeve artwork, raglan construction and a grip-hem reference. Plan fit, branding and samples with TONTON.",
+      "features": [
+        "Asymmetric Sleeve Artwork",
+        "Raglan Short Sleeves",
+        "Internal Grip-Hem Reference",
+        "OEM / ODM Sample Development"
+      ]
+    },
+    {
       "id": "ice-mesh-silicone-grip-rash-guard",
       "categoryId": "sublimated-rash-guards",
       "name": "Ice-Mesh Silicone-Grip Rash Guard",

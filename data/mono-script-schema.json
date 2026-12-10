@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://www.tontongear.com/products/mono-script-grip-hem-rash-guard#product",
+      "name": "Mono-Script Grip-Hem Rash Guard",
+      "description": "Develop custom black BJJ and MMA rash guards with asymmetric sleeve artwork, raglan construction and a grip-hem reference. Plan fit, branding and samples with TONTON.",
+      "url": "https://www.tontongear.com/products/mono-script-grip-hem-rash-guard",
+      "image": [
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/front-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/back-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/printed-sleeve-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/hem-detail-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/grip-hem-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/back-raglan-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/plain-sleeve-v1.webp",
+        "https://assets.tontongear.com/assets/products/mono-script-grip-hem-rash-guard/sleeve-fit-v1.webp"
+      ],
+      "category": "Custom short-sleeve BJJ and MMA rash guard",
+      "color": "Black / charcoal / white"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tontongear.com/products/mono-script-grip-hem-rash-guard#webpage",
+      "url": "https://www.tontongear.com/products/mono-script-grip-hem-rash-guard",
+      "name": "Mono-Script Grip-Hem Rash Guard",
+      "dateModified": "2026-12-10",
+      "mainEntity": {
+        "@id": "https://www.tontongear.com/products/mono-script-grip-hem-rash-guard#product"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tontongear.com/products/mono-script-grip-hem-rash-guard#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can the asymmetric sleeve artwork be customized?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Brief the repeated sleeve pattern, plain sleeve graphics, chest lettering and back emblem separately. Supply authorized logos and approve a product-specific panel layout before sampling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the grip hem prevent all riding up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No such guarantee is made. The sample shows an internal grip strip. Confirm its material, width, tension, skin comfort, washing behavior and compatibility with the intended shorts on the physical sample."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the fabric composition and weight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fiber percentages and GSM have not been confirmed for this reference. Specify body fabric, stretch direction, opacity and hand feel in the project brief and record the approved material before production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the seams four-needle six-thread flatlock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The photographs show visible flat seams around the raglan panels and hems. Confirm the exact stitch method, thread and seam allowance on the approved sample; photographs alone do not establish a needle or thread count."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this rash guard competition approved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No organizer approval is claimed. Confirm the current requirements of the named event and division for color, coverage and permitted garment construction before approving a competition version."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I send for a project quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Provide intended use, quantity by size and colorway, authorized artwork, fit reference, destination and sample priorities. Confirm MOQ, price and timeline in the written project response."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Products",
+          "item": "https://www.tontongear.com/products"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rash Guards",
+          "item": "https://www.tontongear.com/products/category/rash-guards"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mono-Script Grip-Hem Rash Guard",
+          "item": "https://www.tontongear.com/products/mono-script-grip-hem-rash-guard"
+        }
+      ]
+    }
+  ]
+}
