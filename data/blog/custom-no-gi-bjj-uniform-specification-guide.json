@@ -1,265 +1,205 @@
 {
   "slug": "custom-no-gi-bjj-uniform-specification-guide",
-  "title": "Custom No-Gi BJJ Uniform: A Competition Specification Guide for Gyms and Brands",
-  "seoTitle": "Custom No-Gi BJJ Uniform Specification Guide | TONTON",
+  "title": "How to Build a Competition-Aware Custom No-Gi BJJ Fightwear Capsule for 2027",
+  "seoTitle": "Custom No-Gi BJJ Fightwear: 2027 Capsule Guide",
   "builderProduct": "Coordinated Team Kit",
   "category": "Academy Buying Guide",
-  "description": "Learn how to specify a custom no-gi BJJ uniform, from IBJJF checks and rash guard fit to shorts, artwork, sampling, care labels and reorder control.",
-  "answer": "A custom no-gi BJJ uniform combines a rash guard and grappling shorts with coordinated artwork and separate garment specifications. Define the intended event and rule edition first, then approve fit, materials, seams, measurements, labels and a physical sample. Keep the approved size chart, artwork revision and quantity allocation for bulk production and reorders.",
+  "description": "Plan custom no-gi BJJ fightwear for academies and brands. Check rules, rash guards, grappling shorts, sizing, samples, MOQ, and reorders.",
+  "answer": "A custom no-gi BJJ fightwear capsule should be planned in six steps: identify the event or training use, translate the applicable rules into garment requirements, select the rash guard and shorts construction, allocate sizes and quantities, approve a worn sample, and retain the specification for reorders. The artwork should support those decisions rather than replace them.",
   "published": "2026-11-20",
-  "updated": "2026-11-23",
+  "updated": "2026-12-12",
   "author": "TONTON",
   "hero": {
     "src": "/assets/products/customer-production-proof/customer-kuzushi-rash-guard-event-wear.webp",
     "alt": "Customer-supplied photograph of a KUZUSHI rash guard worn with grappling shorts at an event",
     "caption": "Customer-supplied garment reference. This photograph illustrates fit and team branding; it does not establish approval for an IBJJF event."
   },
-  "basis": "Based on TONTON product and sampling references and official IBJJF, FTC and AATCC information checked November 20, 2026. Event requirements and manufacturing choices are identified separately.",
+  "basis": "Updated and fact-checked December 12, 2026 against TONTON product and planning references and official IBJJF, IMMAF and ABC sources. First published November 20, 2026. Rules depend on the organizer, event, division and applicable edition; product specifications and commercial terms require project-specific confirmation.",
   "sections": [
     {
-      "id": "what-should-a-custom-no-gi-bjj-uniform-include",
-      "title": "What should a custom no-gi BJJ uniform include?",
+      "id": "capsule-scope",
+      "title": "A focused capsule for an academy or private-label brand",
       "paragraphs": [
-        "A practical custom kit normally includes two linked garments:",
-        "The two pieces should look like one team system, but they should not be treated as one identical construction. A rash guard needs next-to-skin stretch, seam comfort, and torso coverage. Shorts need secure waist control and movement through shots and scrambles.",
-        "TONTON supports the development of custom sublimated rash guards and BJJ/MMA shorts as separate product specifications while coordinating artwork, colors, sponsor placement, labels, and packaging."
-      ],
-      "bullets": [
-        "A close-fitting rash guard with an agreed sleeve length, body coverage, fabric direction, seam construction, artwork, and size chart.",
-        "Grappling shorts or compression shorts with an agreed length, waistband, closure, pocket treatment, side opening, liner, and logo placement."
+        "For a small academy, a practical capsule may contain one custom rash guard direction, one shorts direction, and a controlled set of colors or rank variants. For a private-label brand, the same structure can become a small collection with clear SKUs, labels, packaging, and a repeatable size chart. Neither route should assume that a training garment is automatically legal for a particular competition."
       ]
     },
     {
-      "id": "how-do-you-check-the-rules-before-designing-a-competition-kit",
-      "title": "How do you check the rules before designing a competition kit?",
+      "id": "why-should-you-start-with-the-rule-set-instead-of-the-artwork",
+      "title": "Why should you start with the rule set instead of the artwork?",
       "paragraphs": [
-        "First, identify the exact event, division, gender category, and rule set. A gym’s training uniform can be more flexible than a competition uniform, and one organization’s requirements may not apply to another.",
-        "The IBJJF uniform page describes elastic, close-fitting rash guards that cover the torso to the shorts waistband, with specified base and rank colors. For men’s shorts, it gives a half-thigh-to-knee length range and restrictions on pockets, exposed drawcords, zippers, buttons and hazardous hard parts. Check the complete division-specific wording before approving the garment.",
-        "Rule timing matters. As checked November 20, 2026, IBJJF also publishes a separate 2027 change notice effective January 1, 2027. Record the event date and applicable edition in your artwork and sample approval. An announced future change is not the rule for every current event."
+        "A rulebook can affect colors, torso coverage, shorts length, pockets, cords, closures, metal or plastic components, and the use of compression layers. These details influence the pattern, artwork area, trim, and sample review. ",
+        "The IBJJF no-gi uniform page states that shirts or rash guards must be elastic, skin-tight, long enough to cover the torso to the shorts’ waistband, and use specified colors and rank-color requirements. The IBJJF 2027 no-gi photo guide, checked on December 12, 2026, provides forthcoming belt-specific color and shorts-length guidance. Read it alongside the applicable event instructions and current uniform restrictions on pockets, cords, closures and hard components. ",
+        "Those are IBJJF-specific requirements. If the capsule is intended for another organization, use that organization’s current rules instead. For MMA, the IMMAF 2026 Adult MMA Rules Summary identifies equipment and corner-colour requirements that are not interchangeable with IBJJF no-gi rules. The Association of Boxing Commissions Unified Rules page also maintains official MMA documents; the sanctioning commission and event notice control the applicable interpretation. The IMMAF document is a non-controlling summary; the full rules or authorized procedure prevail if they conflict.",
+        "Rule-to-product principle: record the organization, division, rule version, verification date, and garment consequences in the brief before approving colors or trims. "
       ],
       "links": [
         [
-          "IBJJF official uniform requirements",
+          "IBJJF no-gi uniform page",
           "https://ibjjf.com/uniform"
         ],
         [
-          "IBJJF changes effective January 1, 2027",
-          "https://ibjjf.com/rule-changes-2027"
+          "IBJJF 2027 no-gi photo guide",
+          "https://ibjjf.com/rule-changes-2027/no-gi-uniform"
+        ],
+        [
+          "IMMAF 2026 Adult MMA Rules Summary",
+          "https://immaf.org/wp-content/uploads/2026/10/ENG_2026_IMMAF_Adult_MMA_Rules_Summary.pdf"
+        ],
+        [
+          "Association of Boxing Commissions Unified Rules page",
+          "https://www.abcboxing.com/unified-rules/"
         ]
       ]
     },
     {
-      "id": "officially-confirmed-fact-vs-general-development-advice",
-      "title": "Officially confirmed fact vs. general development advice",
-      "paragraphs": [],
+      "id": "which-garments-belong-in-a-custom-no-gi-bjj-capsule",
+      "title": "Which garments belong in a custom no-gi BJJ capsule?",
+      "paragraphs": [
+        "There is no universal capsule. Select the smallest set that serves the intended use and can be sized, sampled, stocked, and reordered consistently.",
+        "TONTON’s published custom directions include sublimated rash guards, BJJ/MMA shorts, high-split 2-in-1 grappling shorts, and coordinated team-kit development. Product pages are reference points, not proof that every custom combination has the same construction. Confirm the selected style and approved sample."
+      ],
       "table": {
-        "caption": "Officially confirmed fact vs. general development advice",
+        "caption": "Which garments belong in a custom no-gi BJJ capsule?",
         "columns": [
-          "Topic",
-          "Evidence status",
-          "What to do"
+          "Capsule component",
+          "Best suited to",
+          "Key decisions",
+          "Check on the sample"
         ],
         "rows": [
           [
-            "No-gi rash guard coverage and permitted color directions",
-            "IBJJF requirement on its official uniform page",
-            "Compare final artwork and coverage with the current rule set."
+            "Custom rash guard",
+            "No-gi training, academy identity, team orders, private label",
+            "Short or long sleeve, close fit, fabric direction, torso length, seams, hem grip, artwork",
+            "Coverage to the waistband, opacity under stretch, sleeve reach, seam comfort, print placement"
           ],
           [
-            "Shorts length, pockets, exposed drawstrings, zippers, and hard components",
-            "IBJJF requirement on its official uniform page",
-            "Remove or secure features that conflict with the applicable rules."
+            "Custom grappling shorts",
+            "No-gi training, competition-aware teamwear, retail collections",
+            "Length, split, waistband, closure, pockets, liner option, logo positions",
+            "Knee relationship, movement, closure security, pocket treatment, cords and trim"
           ],
           [
-            "Fabric weight, fiber blend, seam type, and hem grip",
-            "Project-specific development choices",
-            "Confirm composition, GSM, stretch, recovery, and finishing on the sample."
+            "2-in-1 grappling shorts",
+            "Buyers who want an outer shell plus an inner layer",
+            "Shell, liner coverage, split height, waistband, drawcord, liner artwork",
+            "Shell-to-liner movement, coverage during scrambles, waistband comfort, event suitability"
           ],
           [
-            "“Competition-ready” wording",
-            "Not a universal certification",
-            "Use only after the specific event and approved garment have been checked."
-          ],
-          [
-            "Care instructions",
-            "Market and garment compliance matter",
-            "Use instructions supported by evidence for the finished garment."
+            "Team or private-label details",
+            "Academies, teams, and brands",
+            "Labels, names, sponsor placement, packing, SKU naming",
+            "Correct placement, size identification, artwork version, packing accuracy"
           ]
         ]
       }
     },
     {
-      "id": "how-should-you-specify-the-custom-bjj-rash-guard",
-      "title": "How should you specify the custom BJJ rash guard?",
+      "id": "how-do-you-choose-between-a-rash-guard-outer-shorts-and-2-in-1-shorts",
+      "title": "How do you choose between a rash guard, outer shorts, and 2-in-1 shorts?",
       "paragraphs": [
-        "Start with the user and movement pattern rather than the graphic. A team that trains several times a week may need a different fit and seam priority from a lifestyle-oriented private-label brand.",
-        "Record these decisions in the brief:",
-        "TONTON’s custom rash guard development page identifies a supplied 220 GSM, 85% polyester / 15% spandex reference for one product direction, while making clear that final composition, weight, hand feel, and stretch are confirmed for the selected project. One reference specification should not be copied into every style without approval."
-      ],
-      "bullets": [
-        "Short sleeve or long sleeve",
-        "Adult, youth, or separate women’s fit direction",
-        "Chest, torso, shoulder, sleeve, and hem measurements",
-        "Desired compression level and stretch direction",
-        "Fabric composition and weight to be confirmed for the selected style",
-        "Flatlock or other seam construction to be reviewed on the sample",
-        "Optional mesh placement, if required and appropriate for the design",
-        "Optional silicone hem grip, including width and placement",
-        "Neck label, care label, sponsor marks, and packaging"
-      ],
-      "links": [
-        [
-          "custom rash guard development page",
-          "/customization/sublimated-rash-guards"
-        ]
-      ]
-    },
-    {
-      "id": "what-should-you-check-on-the-rash-guard-sample",
-      "title": "What should you check on the rash guard sample?",
-      "paragraphs": [
-        "Wear-test the garment through pummeling, shrimping, bridging, framing, and repeated overhead movement. Check whether the neckline stays comfortable, the torso remains long enough, the sleeves restrict reach, and seams feel smooth against the skin. If a hem grip is included, check ride-up, skin contact, stretch, and wash performance before approving it as a selling point.",
-        "Do not describe a mesh panel as “breathable” in a technical or tested sense unless you have evidence for that claim. A mesh appearance shows construction; it does not prove a measured moisture or airflow result."
-      ],
-      "links": [
-        [
-          "Review the sample approval checklist",
-          "/blog/custom-fightwear-sample-approval-checklist#checklist"
-        ]
-      ]
-    },
-    {
-      "id": "which-grappling-shorts-construction-should-you-choose",
-      "title": "Which grappling shorts construction should you choose?",
-      "paragraphs": [
-        "Choose shorts according to use, coverage, and rule constraints before finalizing the artwork. The following comparison is a development framework, not a claim that one style is best for every athlete.",
-        "TONTON’s high-split 2-in-1 grappling shorts reference shows one direction using a four-way-stretch outer shell and a supplied 250 GSM milk-silk liner reference. Confirm the actual liner composition, weight, length, waistband system, side split, and event suitability on the approved project sample."
+        "Choose a custom rash guard when close coverage and an academy or brand identity are central. Choose outer grappling shorts when the buyer wants a single shell and a simpler layer system. Choose 2-in-1 grappling shorts when an inner layer and outer-shell mobility are priorities, provided the selected event permits that configuration.",
+        "TONTON’s high-split reference describes a quick-dry four-way-stretch shell, a 250gsm milk-silk liner, and an anti-slip waistband. Treat these as published reference-product details, not automatic specifications for a new capsule. Ask for the actual fabric and construction record for the chosen style."
       ],
       "table": {
-        "caption": "Which grappling shorts construction should you choose?",
+        "caption": "How do you choose between a rash guard, outer shorts, and 2-in-1 shorts?",
         "columns": [
-          "Construction",
-          "Suitable for",
-          "Advantages to review",
-          "Not ideal when"
+          "Choose this direction",
+          "It may suit",
+          "It may not suit"
         ],
         "rows": [
           [
-            "Outer fight shorts",
-            "MMA, striking, BJJ training, and flexible team programs",
-            "Branding surface, adjustable waist, and freedom around the legs",
-            "You need built-in close coverage or a competition-specific compression layer."
+            "Custom rash guard",
+            "No-gi practice, team identity, private-label tops, coordinated kits",
+            "Projects that have not defined fit, torso coverage, or the controlling event rules"
           ],
           [
-            "High-split 2-in-1 shorts",
-            "Grappling, wrestling-influenced movement, and training programs",
-            "Outer-shell mobility with an inner compression layer",
-            "The event prohibits a feature, liner fit is wrong, or length conflicts with rules."
+            "Outer grappling shorts",
+            "Buyers seeking a lighter single layer and straightforward SKU planning",
+            "Buyers who need built-in liner coverage or have not checked closure and pocket requirements"
           ],
           [
-            "Longer grappling shorts",
-            "Buyers prioritizing thigh coverage and a conservative training fit",
-            "More coverage and a straightforward team silhouette",
-            "The athlete needs a shorter, high-mobility cut."
-          ],
-          [
-            "Compression shorts under shorts",
-            "Training and permitted competition combinations",
-            "Close fit underneath and a coordinated base layer",
-            "Color, length, or combination conflicts with the organizer’s rules."
+            "2-in-1 grappling shorts",
+            "Mixed training, grappling, and buyers who prefer shell-plus-liner construction",
+            "Events or athletes for whom the extra layer, color, length, or construction is unsuitable"
           ]
         ]
-      },
+      }
+    },
+    {
+      "id": "what-should-an-academy-or-brand-include-in-the-product-brief",
+      "title": "What should an academy or brand include in the product brief?",
+      "paragraphs": [
+        "Use one brief for the commercial project, but specify each garment separately.",
+        "1. Define the use case: Write “daily training,” “IBJJF-focused competition preparation,” “MMA gym training,” “team uniform,” or “retail capsule” rather than using only “fightwear.” If multiple uses apply, identify which garment is for which use.",
+        "2. Record the rule source: List the organization, division, event, rulebook URL, rule version, and date checked. Mark every requirement as official rule fact, buyer preference, or general industry suggestion. This prevents a design preference from being mistaken for a competition rule.",
+        "3. Separate top and shorts specifications: Record sleeve length, body length, fabric direction, opacity, seams, hem treatment, shorts length, split, waistband, closure, pockets, liner, cords, labels, and artwork positions. Matching graphics do not mean matching fabrics or identical measurements.",
+        "4. Build a real size and quantity list: TONTON’s size and quantity planning guide recommends recording rash guard and shorts sizes separately. A member may wear different sizes in the two garments. Keep adult and youth fit groups, sleeve variants, and colorways separate. Do not use a generic size ratio as a substitute for a roster or documented sales forecast.",
+        "5. Define the sample approval test: The sample should be checked by representative wearers, not only viewed on a screen. Review torso coverage, stretch opacity, shoulder and hip movement, waistband security, liner interaction, seam comfort, artwork scale, label content, and the rule-sensitive details."
+      ],
       "links": [
         [
-          "high-split 2-in-1 grappling shorts reference",
-          "/products/high-split-grappling-shorts"
+          "size and quantity planning guide",
+          "/resources/custom-fightwear-size-quantity-planning"
         ]
       ]
     },
     {
-      "id": "what-artwork-and-branding-information-should-a-team-provide",
-      "title": "What artwork and branding information should a team provide?",
+      "id": "what-is-the-right-sampling-and-moq-process",
+      "title": "What is the right sampling and MOQ process?",
       "paragraphs": [
-        "A strong artwork pack reduces revisions and makes repeat orders easier. Provide vector logo files, brand colors, academy and sponsor hierarchy, front/back/sleeve/side-panel placements, event restrictions, label artwork, packing requirements, and the final artwork revision number.",
-        "Review artwork at panel seams, side openings, sleeve joins, waistbands, and curved areas. A design that looks correct on a flat mockup may need adjustment when it is cut and assembled. Keep the approved mockup and physical sample together; the image alone does not define fit or construction."
-      ]
-    },
-    {
-      "id": "what-should-the-sampling-and-moq-checklist-contain",
-      "title": "What should the sampling and MOQ checklist contain?",
-      "paragraphs": [
-        "Before asking for a quote, prepare the same information for every supplier:",
-        "TONTON’s sampling and MOQ guide states that selected custom projects start from 10 pieces, while also explaining that the applicable minimum depends on style, design, colorway, size allocation, and project requirements. Its advertised 3–7 day sample target begins after usable artwork and product details are confirmed; sourcing, new patterns, and revisions can change the schedule. Use the written quotation, not a generic starting number, as the commercial reference."
+        "The right process is to confirm the product brief first, then request the applicable sample route and MOQ in writing. TONTON’s site advertises selected custom projects from 10 pieces and a target sample window of 3–7 days after product details and usable artwork are confirmed. Those are starting points, not a universal promise for every style, colorway, size mix, or revision.",
+        "The custom fightwear sampling and MOQ guide should be used alongside a project-specific quote. Ask the quote to identify:",
+        "Use the TONTON Project Builder to submit a structured brief. Do not collect customer payments or announce a launch date until the specification, sample, quantity, MOQ, and schedule are confirmed."
       ],
       "bullets": [
-        "Product type and construction",
-        "Intended use: training, academy membership, competition, retail, or private label",
-        "Quantity by style, color, and size",
-        "Adult/youth or men’s/women’s fit requirements",
-        "Artwork status and logo files",
-        "Fabric and construction priorities",
-        "Labels, packaging, and barcode requirements",
-        "Destination country and target delivery date",
-        "Sample requirements and expected revision rounds",
-        "Inspection points and wash-test requirements, if applicable"
+        "Garment style and construction;",
+        "Fabric or material direction;",
+        "Artwork and logo version;",
+        "Quantity by garment, size, color, and design;",
+        "Sample charges and revision basis;",
+        "Labels, packaging, and shipping assumptions;",
+        "Target timing after all details are confirmed;",
+        "Reorder reference and any changes that must be rechecked."
       ],
       "links": [
         [
-          "sampling and MOQ guide",
+          "custom fightwear sampling and MOQ guide",
           "/resources/custom-fightwear-sampling-moq"
+        ],
+        [
+          "TONTON Project Builder",
+          "/project-builder"
         ]
       ]
     },
     {
-      "id": "how-should-private-label-brands-handle-labels-and-care-claims",
-      "title": "How should private-label brands handle labels and care claims?",
+      "id": "how-can-a-private-label-brand-make-the-capsule-easier-to-reorder",
+      "title": "How can a private-label brand make the capsule easier to reorder?",
       "paragraphs": [
-        "Private-label sellers should treat labels as part of product compliance and customer experience. Confirm fiber content, country-of-origin requirements, brand identity, size information, care instructions, and market-specific obligations with the responsible compliance professional or importer.",
-        "For covered U.S. apparel, FTC guidance calls for attached care instructions supported by a reasonable basis. Review the finished garment and its components when agreeing washing, drying and ironing directions. Consult the official rule and compliance guidance for the product and market.",
-        "For sublimated or dark-colored fightwear, agree any required test method and acceptance criteria before making durability claims. AATCC TM15 summarizes acid-perspiration colorfastness testing; a published method is not proof that this garment was tested or that it resists every kind of fading."
-      ],
-      "links": [
-        [
-          "FTC Care Labeling Rule",
-          "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods/"
-        ],
-        [
-          "clothing care-label compliance guidance",
-          "https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule/"
-        ],
-        [
-          "AATCC TM15 summary",
-          "https://members.aatcc.org/store/tm15/482/"
-        ]
+        "Treat the first order as a specification system, not just a launch graphic. Keep the approved sample, measurement chart, fabric record, artwork files, color references, label copy, packing instructions, SKU names, and size allocation together.",
+        "For a team, record which member receives which top and shorts size. For a retail brand, track sell-through or preorder evidence by garment and size rather than applying a universal ratio. State whether spares are intentional. At reorder, identify what must remain unchanged and what is new: fabric, artwork, colorway, size range, packaging, or quantity.",
+        "A coordinated kit guide from TONTON also warns that a shared color name or screen image is not a physical color-approval standard across different materials. Approve the worn combination and retain the exact artwork and material references."
       ]
     },
     {
-      "id": "when-is-a-custom-no-gi-bjj-uniform-ready-for-bulk-approval",
-      "title": "When is a custom no-gi BJJ uniform ready for bulk approval?",
+      "id": "competition-aware-buying-checklist",
+      "title": "Competition-aware buying checklist",
       "paragraphs": [
-        "Bulk approval should happen only after the buyer can answer “yes” to all of the following:",
-        "Use the TONTON project builder to submit a brief with product type, estimated quantity, intended use, size range, delivery country, target date, and available artwork or reference files."
+        "Before bulk approval, confirm:"
       ],
       "bullets": [
-        "Does the garment match the intended rule set and event check?",
-        "Are measurements and tolerances written down?",
-        "Does the sample remain comfortable during realistic grappling movement?",
-        "Are artwork scale, colors, seams, and sponsor placements approved?",
-        "Are fabric composition, weight, stretch, recovery, and finishing confirmed?",
-        "Are labels and care instructions supported by project evidence?",
-        "Are quantities by style, color, size, and packaging clear?",
-        "Is the sample revision, artwork version, and size chart saved for reorders?"
-      ],
-      "links": [
-        [
-          "TONTON project builder",
-          "/project-builder"
-        ],
-        [
-          "Plan quantities by garment and size",
-          "/resources/custom-fightwear-size-quantity-planning#quantity-planner"
-        ]
+        "The controlling organization, division, event, and current rule source are recorded.",
+        "The rash guard covers the required area and has the required fit and color treatment.",
+        "Shorts length, pockets, cords, closures, trims, and liner use have been checked against the rule source.",
+        "Training-only design elements are not being described as competition-approved.",
+        "Rash guard and shorts quantities are listed separately by size and colorway.",
+        "Adult and youth patterns are separated where applicable.",
+        "A representative physical sample has been worn and reviewed.",
+        "Artwork, labels, logos, sponsor marks, and packaging match the approved version.",
+        "MOQ, sample timing, production timing, shipping basis, and reorder terms are confirmed in writing.",
+        "The official rule source will be checked again before the event."
       ]
     },
     {
@@ -267,101 +207,95 @@
       "title": "Key takeaways",
       "paragraphs": [],
       "bullets": [
-        "A custom no-gi BJJ uniform is a specification system, not just a matching print.",
-        "Check current event rules before approving rash guard colors, torso coverage, shorts length, pockets, drawstrings, zippers, and hard components.",
-        "Treat the rash guard and shorts as coordinated but separate constructions.",
-        "Approve a physical sample for fit, movement, seams, materials, artwork, labels, and finishing.",
-        "Record the final measurement chart, tolerances, artwork revision, material record, packaging, and care instructions for repeat orders.",
-        "Use supplier starting points such as MOQ and sample timing as project-specific inputs, not universal promises."
+        "Custom no-gi BJJ fightwear is a specification project: rule source, garment construction, artwork, sizes, sampling, and reorders must connect.",
+        "A rash guard or grappling short is not competition-approved by appearance alone: verify the current organization and division rules.",
+        "Separate garment decisions improve accuracy: tops and shorts can use different sizes, materials, measurements, and order quantities.",
+        "A physical worn sample is essential: screen mockups cannot prove fit, coverage, comfort, or rule-sensitive construction.",
+        "TONTON can review custom rash guards, BJJ/MMA shorts, 2-in-1 grappling shorts, team kits, and OEM/ODM briefs: final MOQ, materials, timing, and construction require project-specific confirmation."
       ]
     }
   ],
   "faqs": [
     [
-      "What is a custom no-gi BJJ uniform?",
-      "A custom no-gi BJJ uniform is a coordinated rash guard and grappling-short system developed around a team or brand identity. It should include confirmed fit, materials, construction, artwork, sizing, labels, and intended-use requirements rather than only a printed graphic."
+      "Are custom sublimated rash guards automatically competition legal?",
+      "No. Sublimation is a decoration method, not a competition approval. Check the relevant organization’s current rules for fit, coverage, colors, rank-color visibility, logos, and division-specific requirements, then approve the final garment."
     ],
     [
-      "Can a training kit be used in an IBJJF competition?",
-      "Not automatically. Training apparel may include design or construction details that do not match current competition rules. Check the official IBJJF requirements and the specific event’s inspection guidance before relying on a kit for competition."
+      "Can a BJJ academy order matching rash guards and grappling shorts?",
+      "Yes. Plan them as one coordinated identity but specify and size them as separate garments. Review the complete worn combination, quantities, artwork placement, and the applicable rule set before bulk production."
     ],
     [
-      "How long should no-gi BJJ shorts be?",
-      "For IBJJF men’s no-gi shorts, the official uniform page says they should cover at least halfway down the thigh and be no longer than the knee. Other organizations may differ, so verify the applicable rule set before finalizing the pattern."
+      "Are 2-in-1 grappling shorts allowed in every BJJ event?",
+      "No. The event’s current rules control. A shell-plus-liner design may be useful for training, but color, length, liner, closure, and other details must be checked against the specific organization and division."
     ],
     [
-      "Should a rash guard be tight or loose for no-gi BJJ?",
-      "A competition-style no-gi rash guard is generally close-fitting and made from elastic material. The final fit should allow full movement without excessive looseness, restricted reach, uncomfortable seams, or insufficient torso coverage."
+      "What is the most important sample check?",
+      "The most important check is the complete garment in movement on a representative wearer. Confirm fit, coverage, opacity, seams, waistband security, liner interaction, artwork placement, and rule-sensitive details together."
     ],
     [
-      "Are 2-in-1 grappling shorts suitable for every competition?",
-      "No. A 2-in-1 construction can be useful for training and grappling movement, but liner color, length, waistband details, side split, and other features must be checked against event rules. Approve the exact garment, not only the product category."
+      "Should rash guard and shorts use the same size distribution?",
+      "Not automatically. Collect the two size lists separately because a wearer may choose different top and shorts sizes. Totals should reconcile to the number of intended sets, while the size distribution can differ."
     ],
     [
-      "What is a reasonable starting MOQ for custom BJJ gear?",
-      "A starting MOQ is project-specific. TONTON states that selected custom projects start from 10 pieces, but the applicable minimum must be confirmed by style, design, colorway, size allocation, and other requirements in the quotation."
+      "What MOQ should a private-label BJJ brand expect?",
+      "There is no universal MOQ. TONTON advertises selected custom projects from 10 pieces, but the applicable minimum depends on style, design, colorway, size allocation, and project details. Confirm it in the quote."
     ],
     [
-      "Do custom BJJ rash guards need care labels?",
-      "Care-label obligations depend on the market and product. For U.S. apparel, the FTC Care Labeling Rule requires covered manufacturers and importers to provide care instructions, and those instructions need a reasonable basis for the finished garment."
-    ],
-    [
-      "What should I send a manufacturer for a custom team uniform quote?",
-      "Send garment types, intended use, quantity by size and color, artwork or logos, fit direction, construction priorities, destination country, target date, labels, packaging, and sample expectations. A complete brief produces a more useful project-specific quote."
+      "How early should a team order before an event?",
+      "Start from the event’s inspection and delivery deadline, then allow time for rule verification, artwork, sampling, revisions, bulk production, quality checks, and shipping. Use a project-specific schedule rather than assuming a target sample window is a complete delivery promise."
     ]
   ],
   "related": [
-    "custom-no-gi-grappling-shorts-competition-guide",
-    "custom-mma-bjj-fightwear-sizing-guide",
-    "custom-bjj-rash-guards-academy-buying-guide"
+    "2027-ibjjf-no-gi-uniform-rules-rash-guard-shorts",
+    "custom-mma-team-kits-buying-guide",
+    "custom-fightwear-sku-assortment-guide"
   ],
   "links": [
+    [
+      "Custom rash guards",
+      "/customization/sublimated-rash-guards"
+    ],
     [
       "Custom BJJ and MMA shorts",
       "/customization/sublimated-bjj-mma-shorts"
     ],
     [
-      "Custom rash guard manufacturing",
-      "/customization/sublimated-rash-guards"
+      "High-split 2-in-1 reference",
+      "/products/high-split-grappling-shorts"
     ],
     [
-      "High-split grappling shorts reference",
-      "/products/high-split-grappling-shorts"
+      "Size and quantity planning",
+      "/resources/custom-fightwear-size-quantity-planning"
     ],
     [
       "Sampling and MOQ",
       "/resources/custom-fightwear-sampling-moq"
     ],
     [
-      "Size and quantity planner",
-      "/resources/custom-fightwear-size-quantity-planning#quantity-planner"
+      "Team kit planning",
+      "/resources/custom-rash-guard-shorts-team-kit-guide"
     ]
   ],
   "sources": [
     {
       "label": "IBJJF Uniform Requirements",
       "url": "https://ibjjf.com/uniform",
-      "note": "Official no-gi garment requirements; recheck the event and applicable rule edition. Accessed November 20, 2026."
+      "note": "Official source checked December 12, 2026. Verify the controlling event, division and rule edition; no universal competition approval is claimed."
     },
     {
-      "label": "IBJJF Rule Changes 2027",
-      "url": "https://ibjjf.com/rule-changes-2027",
-      "note": "Announced changes effective January 1, 2027; future rules must be distinguished from current requirements. Accessed November 20, 2026."
+      "label": "IBJJF No-Gi Uniform Photo Guide: 2027 changes",
+      "url": "https://ibjjf.com/rule-changes-2027/no-gi-uniform",
+      "note": "Official source checked December 12, 2026. Verify the controlling event, division and rule edition; no universal competition approval is claimed."
     },
     {
-      "label": "FTC Care Labeling Rule",
-      "url": "https://www.ftc.gov/legal-library/browse/rules/care-labeling-textile-wearing-apparel-certain-piece-goods",
-      "note": "Official U.S. rule summary. Accessed November 20, 2026."
+      "label": "IMMAF 2026 Adult MMA Rules Summary",
+      "url": "https://immaf.org/wp-content/uploads/2026/10/ENG_2026_IMMAF_Adult_MMA_Rules_Summary.pdf",
+      "note": "Official source checked December 12, 2026. Verify the controlling event, division and rule edition; no universal competition approval is claimed."
     },
     {
-      "label": "FTC clothing care-label compliance guidance",
-      "url": "https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule",
-      "note": "Care instructions, reasonable basis and permanent labels. Accessed November 20, 2026."
-    },
-    {
-      "label": "AATCC TM15 colorfastness to perspiration summary",
-      "url": "https://members.aatcc.org/store/tm15/482/",
-      "note": "Official summary of acid-perspiration testing; not a test report for these garments. Accessed November 20, 2026."
+      "label": "Association of Boxing Commissions Unified Rules",
+      "url": "https://www.abcboxing.com/unified-rules/",
+      "note": "Official source checked December 12, 2026. Verify the controlling event, division and rule edition; no universal competition approval is claimed."
     }
   ]
 }
