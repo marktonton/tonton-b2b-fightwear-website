@@ -49,6 +49,23 @@ export default function CatalogProductLanding({ product }: { product: Product })
         </div>
       </section>
 
+      {product.id === 'night-bloom-no-gi-kit' && (
+        <section aria-labelledby="night-bloom-film" style={{background:'#090b0d',color:'#fff',padding:'clamp(24px,5vw,72px) 5%',display:'flex',alignItems:'center',justifyContent:'center',flexWrap:'wrap',gap:'clamp(24px,6vw,92px)'}}>
+          <div style={{maxWidth:400}}>
+            <strong style={{color:'#ff6749',letterSpacing:2}}>TONTON / 15 SEC</strong>
+            <h2 id="night-bloom-film" style={{fontSize:'clamp(38px,5vw,72px)',lineHeight:1,margin:'18px 0',color:'white'}}>ONE PRINT.<br/>ONE TEAM.</h2>
+            <p style={{lineHeight:1.6}}>See the Night Bloom print on the rash guard’s side panels and the curved openings of the matching fight shorts.</p>
+          </div>
+          <video controls playsInline preload="none" width="1080" height="1920"
+            aria-label="Night Bloom kit: front, side and back views with instrumental music"
+            poster={resolveImage(product.image)}
+            style={{width:'min(100%, 405px, 42vh)',height:'auto',aspectRatio:'9 / 16',objectFit:'contain',background:'#000'}}>
+            <source src="https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/TONTON-Night-Bloom-15s.mp4" type="video/mp4" />
+            <a href="https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/TONTON-Night-Bloom-15s.mp4">Watch the Night Bloom film</a>
+          </video>
+        </section>
+      )}
+
       <AnswerEvidencePanel quoteHref={`/project-builder?source=answer-evidence&product=${encodeURIComponent(content.builderProduct)}&reference=${encodeURIComponent(product.name)}`} question={content.buyerQuestion} answer={content.buyerAnswer} />
 
       {product.id === 'night-bloom-no-gi-kit' && <figure style={{maxWidth:720,margin:'24px auto',padding:'0 16px'}}>
