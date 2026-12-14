@@ -49,6 +49,24 @@ export default function CatalogProductLanding({ product }: { product: Product })
         </div>
       </section>
 
+      {product.id === 'dune-code-training-shorts' && (
+        <section aria-labelledby="dune-film" style={{background:'#090b0d',color:'#fff',padding:'clamp(24px,5vw,72px) 5%',display:'flex',alignItems:'center',justifyContent:'center',flexWrap:'wrap',gap:'clamp(24px,6vw,92px)'}}>
+          <div style={{maxWidth:400}}>
+            <strong style={{color:'#e0be87',letterSpacing:2}}>TONTON / 15 SEC</strong>
+            <h2 id="dune-film" style={{fontSize:'clamp(38px,5vw,72px)',lineHeight:1,margin:'18px 0',color:'white'}}>DUNE CODE</h2>
+            <p style={{lineHeight:1.6}}>See the drawcord waist, tonal print and curved leg openings from every angle.</p>
+            <img loading="lazy" style={{width:'100%',height:'auto'}} src="https://assets.tontongear.com/assets/products/dune-code-training-shorts/details.webp" alt="Drawcord waist, tonal microprint and curved hem details" />
+          </div>
+          <video controls playsInline preload="none" width="1080" height="1920"
+            aria-label="Dune Code shorts: front, side and back views with instrumental music"
+            poster={resolveImage(product.image)}
+            style={{width:'min(100%, 405px, 42vh)',height:'auto',aspectRatio:'9 / 16',objectFit:'contain',background:'#000'}}>
+            <source src="https://assets.tontongear.com/assets/products/dune-code-training-shorts/dune-code-15s.mp4" type="video/mp4" />
+            <a href="https://assets.tontongear.com/assets/products/dune-code-training-shorts/dune-code-15s.mp4">Watch the Dune Code film</a>
+          </video>
+        </section>
+      )}
+
       {product.id === 'night-bloom-no-gi-kit' && (
         <section aria-labelledby="night-bloom-film" style={{background:'#090b0d',color:'#fff',padding:'clamp(24px,5vw,72px) 5%',display:'flex',alignItems:'center',justifyContent:'center',flexWrap:'wrap',gap:'clamp(24px,6vw,92px)'}}>
           <div style={{maxWidth:400}}>
@@ -133,6 +151,9 @@ export default function CatalogProductLanding({ product }: { product: Product })
       <BuyerFitSpecification productType={content.builderProduct} reference={product.name} family={procurementFamilyForProduct(product.id)} />
 
       <RelatedResources slugs={content.relatedGuides} />
+      {product.id === 'dune-code-training-shorts' && <Link href="/project-builder?product=Training%20Shorts&reference=Dune%20Code%20Custom%20Training%20Shorts&source=dune-code-banner" style={{display:'block',maxWidth:1180,margin:'24px auto'}}>
+        <img loading="lazy" style={{width:'100%',height:'auto'}} src="https://assets.tontongear.com/assets/products/dune-code-training-shorts/campaign.webp" alt="Start a custom Dune Code training shorts brief" />
+      </Link>}
       {product.id === 'night-bloom-no-gi-kit' && <Link href="/project-builder?product=Coordinated%20Team%20Kit&reference=Night%20Bloom&source=night-bloom-banner" style={{display:'block',maxWidth:1180,margin:'24px auto'}}>
         <img loading="lazy" style={{width:'100%',height:'auto'}} src="https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/campaign.webp" alt="Start a custom Night Bloom rash guard and fight shorts brief" />
       </Link>}

@@ -21,6 +21,28 @@
   ],
   "products": [
     {
+      "id": "dune-code-training-shorts",
+      "categoryId": "sublimated-training-shorts",
+      "name": "Dune Code Custom Training Shorts",
+      "image": "https://assets.tontongear.com/assets/products/dune-code-training-shorts/angle.jpg",
+      "images": [
+        "https://assets.tontongear.com/assets/products/dune-code-training-shorts/angle.jpg",
+        "https://assets.tontongear.com/assets/products/dune-code-training-shorts/front.jpg",
+        "https://assets.tontongear.com/assets/products/dune-code-training-shorts/flat.jpg",
+        "https://assets.tontongear.com/assets/products/dune-code-training-shorts/back.jpg",
+        "https://assets.tontongear.com/assets/products/dune-code-training-shorts/rear.jpg",
+        "https://assets.tontongear.com/assets/products/dune-code-training-shorts/side.jpg",
+        "https://assets.tontongear.com/assets/products/dune-code-training-shorts/detail.jpg"
+      ],
+      "description": "Custom sand training shorts with a tonal microprint, drawcord waist and curved side vents. Adapt the repeat pattern and wraparound lettering for your team.",
+      "features": [
+        "Sand-on-sand repeat pattern",
+        "Gathered elastic waist with a white drawcord",
+        "Curved hems with short side vents",
+        "Wraparound lettering and a separate thigh crest"
+      ]
+    },
+    {
       "id": "night-bloom-no-gi-kit",
       "categoryId": "sublimated-bjj-mma-shorts",
       "name": "Night Bloom Custom No-Gi BJJ Kit",

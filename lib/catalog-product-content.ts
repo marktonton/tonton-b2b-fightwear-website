@@ -2,6 +2,7 @@ export const CATALOG_PRODUCT_IDS = [
   'olive-basic-rash-guard',
   'fuji-art-rash-guard',
   'black-gold-rash-guard',
+  'dune-code-training-shorts',
   'night-bloom-no-gi-kit',
   'black-white-mma-kit',
 ] as const;
@@ -33,6 +34,106 @@ type CatalogProductContent = {
 };
 
 export const CATALOG_PRODUCT_CONTENT: Record<CatalogProductId, CatalogProductContent> = {
+  'dune-code-training-shorts': {
+    "seoTitle": "Custom Sand Training Shorts | Dune Code by TONTON",
+    "seoDescription": "Custom sand training shorts with a tonal microprint, drawcord waist and curved side vents. Adapt the repeat pattern and wraparound lettering for your team.",
+    "eyebrow": "DUNE CODE  /  TEAM TRAINING",
+    "headline": "Dune Code Custom Training Shorts",
+    "intro": "From across the gym, Dune Code looks like a solid sand short. Up close, rows of tiny symbols come into focus. A pale wordmark wraps around one leg while a small crest sits just above the opposite vent.",
+    "buyerQuestion": "How can we use our club artwork without making the shorts look busy?",
+    "buyerAnswer": "Choose a simple icon for the repeat and keep it close to the base color. Reserve the strongest contrast for your crest. Review the print at actual size and check the side lettering on a sewn sample.",
+    "audience": "Gym teams, coaches and private-label training collections",
+    "categoryLabel": "Training Shorts",
+    "categoryHref": "/products/category/training-shorts",
+    "builderProduct": "Training Shorts",
+    "color": "Sand with pale tonal graphics",
+    "imageAlts": [
+      "Three-quarter view of sand training shorts with a curved side vent",
+      "Front fit showing the gathered waist and small crest",
+      "Flat front with white drawcord and angled lettering",
+      "Flat back with the wordmark wrapping around the leg",
+      "Rear fit showing the yoke seam and tonal pattern",
+      "Side view showing the rounded hem and short split",
+      "Inside hem showing fine dotted texture and edge stitching"
+    ],
+    "specs": [
+      [
+        "Color",
+        "Sand"
+      ],
+      [
+        "Waist",
+        "Elastic + drawcord"
+      ],
+      [
+        "Hem",
+        "Curved with side vents"
+      ]
+    ],
+    "verifiedFeatures": [
+      "Sand-on-sand repeat pattern",
+      "Gathered elastic waist with a white drawcord",
+      "Curved hems with short side vents",
+      "Wraparound lettering and a separate thigh crest"
+    ],
+    "specificationRows": [
+      [
+        "Artwork",
+        "Tonal symbols with larger side lettering"
+      ],
+      [
+        "Fit reference",
+        "Above the knee on the model"
+      ],
+      [
+        "Fabric development",
+        "Request a lightweight stretch woven swatch for evaluation. Confirm composition and weight before sampling."
+      ],
+      [
+        "Sample check",
+        "Compare opacity in daylight and under tension, then check recovery after movement."
+      ]
+    ],
+    "decisionCards": [
+      {
+        "title": "Check the side seam",
+        "copy": "View the wordmark from the side as well as the front. For a name that must read in one view, place it entirely on one panel."
+      },
+      {
+        "title": "Test the hem in motion",
+        "copy": "Try a deep lunge in the sample. Check where the vent opens and whether the hem catches on the thigh."
+      }
+    ],
+    "customization": [
+      {
+        "title": "Build the repeat",
+        "copy": "Send a vector icon and a base color. Compare two repeat sizes on a printed swatch."
+      },
+      {
+        "title": "Set the fit",
+        "copy": "Share waist measurements, preferred inseam and a size breakdown. Mark the desired vent height on a reference photo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can we replace the symbols with our own logo?",
+        "answer": "Yes. Supply a simplified mark for the small repeat and a full crest for the leg. Fine lettering is easier to read on the larger crest."
+      },
+      {
+        "question": "How should we specify a quick-drying fabric?",
+        "answer": "Include drying time as a target in your brief. Ask for comparable swatches and test them under the same wash and drying conditions before choosing."
+      },
+      {
+        "question": "What should we send for a quote?",
+        "answer": "Reference Dune Code and include your artwork, estimated quantity by size, destination and target delivery date."
+      }
+    ],
+    "relatedGuides": [
+      "training-shorts-fabric-ventilation-pocket-guide",
+      "custom-fightwear-size-quantity-planning",
+      "prepare-artwork-for-sublimation"
+    ]
+  },
   'olive-basic-rash-guard': {
     seoTitle: 'Custom Olive Short-Sleeve Rash Guard for BJJ Teams | TONTON',
     seoDescription: 'Develop a clean olive short-sleeve custom Rash Guard for BJJ academies, MMA gyms and grappling teams. Review fit, seams, fabric, logos, MOQ and sample approval with TONTON.',
