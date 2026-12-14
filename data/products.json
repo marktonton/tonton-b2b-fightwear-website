@@ -21,6 +21,33 @@
   ],
   "products": [
     {
+      "id": "tactical-digital-camo-rash-guard",
+      "categoryId": "sublimated-rash-guards",
+      "name": "Tactical Digital Camo Rash Guard",
+      "image": "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/front.webp",
+      "images": [
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/front.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/angle.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/back.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/profile.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/reach.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/shoulder.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/sleeve.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/neck.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/hem.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/collar-detail.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/cuff-detail.webp",
+        "https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/seam-detail.webp"
+      ],
+      "description": "Custom olive digital camo rash guard for No-Gi BJJ and MMA. Compare raglan fit, four-way stretch and flatlock seams, then request a team sample with your logos.",
+      "features": [
+        "Four-way stretch compression knit",
+        "Digital camo raglan sleeves",
+        "Reinforced flatlock seams and double-needle hem",
+        "Sublimated chest, cuff and back-neck artwork"
+      ]
+    },
+    {
       "id": "dune-code-training-shorts",
       "categoryId": "sublimated-training-shorts",
       "name": "Dune Code Custom Training Shorts",

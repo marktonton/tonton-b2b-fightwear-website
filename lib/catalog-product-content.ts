@@ -2,6 +2,7 @@ export const CATALOG_PRODUCT_IDS = [
   'olive-basic-rash-guard',
   'fuji-art-rash-guard',
   'black-gold-rash-guard',
+  'tactical-digital-camo-rash-guard',
   'dune-code-training-shorts',
   'night-bloom-no-gi-kit',
   'black-white-mma-kit',
@@ -34,6 +35,128 @@ type CatalogProductContent = {
 };
 
 export const CATALOG_PRODUCT_CONTENT: Record<CatalogProductId, CatalogProductContent> = {
+  'tactical-digital-camo-rash-guard': {
+    "seoTitle": "Custom Tactical Digital Camo BJJ Rash Guard | TONTON",
+    "seoDescription": "Custom olive digital camo rash guard for No-Gi BJJ and MMA. Compare raglan fit, four-way stretch and flatlock seams, then request a team sample with your logos.",
+    "eyebrow": "TONTON SPORTS / NO-GI TEAMWEAR",
+    "headline": "Tactical Digital Camo Rash Guard",
+    "intro": "Olive, grey and off-white pixels run across the upper chest and down both raglan sleeves. The print stops above two chest marks, leaving a solid olive background for team logos. A pale band frames the lettering on each cuff.",
+    "buyerQuestion": "How does this rash guard fit during No-Gi training?",
+    "buyerAnswer": "The four-way stretch knit sits close to the torso as you turn and reach. Curved raglan seams run from the collar to the underarm, keeping the seam off the top of the shoulder. For a team sample, check sleeve pressure and waist coverage with both arms raised.",
+    "audience": "For BJJ academies, wrestling clubs and MMA apparel brands",
+    "categoryLabel": "Rash Guards",
+    "categoryHref": "/products/category/rash-guards",
+    "builderProduct": "Rash Guard",
+    "color": "Tactical olive green, grey and off-white",
+    "material": "High-density four-way stretch compression knit",
+    "imageAlts": [
+      "Front of olive short-sleeve rash guard with pixel camo across the chest",
+      "Three-quarter view of raglan sleeves and curved torso seams",
+      "Solid olive back with white TONTON SPORTS neck print",
+      "Side profile showing the close fit at the waist",
+      "Raised arms revealing the underarm panel and flatlock seam",
+      "Digital camouflage shoulder and chest wordmark",
+      "Sleeve lettering below the grey and olive pixel print",
+      "Back neck print between raglan seams",
+      "Lower crest above the double-needle hem",
+      "Bound olive crew neck and sublimated chest pattern",
+      "Lettering on the pale sleeve band with two rows of stitching",
+      "Olive flatlock side seam meeting the lower hem"
+    ],
+    "specs": [
+      [
+        "Fit",
+        "Compression"
+      ],
+      [
+        "Sleeve",
+        "Short raglan"
+      ],
+      [
+        "Print",
+        "Sublimation"
+      ]
+    ],
+    "verifiedFeatures": [
+      "Four-way stretch compression knit",
+      "Digital camo raglan sleeves",
+      "Reinforced flatlock seams and double-needle hem",
+      "Sublimated chest, cuff and back-neck artwork"
+    ],
+    "specificationRows": [
+      [
+        "Fabric",
+        "High-density compression knit stretches lengthwise and across the body. Confirm fiber blend and GSM with the selected swatch."
+      ],
+      [
+        "Seams",
+        "Reinforced flatlock stitching keeps the joins low against the skin to reduce rubbing during mat work."
+      ],
+      [
+        "Collar and sleeves",
+        "A bound crew neck follows the neckline. Raglan panels allow the sleeves to move with the shoulders."
+      ],
+      [
+        "Graphics",
+        "Sublimation dyes the fabric without a raised print layer. Check small cuff letters at full stretch on the sample."
+      ],
+      [
+        "Lower hem",
+        "Two rows of stitching reinforce the edge. Choose body length to maintain overlap with your shorts as you reach."
+      ],
+      [
+        "Care",
+        "Machine wash cold. Hang dry or tumble dry low. Do not bleach or iron directly on graphics."
+      ]
+    ],
+    "decisionCards": [
+      {
+        "title": "No-Gi BJJ and wrestling",
+        "copy": "During a hip escape, check that the body stays close and the lower hem still overlaps the waistband."
+      },
+      {
+        "title": "MMA conditioning",
+        "copy": "Reach across the body during pad work. The curved shoulder panels should move without the cuff digging into the upper arm."
+      },
+      {
+        "title": "Strength training",
+        "copy": "Try an overhead press in the sample to check torso length and underarm comfort before grading the team sizes."
+      }
+    ],
+    "customization": [
+      {
+        "title": "Choose the camo palette",
+        "copy": "Send your team colors and preferred pixel scale. Review a printed swatch beside the solid body color."
+      },
+      {
+        "title": "Map your branding",
+        "copy": "Place the academy crest and sponsor on opposite sides of the chest. Reserve the cuff for a short motto and the back neck for your private label."
+      },
+      {
+        "title": "Request an OEM sample",
+        "copy": "Share vector logos, sizes, quantities, destination and target date. Specify any changes to sleeve length, torso length or compression fit."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can our club replace the cuff wording?",
+        "answer": "Yes. Send the exact text for each sleeve and approve a full-size proof so the wording clears the seam."
+      },
+      {
+        "question": "Does the hem include a silicone gripper?",
+        "answer": "The specified finish is a double-needle hem. If you need a silicone gripper, request it separately in your sample brief."
+      },
+      {
+        "question": "How do we choose sizes for a mixed team?",
+        "answer": "Compare chest and waist measurements with a fitted top your athletes already wear. Sample the smallest and largest sizes to check sleeve pressure and hem coverage."
+      }
+    ],
+    "relatedGuides": [
+      "rash-guard-fabric-construction",
+      "flatlock-vs-overlock-rash-guard-seams",
+      "rash-guard-sublimation-logo-placement"
+    ]
+  },
   'dune-code-training-shorts': {
     "seoTitle": "Custom Sand Training Shorts | Dune Code by TONTON",
     "seoDescription": "Custom sand training shorts with a tonal microprint, drawcord waist and curved side vents. Adapt the repeat pattern and wraparound lettering for your team.",

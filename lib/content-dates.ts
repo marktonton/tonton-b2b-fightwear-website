@@ -43,6 +43,7 @@ export const ROUTE_LAST_MODIFIED: Record<string, string> = {
 
   '/products/cyber-gradient-training-fight-shorts': '2026-10-29',
 
+  '/products/tactical-digital-camo-rash-guard': '2026-12-14',
   '/products/dune-code-training-shorts': '2026-12-14',
   '/products/night-bloom-no-gi-kit': '2026-12-14',
   '/products': '2026-12-14',

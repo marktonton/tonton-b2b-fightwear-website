@@ -17,6 +17,7 @@ type Product = {
 
 export default function CatalogProductLanding({ product }: { product: Product }) {
   const content = CATALOG_PRODUCT_CONTENT[product.id as CatalogProductId];
+  const isDigitalCamo = product.id === 'tactical-digital-camo-rash-guard';
   const gallery = product.images ?? [product.image];
   const whatsappHref = `https://wa.me/8617722438678?text=${encodeURIComponent(`Hello TONTON, I would like to discuss ${content.headline}.`)}`;
 
@@ -84,6 +85,13 @@ export default function CatalogProductLanding({ product }: { product: Product })
         </section>
       )}
 
+      {isDigitalCamo && <section aria-labelledby="camo-film" style={{maxWidth:1060,margin:'32px auto',padding:'0 16px'}}>
+        <h2 id="camo-film">Digital camo in motion</h2>
+        <video controls playsInline preload="none" aria-label="TONTON digital camo rash guard campaign film" poster={resolveImage(product.image)} width="1280" height="720" style={{width:'100%',height:'auto',aspectRatio:'16 / 9',background:'#171b15'}}>
+          <source src="https://assets.tontongear.com/assets/products/tactical-digital-camo-rash-guard/camo.mp4" type="video/mp4" />
+        </video>
+        <p>Campaign film. See the product photos below for logo placement and stitching.</p>
+      </section>}
       <AnswerEvidencePanel quoteHref={`/project-builder?source=answer-evidence&product=${encodeURIComponent(content.builderProduct)}&reference=${encodeURIComponent(product.name)}`} question={content.buyerQuestion} answer={content.buyerAnswer} />
 
       {product.id === 'night-bloom-no-gi-kit' && <figure style={{maxWidth:720,margin:'24px auto',padding:'0 16px'}}>
@@ -91,17 +99,17 @@ export default function CatalogProductLanding({ product }: { product: Product })
         <figcaption>Fabric concepts for sampling. Compare fit, recovery and drape on the finished kit.</figcaption>
       </figure>}
       <ProductSpecificationTable
-        title={product.id === 'dune-code-training-shorts' ? 'Training shorts: fabric performance and seam options' : 'Fabric and construction options'}
-        intro={product.id === 'dune-code-training-shorts' ? 'The first three rows describe the photographed shorts. Use the next five to specify your own sample.' : 'Visible product evidence is separated from values that still require a fabric swatch, artwork approval or physical sample.'}
-        eyebrow={product.id === 'dune-code-training-shorts' ? 'Sample details and customization options' : undefined}
-        reviewedDate={product.id === 'dune-code-training-shorts' ? 'December 14, 2026' : undefined}
+        title={isDigitalCamo ? 'Compression fabric, stitching and care' : product.id === 'dune-code-training-shorts' ? 'Training shorts: fabric performance and seam options' : 'Fabric and construction options'}
+        intro={isDigitalCamo ? 'Use these details to specify your team sample and choose a fabric weight.' : product.id === 'dune-code-training-shorts' ? 'The first three rows describe the photographed shorts. Use the next five to specify your own sample.' : 'Visible product evidence is separated from values that still require a fabric swatch, artwork approval or physical sample.'}
+        eyebrow={isDigitalCamo ? 'Rash guard construction' : product.id === 'dune-code-training-shorts' ? 'Sample details and customization options' : undefined}
+        reviewedDate={isDigitalCamo || product.id === 'dune-code-training-shorts' ? 'December 14, 2026' : undefined}
         rows={content.specificationRows}
       />
 
       <section className="gs-benefits-section" aria-labelledby="catalog-decision-title">
         <div className="rg-section-heading">
           <p className="rg-eyebrow">BUYER DECISION GUIDE</p>
-          <h2 id="catalog-decision-title">{product.id === 'dune-code-training-shorts' ? 'Three checks before approving your sample' : 'Why this product direction is distinct'}</h2>
+          <h2 id="catalog-decision-title">{isDigitalCamo ? 'How to check the fit in training' : product.id === 'dune-code-training-shorts' ? 'Three checks before approving your sample' : 'Why this product direction is distinct'}</h2>
           <p>{content.audience}. Compare the visible construction, intended use and approval points before opening a custom brief.</p>
         </div>
         <div className="gs-benefit-grid">
