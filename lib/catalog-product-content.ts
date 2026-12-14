@@ -39,9 +39,9 @@ export const CATALOG_PRODUCT_CONTENT: Record<CatalogProductId, CatalogProductCon
     "seoDescription": "Custom sand training shorts with a tonal microprint, drawcord waist and curved side vents. Adapt the repeat pattern and wraparound lettering for your team.",
     "eyebrow": "DUNE CODE  /  TEAM TRAINING",
     "headline": "Dune Code Custom Training Shorts",
-    "intro": "From across the gym, Dune Code looks like a solid sand short. Up close, rows of tiny symbols come into focus. A pale wordmark wraps around one leg while a small crest sits just above the opposite vent.",
-    "buyerQuestion": "How can we use our club artwork without making the shorts look busy?",
-    "buyerAnswer": "Choose a simple icon for the repeat and keep it close to the base color. Reserve the strongest contrast for your crest. Review the print at actual size and check the side lettering on a sewn sample.",
+    "intro": "A curved hem rises into a short side vent, leaving room at the outer thigh as you step forward. The gathered waist adjusts with a white drawcord. From across the gym the shorts look solid sand; up close, fine rows of symbols frame the wraparound wordmark.",
+    "buyerQuestion": "Which fabric should we sample for Dune Code training shorts?",
+    "buyerAnswer": "Start with a lightweight woven fabric for a loose drape. For deep squats and lateral drills, compare it with a four-way stretch woven in the same cut. Check both in daylight: the pale sand color makes coverage under tension especially important.",
     "audience": "Gym teams, coaches and private-label training collections",
     "categoryLabel": "Training Shorts",
     "categoryHref": "/products/category/training-shorts",
@@ -86,15 +86,35 @@ export const CATALOG_PRODUCT_CONTENT: Record<CatalogProductId, CatalogProductCon
         "Above the knee on the model"
       ],
       [
-        "Fabric development",
-        "Request a lightweight stretch woven swatch for evaluation. Confirm composition and weight before sampling."
+        "Waist and hem",
+        "The sample has a gathered elastic waist, a flat drawcord and curved side vents. The inside view shows stitching along the folded edge."
       ],
       [
-        "Sample check",
-        "Compare opacity in daylight and under tension, then check recovery after movement."
+        "Lightweight woven option",
+        "Compare fabric weight in GSM and fiber content on the swatch cards. Choose the lightest fabric that still gives the coverage and drape you want."
+      ],
+      [
+        "Four-way stretch and recovery",
+        "For a stretch version, check give across the thigh and along the leg. After repeated squats, look for bagging at the seat."
+      ],
+      [
+        "Quick-dry option",
+        "Compare equal-size swatches with the same amount of water and airflow. Record time to dry separately from how quickly moisture spreads."
+      ],
+      [
+        "Texture and ventilation",
+        "The inside has a fine dot texture. To assess breathability, request air permeability results for the selected fabric rather than judging by the dots."
+      ],
+      [
+        "Seam reinforcement",
+        "For frequent lateral movement, request reinforcement at the top of each vent. Check the sample for pulling and puckering after lunges."
       ]
     ],
     "decisionCards": [
+      {
+        "title": "Check sand coverage",
+        "copy": "Wear contrasting shorts underneath the sample and compare standing and squat positions in daylight. Check the seat again when damp."
+      },
       {
         "title": "Check the side seam",
         "copy": "View the wordmark from the side as well as the front. For a name that must read in one view, place it entirely on one panel."
@@ -120,8 +140,12 @@ export const CATALOG_PRODUCT_CONTENT: Record<CatalogProductId, CatalogProductCon
         "answer": "Yes. Supply a simplified mark for the small repeat and a full crest for the leg. Fine lettering is easier to read on the larger crest."
       },
       {
-        "question": "How should we specify a quick-drying fabric?",
-        "answer": "Include drying time as a target in your brief. Ask for comparable swatches and test them under the same wash and drying conditions before choosing."
+        "question": "Does the pictured style come with four-way stretch or a quick-dry finish?",
+        "answer": "These are options for your custom brief. Confirm the selected fabric, stretch in both directions and drying performance on a sample before bulk approval."
+      },
+      {
+        "question": "Is the dotted surface a separate mesh liner?",
+        "answer": "The close-up shows the inner face and edge stitching. If your team needs a liner, specify its cut and material separately in your quote request."
       },
       {
         "question": "What should we send for a quote?",

@@ -91,15 +91,17 @@ export default function CatalogProductLanding({ product }: { product: Product })
         <figcaption>Fabric concepts for sampling. Compare fit, recovery and drape on the finished kit.</figcaption>
       </figure>}
       <ProductSpecificationTable
-        title="Fabric and construction options"
-        intro="Visible product evidence is separated from values that still require a fabric swatch, artwork approval or physical sample."
+        title={product.id === 'dune-code-training-shorts' ? 'Training shorts: fabric performance and seam options' : 'Fabric and construction options'}
+        intro={product.id === 'dune-code-training-shorts' ? 'The first three rows describe the photographed shorts. Use the next five to specify your own sample.' : 'Visible product evidence is separated from values that still require a fabric swatch, artwork approval or physical sample.'}
+        eyebrow={product.id === 'dune-code-training-shorts' ? 'Sample details and customization options' : undefined}
+        reviewedDate={product.id === 'dune-code-training-shorts' ? 'December 14, 2026' : undefined}
         rows={content.specificationRows}
       />
 
       <section className="gs-benefits-section" aria-labelledby="catalog-decision-title">
         <div className="rg-section-heading">
           <p className="rg-eyebrow">BUYER DECISION GUIDE</p>
-          <h2 id="catalog-decision-title">Why this product direction is distinct</h2>
+          <h2 id="catalog-decision-title">{product.id === 'dune-code-training-shorts' ? 'Three checks before approving your sample' : 'Why this product direction is distinct'}</h2>
           <p>{content.audience}. Compare the visible construction, intended use and approval points before opening a custom brief.</p>
         </div>
         <div className="gs-benefit-grid">

@@ -4,17 +4,19 @@ export default function ProductSpecificationTable({
   title,
   intro,
   rows,
+  eyebrow = 'Verified Product Specification',
   reviewedDate = 'September 15, 2026',
 }: {
   title: string;
   intro: string;
   rows: readonly SpecificationRow[];
+  eyebrow?: string;
   reviewedDate?: string;
 }) {
   return (
     <section className="product-specification" aria-labelledby="product-specification-title">
       <div className="product-specification-heading">
-        <p className="rg-eyebrow">Verified Product Specification</p>
+        <p className="rg-eyebrow">{eyebrow}</p>
         <h2 id="product-specification-title">{title}</h2>
         <p>{intro}</p>
         <span>Last reviewed: {reviewedDate}</span>
