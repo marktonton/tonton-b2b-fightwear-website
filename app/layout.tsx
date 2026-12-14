@@ -1,3 +1,5 @@
+import ContactIcon from '../components/ContactIcon';
+import './footer-contact.css';
 import HeaderContact from '../components/HeaderContact';
 import FloatingContact from '../components/FloatingContact';
 import { serializeStructuredData } from '../lib/structured-data';
@@ -149,10 +151,10 @@ export default function RootLayout({
             </div>
             <div className="footer-column footer-contact">
               <h2>Contact Us</h2>
-              <a href="mailto:gary@tontonsportswear.com">gary@tontonsportswear.com</a>
-              <a href="tel:+8617722438678">+86 17722438678</a>
-              <a href="https://wa.me/8617722438678">WhatsApp: +86 17722438678</a>
-              <address>Jiewei, Shangmugu Community, Pinghu Street, Longgang District, Shenzhen 207, Building A, Industrial City Phase III Factory</address>
+              <a href="mailto:gary@tontonsportswear.com"><ContactIcon kind="email" />gary@tontonsportswear.com</a>
+              <a href="tel:+8617722438678"><ContactIcon kind="phone" />+86 17722438678</a>
+              <a href="https://wa.me/8617722438678"><ContactIcon kind="whatsapp" />WhatsApp: +86 17722438678</a>
+              <address><ContactIcon kind="location" />Jiewei, Shangmugu Community, Pinghu Street, Longgang District, Shenzhen 207, Building A, Industrial City Phase III Factory</address>
             </div>
           </div>
           <div className="footer-bottom">
