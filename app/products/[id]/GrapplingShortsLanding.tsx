@@ -105,7 +105,7 @@ export default function GrapplingShortsLanding({ product }: { product: Product }
         </div>
       </section>
 
-      <AnswerEvidencePanel
+      <AnswerEvidencePanel quoteHref={`/project-builder?source=answer-evidence&product=${encodeURIComponent('High-Split Grappling Shorts')}&reference=${encodeURIComponent(product.name)}`}
         question="What defines these high-split 2-in-1 grappling shorts?"
         answer="The confirmed construction combines a four-way-stretch outer layer, a supportive 250gsm milk-silk compression liner, an ultra-high gladiator split, reinforced stitching and an adjustable waistband with silicone grip. Final fit, graphics, sizing and movement performance are checked on the approved sample."
       />
@@ -119,7 +119,7 @@ export default function GrapplingShortsLanding({ product }: { product: Product }
         ['Finishing', 'Reinforced stitching and tagless printed label'],
       ]} />
 
-      <BuyerFitSpecification family="highSplit" />
+      <BuyerFitSpecification productType={'High-Split Grappling Shorts'} reference={product.name} family="highSplit" />
 
       <section className="gs-benefits-section" aria-labelledby="gs-benefits-title">
         <div className="rg-section-heading"><p className="rg-eyebrow">Combat Performance</p><h2 id="gs-benefits-title">Engineered for movement, support and hard training</h2><p>Every element is designed to keep the athlete mobile, covered and comfortable through striking, grappling and functional training.</p></div>

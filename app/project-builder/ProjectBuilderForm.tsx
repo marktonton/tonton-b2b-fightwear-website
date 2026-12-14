@@ -59,6 +59,8 @@ const ALLOWED_EXTENSIONS = new Set(['png', 'jpg', 'jpeg', 'webp', 'pdf', 'ai']);
 
 const productAliases: Record<string, string> = {
   'sublimated-rash-guards': 'Rash Guard',
+  'mma fight shorts': 'BJJ / MMA Shorts',
+  'rash-guard': 'Rash Guard',
   'rash guard': 'Rash Guard',
   'sublimated-training-shorts': 'Training Shorts',
   'training shorts': 'Training Shorts',
@@ -83,9 +85,10 @@ function formatSource(value: string | null) {
 }
 
 function recordBuilderEvent(action: string, product: string, source: string, reference: string) {
+  source = source.toLowerCase().replace(/[ _]+/g, "-");
   const context = { action, product_type: product, entry_source: source, reference_product: reference };
   sendAnalyticsEvent('project_builder_action', context);
-  if (action === 'submit_success') sendAnalyticsEvent('generate_lead', { product_type: product, entry_source: source });
+  if (action === 'submit_success') sendAnalyticsEvent('generate_lead', { product_type: product, entry_source: source, reference_product: reference });
 }
 
 export default function ProjectBuilderForm() {
@@ -114,7 +117,8 @@ export default function ProjectBuilderForm() {
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    const requestedProduct = resolveBuilderProduct(params.get('product'));
+    const requestedProduct = resolveBuilderProduct(params.get('product'))
+      ?? (params.get('reference')?.startsWith('TT-MMA-SS01') ? 'BJJ / MMA Shorts' : null);
     const reference = params.get('reference')?.trim().slice(0, 240) ?? '';
     const source = formatSource(params.get('source')?.slice(0, 160) ?? null);
     const requestedUse = params.get('use');
@@ -267,9 +271,12 @@ export default function ProjectBuilderForm() {
       <label>{config.constructionLabel}<select value={form.construction} onChange={(event) => setValue('construction', event.target.value)} required>{config.constructionOptions.map((option) => <option key={option}>{option}</option>)}</select></label>
       <label>Decoration and branding<select value={form.decoration} onChange={(event) => setValue('decoration', event.target.value)} required><option>Full sublimation artwork</option><option>Logo placement only</option><option>Private label and packaging</option><option>Mixed decoration / to be reviewed</option></select></label>
       <label>Artwork status<select value={form.artwork} onChange={(event) => setValue('artwork', event.target.value)} required><option>Logo ready; layout support needed</option><option>Complete production artwork ready</option><option>References only; design support needed</option><option>Reorder / existing specification</option></select></label>
+      <details className="project-builder-wide brief-extras">
+        <summary>Sizes, destination &amp; training preferences (optional)</summary>
       <fieldset><legend>Performance priorities <span>optional</span></legend><div>{config.priorities.map((item) => <label key={item}><input type="checkbox" checked={form.priorities.includes(item)} onChange={() => togglePriority(item)} />{item}</label>)}</div></fieldset>
       <label>Size range <span>optional</span><input value={form.sizes} onChange={(event) => setValue('sizes', event.target.value)} placeholder="Example: XS–3XL, adult and youth" /></label>
       <label>Destination country <span>optional</span><input value={form.destination} onChange={(event) => setValue('destination', event.target.value)} placeholder="Country or sales market" /></label>
+      </details>
       <label className="project-builder-wide">Additional requirements <span>optional</span><textarea value={form.notes} onChange={(event) => setValue('notes', event.target.value)} rows={5} placeholder="Fabric, colors, labels, packaging, timing or reference-product notes" /></label>
       <section className="project-builder-contact project-builder-wide" aria-labelledby="project-builder-contact-title">
         <div className="project-builder-contact-heading">

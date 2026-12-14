@@ -4719,3 +4719,9 @@
 .resource-order-planning table { min-width: 540px; }
 .product-order-guides { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; padding: 24px 0; line-height: 1.6; }
 .product-order-guides a { text-decoration: underline; text-underline-offset: 4px; font-weight: 700; }
+
+.brief-extras { min-width:0; border-block:1px solid #ccc; padding: 12px 0; }
+.brief-extras summary { cursor:pointer; padding:10px 0; font-weight:700; }
+.brief-extras > label { display:grid; gap:8px; margin-top:14px; }
+.brief-extras input { min-width:0; }
+.project-builder-context, .project-builder-summary { overflow-wrap:anywhere; }

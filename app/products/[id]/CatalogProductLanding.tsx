@@ -49,7 +49,7 @@ export default function CatalogProductLanding({ product }: { product: Product })
         </div>
       </section>
 
-      <AnswerEvidencePanel question={content.buyerQuestion} answer={content.buyerAnswer} />
+      <AnswerEvidencePanel quoteHref={`/project-builder?source=answer-evidence&product=${encodeURIComponent(content.builderProduct)}&reference=${encodeURIComponent(product.name)}`} question={content.buyerQuestion} answer={content.buyerAnswer} />
 
       <ProductSpecificationTable
         title="A buyer-ready specification, without invented claims"
@@ -109,7 +109,7 @@ export default function CatalogProductLanding({ product }: { product: Product })
         </div>
       </section>
 
-      <BuyerFitSpecification family={procurementFamilyForProduct(product.id)} />
+      <BuyerFitSpecification productType={content.builderProduct} reference={product.name} family={procurementFamilyForProduct(product.id)} />
 
       <RelatedResources slugs={content.relatedGuides} />
       <ProductLandingLinks productId={product.id} />

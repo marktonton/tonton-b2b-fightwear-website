@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { PROCUREMENT_DIRECTIONS, ORDER_CONFIRMATION_ROWS, type ProcurementFamily } from '../lib/product-procurement';
 
-export default function BuyerFitSpecification({ family }: { family: ProcurementFamily }) {
+export default function BuyerFitSpecification({ family, productType, reference }: { family: ProcurementFamily; productType?: string; reference?: string }) {
   const item = PROCUREMENT_DIRECTIONS[family];
   return <section className="buyer-fit-spec" aria-labelledby="buyer-fit-title">
     <p className="rg-eyebrow">PROJECT FIT &amp; ORDER CONDITIONS</p>
@@ -10,6 +10,6 @@ export default function BuyerFitSpecification({ family }: { family: ProcurementF
     <div className="buyer-fit-table"><table><caption>{item.label}: material, fit and procurement decisions</caption><tbody>
       {([['Material record', item.material], ['Measurements and fit', item.sizing], ['Customization scope', item.customization], ['Evidence behind this direction', item.evidence], ...ORDER_CONFIRMATION_ROWS] as const).map(([name, value]) => <tr key={name}><th scope="row">{name}</th><td>{value}</td></tr>)}
     </tbody></table></div>
-    <p><Link href="/resources/custom-fightwear-sampling-moq">Review sampling and MOQ conditions →</Link> <Link href="/project-builder?source=product-fit-specification">Request a project-specific quote →</Link></p>
+    <p><Link href="/resources/custom-fightwear-sampling-moq">Review sampling and MOQ conditions →</Link> <Link href={{pathname: "/project-builder", query: {source: "product-fit-specification", product: productType ?? {rashGuard:"Rash Guard",training:"Training Shorts",highSplit:"High-Split Grappling Shorts",teamKit:"Coordinated Team Kit"}[family], reference:reference ?? item.label}}}>Request a project-specific quote →</Link></p>
   </section>;
 }

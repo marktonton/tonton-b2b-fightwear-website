@@ -23,7 +23,8 @@ function ConversionTracker() {
     const handleClick = (event: MouseEvent) => {
       const target = event.target instanceof Element ? event.target.closest('a') : null;
       if (!target) return;
-      const href = target.getAttribute('href') ?? '';
+      const raw = target.getAttribute('href') ?? '';
+      const href = raw.startsWith('https://www.tontongear.com/') ? raw.slice('https://www.tontongear.com'.length) : raw;
       const linkText = target.textContent?.trim().slice(0, 100) ?? '';
       const context = { link_text: linkText, page_path: window.location.pathname };
       if (/^\/downloads\/[a-z0-9-]+\.pdf(?:$|[?#])/.test(href)) {
@@ -40,7 +41,7 @@ function ConversionTracker() {
           ...context,
           product_type: destination.searchParams.get('product')?.slice(0, 160) ?? '',
           reference_product: destination.searchParams.get('reference')?.slice(0, 240) ?? '',
-          entry_source: destination.searchParams.get('source')?.slice(0, 160) ?? '',
+          entry_source: destination.searchParams.get('source')?.slice(0, 160) || 'direct-visit',
         });
       }
     };

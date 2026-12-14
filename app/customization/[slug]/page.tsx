@@ -286,11 +286,14 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
 
       <nav className="customization-shell" aria-label="Custom order planning shortcuts" style={{display:'flex',flexWrap:'wrap',gap:'1rem',paddingTop:'1rem',paddingBottom:'1rem'}}>
         <a href="#custom-products">Compare product references</a>
+        <Link href={isRashGuardPage ? '/resources/220gsm-rash-guard-fabric-guide' : builderProduct === 'Training Shorts' ? '/resources/training-shorts-fabric-ventilation-pocket-guide' : '/resources/high-split-vs-standard-grappling-shorts'}>
+          {isRashGuardPage ? 'Check the 220 GSM fabric reference' : builderProduct === 'Training Shorts' ? 'Compare fabrics, vents and pockets' : 'Compare high-split and standard cuts'}
+        </Link>
         <Link href="/blog/custom-fightwear-sample-approval-checklist">Sample approval checks</Link>
         <Link href="/cases/us-repeat-customer">Inspect a documented customer case</Link>
-        <Link href={`/project-builder?product=${encodeURIComponent(builderProduct)}&source=customization-planning-shortcuts`}>Prepare your project brief</Link>
+        <Link href={`/project-builder?product=${encodeURIComponent(builderProduct)}&reference=${encodeURIComponent(category.name)}&source=customization-planning-shortcuts`}>Prepare your project brief</Link>
       </nav>
-      <AnswerEvidencePanel question={content.quickAnswerQuestion} answer={content.quickAnswer} reviewedDate="November 18, 2026" sourceNote="Based on published TONTON garment references, actual sample-detail photographs and the documented sample-approval workflow. Performance tests, commercial terms and event eligibility require project-specific confirmation." quoteHref={`/project-builder?product=${encodeURIComponent(builderProduct)}&source=customization-answer`} planningHref="/resources/custom-fightwear-size-quantity-planning#quantity-planner" />
+      <AnswerEvidencePanel question={content.quickAnswerQuestion} answer={content.quickAnswer} reviewedDate="November 18, 2026" sourceNote="Based on published TONTON garment references, actual sample-detail photographs and the documented sample-approval workflow. Performance tests, commercial terms and event eligibility require project-specific confirmation." quoteHref={`/project-builder?product=${encodeURIComponent(builderProduct)}&reference=${encodeURIComponent(category.name)}&source=customization-answer`} planningHref="/resources/custom-fightwear-size-quantity-planning#quantity-planner" />
 
       {isRashGuardPage && (
         <section className="customization-overview customization-shell" aria-labelledby="rash-guard-order-route">

@@ -68,7 +68,7 @@ const CUSTOMER_WEAR_PROOF = [
 ] as const;
 
 export default function CamoMmaShortsLanding({ product }: { product: Product }) {
-  const builderHref = { pathname: '/project-builder', query: { product: 'MMA Fight Shorts', reference: product.name, source: 'product-page' } };
+  const builderHref = { pathname: '/project-builder', query: { product: 'BJJ / MMA Shorts', reference: product.name, source: 'product-page' } };
   const whatsappHref = `https://wa.me/8617722438678?text=${encodeURIComponent(`Hello TONTON, I would like pricing and a sample plan for ${product.name}. My estimated quantity is: `)}`;
 
   return (
@@ -114,7 +114,7 @@ export default function CamoMmaShortsLanding({ product }: { product: Product }) 
         </div>
       </section>
 
-      <AnswerEvidencePanel
+      <AnswerEvidencePanel quoteHref={`/project-builder?source=answer-evidence&product=${encodeURIComponent('BJJ / MMA Shorts')}&reference=${encodeURIComponent(product.name)}`}
         question="What defines these camo side-split MMA fight shorts?"
         answer="The confirmed construction uses 88% polyester and 12% spandex, an elastic waist with hook-and-loop fly and internal drawcord, a reinforced side split and sublimated graphics. Competition requirements and real-wear movement remain separate checks for the buyer and approved sample."
       />
@@ -207,7 +207,7 @@ export default function CamoMmaShortsLanding({ product }: { product: Product }) 
         <div className="rg-faq-list">{CAMO_MMA_SHORTS_FAQS.map((item, index) => <details key={item.question} open={index === 0}><summary><span>{String(index + 1).padStart(2, '0')}</span>{item.question}</summary><p>{item.answer}</p></details>)}</div>
       </section>
 
-      <BuyerFitSpecification family={'training'} />
+      <BuyerFitSpecification productType={'BJJ / MMA Shorts'} reference={product.name} family={'training'} />
 
       <RelatedResources slugs={['high-split-grappling-shorts-specifications', 'high-split-vs-standard-grappling-shorts', 'custom-fightwear-sampling-moq']} />
       <ProductLandingLinks productId={product.id} />

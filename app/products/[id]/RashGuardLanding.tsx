@@ -329,12 +329,12 @@ export default function RashGuardLanding({ product }: { product: Product }) {
         </div>
       </section>
 
-      <AnswerEvidencePanel
+      <AnswerEvidencePanel quoteHref={`/project-builder?source=answer-evidence&product=${encodeURIComponent('Rash Guard')}&reference=${encodeURIComponent(product.name)}`}
         question={`What should buyers know about ${product.name}?`}
         answer={`${product.name} is a custom sublimated Rash Guard reference for buyers comparing fit, performance fabric, panel construction, seams, artwork placement and hem control. The visible specification and physical sample evidence on this page provide the starting point; final measurements, colors and project-specific construction are confirmed before bulk production.`}
       />
 
-      <BuyerFitSpecification family="rashGuard" />
+      <BuyerFitSpecification productType={'Rash Guard'} reference={product.name} family="rashGuard" />
 
       {!isSamurai && <RashGuardSiliconeHem productName={product.name} />}
 

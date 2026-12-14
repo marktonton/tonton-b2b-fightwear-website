@@ -7,7 +7,7 @@ import { ORGANIZATION_REFERENCE } from '../../../lib/site-entity';
 import './oni-rash-guard.css';
 const photo=(key:string)=>`${data.base}oni-rash-guard-${key}.webp`;
 const url=`https://www.tontongear.com/products/${data.id}`;
-const quote='/project-builder?reference=TT-RG-ONI-LS01&source=oni-rash-guard';
+const quote='/project-builder?product=Rash%20Guard&reference=TT-RG-ONI-LS01&source=oni-rash-guard';
 const schema={'@context':'https://schema.org','@graph':[
  {'@type':'WebPage','@id':`${url}#webpage`,url,name:data.name,description:data.seoDescription,dateModified:'2026-10-29',mainEntity:{'@id':`${url}#product`}},
  {'@type':'Product','@id':`${url}#product`,url,name:data.name,description:data.seoDescription,sku:'TT-RG-ONI-LS01',brand:{'@type':'Brand',name:'TONTON'},manufacturer:ORGANIZATION_REFERENCE,image:[photo('front-detail'),photo('back-detail')],color:'Black / charcoal with yellow and pink artwork',material:'85% polyester / 15% spandex — supplied development specification'},

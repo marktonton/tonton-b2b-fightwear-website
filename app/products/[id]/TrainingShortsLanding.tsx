@@ -53,7 +53,7 @@ export default function TrainingShortsLanding({ product }: { product: Product })
         </div>
       </section>
 
-      <AnswerEvidencePanel
+      <AnswerEvidencePanel quoteHref={`/project-builder?source=answer-evidence&product=${encodeURIComponent(builderProduct)}&reference=${encodeURIComponent(product.name)}`}
         question={isMmaFightShorts ? 'What should buyers confirm for these custom MMA fight shorts?' : 'What should buyers confirm for these custom training shorts?'}
         answer={isMmaFightShorts
           ? 'This style uses a short athletic cut, a stretch-woven direction, a broad elastic waist, an articulated crotch, reinforced stitching and custom branding. Fiber content, fabric weight, decoration method and movement performance remain approval points unless they are documented in the confirmed specification.'
@@ -109,7 +109,7 @@ export default function TrainingShortsLanding({ product }: { product: Product })
         <div className="rg-faq-list">{content.faqs.map((item, index) => <details key={item.question} open={index === 0}><summary><span>{String(index + 1).padStart(2, '0')}</span>{item.question}</summary><p>{item.answer}</p></details>)}</div>
       </section>
 
-      <BuyerFitSpecification family="training" />
+      <BuyerFitSpecification productType={builderProduct} reference={product.name} family="training" />
 
       <RelatedResources slugs={isMmaFightShorts ? ['high-split-grappling-shorts-specifications', 'high-split-vs-standard-grappling-shorts', 'fightwear-quality-inspection-checklist', 'custom-fightwear-sampling-moq'] : ['training-shorts-fabric-ventilation-pocket-guide', 'fightwear-quality-inspection-checklist', 'prepare-artwork-for-sublimation', 'custom-fightwear-sampling-moq']} />
       <ProductLandingLinks productId={product.id} />

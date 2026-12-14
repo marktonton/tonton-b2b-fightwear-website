@@ -8,7 +8,7 @@ import './oni-rash-guard.css';
 
 const photo = (key: string) => `${data.base}samurai-kabuto-${key}.webp`;
 const url = `https://www.tontongear.com/products/${data.id}`;
-const quote = '/project-builder?reference=TT-RG-KABUTO-LS01&source=samurai-kabuto-rash-guard';
+const quote = '/project-builder?product=Rash%20Guard&reference=TT-RG-KABUTO-LS01&source=samurai-kabuto-rash-guard';
 const details = [
   ['artwork-closeup', 'Kabuto, Oni and falling sakura', 'Gold-toned helmet ornaments, a blue mask and pink blossoms create a detailed backpiece. Review print color and placement across the finished panel.', 2048],
   ['sleeve-detail', 'Blue labyrinth sleeves', 'Blue and black maze graphics follow the sleeve panels. Curved raglan seams frame the shoulder; inspect their finish and feel on the sample.', 800],
