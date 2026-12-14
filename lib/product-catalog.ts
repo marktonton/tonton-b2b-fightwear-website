@@ -6,7 +6,7 @@ export const PRODUCT_CATALOG_CATEGORIES = [
   { slug: 'teamwear-sets', name: 'Teamwear Sets', description: 'Coordinated rash guard and shorts sets with shared artwork and separate garment sizing.' },
 ] as const;
 export function catalogCategoryForProduct(id: string, categoryId: string) {
-  if (id === 'black-white-mma-kit') return 'teamwear-sets';
+  if (id === 'night-bloom-no-gi-kit' || id === 'black-white-mma-kit') return 'teamwear-sets';
   if (categoryId === 'sublimated-rash-guards') return 'rash-guards';
   return categoryId === 'sublimated-training-shorts' ? 'training-shorts' : 'mma-grappling-shorts';
 }

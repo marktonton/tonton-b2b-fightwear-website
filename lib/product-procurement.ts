@@ -48,7 +48,7 @@ const teamKit: ProcurementDirection = {
 export const PROCUREMENT_DIRECTIONS = { rashGuard, highSplit, training, teamKit } as const;
 export type ProcurementFamily = keyof typeof PROCUREMENT_DIRECTIONS;
 export function procurementFamilyForProduct(id: string): ProcurementFamily {
-  if (id === 'black-white-mma-kit') return 'teamKit';
+  if (id === 'night-bloom-no-gi-kit' || id === 'black-white-mma-kit') return 'teamKit';
   if (id === 'high-split-grappling-shorts') return 'highSplit';
   return id.includes('rash-guard') ? 'rashGuard' : 'training';
 }

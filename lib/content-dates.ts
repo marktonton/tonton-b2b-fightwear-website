@@ -43,7 +43,8 @@ export const ROUTE_LAST_MODIFIED: Record<string, string> = {
 
   '/products/cyber-gradient-training-fight-shorts': '2026-10-29',
 
-  '/products': '2026-12-10',
+  '/products/night-bloom-no-gi-kit': '2026-12-14',
+  '/products': '2026-12-14',
   '/products/category/rash-guards': '2026-12-14',
   '/products/category/mma-grappling-shorts': '2026-12-14',
   '/products/category/training-shorts': '2026-12-14',
@@ -57,7 +58,7 @@ export const ROUTE_LAST_MODIFIED: Record<string, string> = {
   '/solutions/private-label-fightwear': '2026-10-28',
   '/solutions/bjj-academy-uniforms': '2026-10-28',
   '/resources/custom-fightwear-sampling-moq': '2026-10-29',
-  '/site-map': '2026-12-12',
+  '/site-map': '2026-12-14',
   '/fabrics/four-way-stretch-woven': '2026-10-26',
   '/fabrics/compression-liner-knit': '2026-10-26',
   '/fabrics/stretch-mesh': '2026-10-27',

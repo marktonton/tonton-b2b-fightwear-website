@@ -2,6 +2,7 @@ export const CATALOG_PRODUCT_IDS = [
   'olive-basic-rash-guard',
   'fuji-art-rash-guard',
   'black-gold-rash-guard',
+  'night-bloom-no-gi-kit',
   'black-white-mma-kit',
 ] as const;
 
@@ -19,7 +20,8 @@ type CatalogProductContent = {
   categoryLabel: string;
   categoryHref: string;
   builderProduct: string;
-  material: string;
+  material?: string;
+  imageAlts?: string[];
   color: string;
   specs: [string, string][];
   verifiedFeatures: string[];
@@ -189,6 +191,128 @@ export const CATALOG_PRODUCT_CONTENT: Record<CatalogProductId, CatalogProductCon
       { question: 'What is the MOQ?', answer: 'Custom projects can start from 10 pieces, subject to the confirmed specification, artwork and size breakdown.' },
     ],
     relatedGuides: ['rash-guard-fabric-construction', 'flatlock-vs-overlock-rash-guard-seams', 'custom-fightwear-sampling-moq'],
+  },
+  'night-bloom-no-gi-kit': {
+    "seoTitle": "Custom No-Gi BJJ Kit | Night Bloom Rash Guard & Shorts",
+    "seoDescription": "Pair a black short-sleeve rash guard with floral side panels and matching split-hem fight shorts. Plan team logos, fabric choices and separate sizes with TONTON.",
+    "eyebrow": "NIGHT BLOOM   /   CUSTOM TEAMWEAR",
+    "headline": "Night Bloom Custom No-Gi BJJ Kit",
+    "intro": "A black chest keeps the team crest in focus. Turn sideways and the floral print runs from the ribs into the shorts, where red and orange petals stand out against deep blue leaves.",
+    "buyerQuestion": "How do we match one print across a rash guard and fight shorts?",
+    "buyerAnswer": "Start with one floral artwork file and make separate panel layouts for the fitted top and the looser shorts. Compare printed swatches side by side, then review the set on an athlete. A flower that looks balanced on a flat panel can disappear into the gathered waist or stretch across the ribs.",
+    "audience": "For no-gi academies, MMA teams and private-label collections",
+    "categoryLabel": "Teamwear Sets",
+    "categoryHref": "/products/category/teamwear-sets",
+    "builderProduct": "Coordinated Team Kit",
+    "color": "Black with red, orange, pink and blue floral artwork",
+    "imageAlts": [
+      "Front view of the black TONTON rash guard and floral fight shorts",
+      "Side view of the floral rib panel meeting the shorts at the waistband",
+      "Rear view of the black top with neck lettering and floral shorts",
+      "Black gathered waistband above the all-over floral shorts print",
+      "Three-quarter view of the white thigh crest on the floral print",
+      "Curved leg opening and vertical TONTON lettering beside the side split"
+    ],
+    "specs": [
+      [
+        "Top",
+        "Short sleeve"
+      ],
+      [
+        "Shorts",
+        "Split hem"
+      ],
+      [
+        "Artwork",
+        "Floral"
+      ]
+    ],
+    "verifiedFeatures": [
+      "Black raglan sleeves and contrasting side panels",
+      "Gathered waistband and curved leg openings",
+      "White chest and thigh marks"
+    ],
+    "specificationRows": [
+      [
+        "Rash guard option",
+        "Start with a 220 GSM stretch knit (85% polyester, 15% spandex) as a sampling option. Check recovery at the shoulders and opacity across the ribs."
+      ],
+      [
+        "Shorts option",
+        "Compare a lightweight four-way stretch woven with a firmer shell. Check drape and clearance through a deep squat and high step."
+      ],
+      [
+        "Hem and waist",
+        "Specify split depth, outseam and relaxed waist width. Review coverage in motion."
+      ],
+      [
+        "Performance targets",
+        "If quick drying or abrasion resistance matters, agree on a test method and acceptance criteria before bulk approval."
+      ],
+      [
+        "Sample status",
+        "Fabric options are proposals. Confirm composition, weight, liner and waistband details against the physical sample."
+      ]
+    ],
+    "decisionCards": [
+      {
+        "title": "Top recovery",
+        "copy": "Reach overhead and lower both arms. Check whether the hem returns to the waistband."
+      },
+      {
+        "title": "Shorts mobility",
+        "copy": "Check the curved split during a wide stance. Adjust the opening if the front hem catches on the thigh."
+      },
+      {
+        "title": "Print placement",
+        "copy": "Keep the crest clear of the side seam. Check the smallest and largest panels before grading."
+      },
+      {
+        "title": "Color matching",
+        "copy": "Compare the red petals on both fabrics under the same light after a trial wash."
+      }
+    ],
+    "customization": [
+      {
+        "title": "Team identity",
+        "copy": "Send a crest, wordmark and team colors. Mark any sponsor positions on front and side views."
+      },
+      {
+        "title": "Independent sizing",
+        "copy": "List top and bottom sizes separately for each athlete."
+      },
+      {
+        "title": "Packing",
+        "copy": "Specify neck labels, size stickers and paired or separate packing."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can we use our own artwork?",
+        "answer": "Yes. Supply your logo and print file or a color brief. Approve the chest, rib and thigh layouts separately."
+      },
+      {
+        "question": "Is the 220 GSM knit the fabric in these photos?",
+        "answer": "It is a proposed top fabric for sampling. The photos show the cut and graphics, not the fiber content or weight."
+      },
+      {
+        "question": "Do the shorts include a compression liner?",
+        "answer": "The photos do not establish a liner. Specify an outer short or request a lined sample for comparison."
+      },
+      {
+        "question": "Can an athlete order different sizes for the top and shorts?",
+        "answer": "Include separate size quantities for each garment in the quote request so the allocation can be reviewed."
+      },
+      {
+        "question": "What should we send for a quote?",
+        "answer": "Send quantities by size, preferred fabrics, artwork status, delivery country and target date. Ask for minimums and sampling terms for each garment."
+      }
+    ],
+    "relatedGuides": [
+      "220gsm-rash-guard-fabric-guide",
+      "custom-fightwear-size-quantity-planning",
+      "prepare-artwork-for-sublimation"
+    ]
   },
   'black-white-mma-kit': {
     seoTitle: 'Custom MMA Academy Team Kit | Rash Guard and Fight Shorts OEM',

@@ -21,6 +21,26 @@
   ],
   "products": [
     {
+      "id": "night-bloom-no-gi-kit",
+      "categoryId": "sublimated-bjj-mma-shorts",
+      "name": "Night Bloom Custom No-Gi BJJ Kit",
+      "image": "https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/front.jpg",
+      "images": [
+        "https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/front.jpg",
+        "https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/side.jpg",
+        "https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/rear.jpg",
+        "https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/waist.jpg",
+        "https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/print.jpg",
+        "https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/split.jpg"
+      ],
+      "description": "Pair a black short-sleeve rash guard with floral side panels and matching split-hem fight shorts. Plan team logos, fabric choices and separate sizes with TONTON.",
+      "features": [
+        "Floral side panels",
+        "Curved side splits",
+        "Separate top and shorts sizing"
+      ]
+    },
+    {
       "id": "mono-script-grip-hem-rash-guard",
       "categoryId": "sublimated-rash-guards",
       "name": "Mono-Script Grip-Hem Rash Guard",

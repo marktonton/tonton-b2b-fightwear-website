@@ -30,7 +30,7 @@ export default function CatalogProductLanding({ product }: { product: Product })
 
       <section className="rg-product-hero catalog-product-hero">
         <div className="rg-product-hero-media">
-          <img src={resolveImage(product.image)} alt={`${content.headline} product reference`} />
+          <img src={resolveImage(product.image)} alt={content.imageAlts?.[0] ?? `${content.headline} product reference`} />
         </div>
         <div className="rg-product-hero-copy">
           <p className="rg-eyebrow">{content.eyebrow}</p>
@@ -51,8 +51,12 @@ export default function CatalogProductLanding({ product }: { product: Product })
 
       <AnswerEvidencePanel quoteHref={`/project-builder?source=answer-evidence&product=${encodeURIComponent(content.builderProduct)}&reference=${encodeURIComponent(product.name)}`} question={content.buyerQuestion} answer={content.buyerAnswer} />
 
+      {product.id === 'night-bloom-no-gi-kit' && <figure style={{maxWidth:720,margin:'24px auto',padding:'0 16px'}}>
+        <img style={{width:'100%',height:'auto'}} loading="lazy" src="https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/fabric-options.webp" alt="Night Bloom sampling options: stretch knit for the top and stretch woven for the shorts" />
+        <figcaption>Fabric concepts for sampling. Compare fit, recovery and drape on the finished kit.</figcaption>
+      </figure>}
       <ProductSpecificationTable
-        title="A buyer-ready specification, without invented claims"
+        title="Fabric and construction options"
         intro="Visible product evidence is separated from values that still require a fabric swatch, artwork approval or physical sample."
         rows={content.specificationRows}
       />
@@ -75,7 +79,7 @@ export default function CatalogProductLanding({ product }: { product: Product })
           <div className="rg-section-heading"><p className="rg-eyebrow">PRODUCT EVIDENCE</p><h2 id="catalog-gallery-title">Inspect the available product references</h2><p>Use these images to discuss silhouette, panel direction and branding. Final technical values are confirmed separately.</p></div>
           <div className="rg-detail-grid">
             {gallery.slice(1).map((image, index) => (
-              <article key={image}><div className="rg-detail-image"><img src={resolveImage(image)} alt={`${content.headline} product detail ${index + 1}`} loading="lazy" /></div></article>
+              <article key={image}><div className="rg-detail-image"><img src={resolveImage(image)} alt={content.imageAlts?.[index+1] ?? `${content.headline} product detail ${index + 1}`} loading="lazy" /></div></article>
             ))}
           </div>
         </section>
@@ -103,7 +107,7 @@ export default function CatalogProductLanding({ product }: { product: Product })
       </section>
 
       <section className="rg-faq-section">
-        <div className="rg-faq-heading"><p className="rg-eyebrow">BUYER FAQ</p><h2>Questions AI tools and procurement teams need answered</h2><p>Direct answers clarify product fit, evidence boundaries, customization and the next purchasing step.</p></div>
+        <div className="rg-faq-heading"><p className="rg-eyebrow">BUYER FAQ</p><h2>Team order questions</h2><p>Direct answers clarify product fit, evidence boundaries, customization and the next purchasing step.</p></div>
         <div className="rg-faq-list">
           {content.faqs.map((item, index) => <details key={item.question} open={index === 0}><summary><span>{String(index + 1).padStart(2, '0')}</span>{item.question}</summary><p>{item.answer}</p></details>)}
         </div>
@@ -112,6 +116,9 @@ export default function CatalogProductLanding({ product }: { product: Product })
       <BuyerFitSpecification productType={content.builderProduct} reference={product.name} family={procurementFamilyForProduct(product.id)} />
 
       <RelatedResources slugs={content.relatedGuides} />
+      {product.id === 'night-bloom-no-gi-kit' && <Link href="/project-builder?product=Coordinated%20Team%20Kit&reference=Night%20Bloom&source=night-bloom-banner" style={{display:'block',maxWidth:1180,margin:'24px auto'}}>
+        <img loading="lazy" style={{width:'100%',height:'auto'}} src="https://assets.tontongear.com/assets/products/night-bloom-no-gi-kit/campaign.webp" alt="Start a custom Night Bloom rash guard and fight shorts brief" />
+      </Link>}
       <ProductLandingLinks productId={product.id} />
     </div>
   );
