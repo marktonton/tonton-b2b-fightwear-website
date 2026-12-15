@@ -21,7 +21,7 @@ for item in entries:
     if not date or not (url == origin or url.startswith(origin + "/")):
         raise ValueError("Invalid production sitemap entry")
     current[url] = date
-    if previous.get(url) != date and (previous or date[:10] >= "2026-12-15"):
+    if previous.get(url) != date and (previous or date[:10] > "2026-12-15"):
         updates.append(url)
 for url in updates:
     with urlopen(url, timeout=25) as page:
