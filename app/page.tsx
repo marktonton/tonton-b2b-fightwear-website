@@ -487,6 +487,20 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section id="factory-film" aria-labelledby="factory-film-title" style={{ background: '#080e19', color: '#fff', padding: 'clamp(28px, 5vw, 72px) 5%' }}>
+        <div style={{ maxWidth: 1080, margin: '0 auto' }}>
+          <h2 id="factory-film-title" style={{ color: '#fff', fontSize: 'clamp(26px, 4vw, 46px)', lineHeight: 1.1, margin: '0 0 12px' }}>Inside the TONTON factory</h2>
+          <p style={{ color: '#d2d7df', fontSize: 16, lineHeight: 1.5, margin: '0 0 24px' }}>Follow our team from printing and stitching to final inspection in 20 seconds.</p>
+          <video controls playsInline preload="none" width="1920" height="1080"
+            aria-label="Inside the TONTON factory: printing, sewing and final inspection"
+            poster={resolveImage('assets/home/tonton-arc.webp')}
+            style={{ display: 'block', width: '100%', height: 'auto', aspectRatio: '16 / 9', background: '#000' }}>
+            <source src={resolveImage('assets/home/tonton-arc.mp4')} type="video/mp4" />
+            <a href={resolveImage('assets/home/tonton-arc.mp4')}>Watch the factory film</a>
+          </video>
+        </div>
+      </section>
+
       {/* 3. FACTORY DUAL-COLUMN SECTION (IMAGE 3 STYLE) - v1.0.2 */}
       <section className="factory-container" id="factory">
         {/* Left Column: Slider */}
