@@ -99,7 +99,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const seoTitles: Record<string, string> = {
     'sublimated-rash-guards': 'Custom BJJ Rash Guard Manufacturer | Private Label | TONTON',
     'sublimated-training-shorts': 'Custom Training Shorts Manufacturer | Private Label | TONTON',
-    'sublimated-bjj-mma-shorts': 'Custom BJJ & MMA Shorts Manufacturer | Low MOQ | TONTON',
+    'sublimated-bjj-mma-shorts': 'Custom MMA & Grappling Shorts Manufacturer | TONTON',
   };
   const title = seoTitles[category.id] ?? `${category.name} Customization | TONTON Sportswear`;
   const socialImage = category.id === 'sublimated-bjj-mma-shorts'
@@ -265,7 +265,7 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
               <Link href="/">Home</Link><span>/</span><Link href="/collections">Customization</Link><span>/</span><span>{category.name}</span>
             </nav>
             <p className="customization-kicker">{content.kicker}</p>
-            <h1>{isRashGuardPage ? 'Custom BJJ Rash Guard Manufacturer' : isTrainingShortsPage ? 'Custom Functional Training Shorts' : isFightShortsPage ? 'Custom BJJ & MMA Shorts Manufacturer' : `Custom ${category.name}`}</h1>
+            <h1>{isRashGuardPage ? 'Custom BJJ Rash Guard Manufacturer' : isTrainingShortsPage ? 'Custom Functional Training Shorts' : isFightShortsPage ? 'Custom MMA & Grappling Shorts Manufacturer' : `Custom ${category.name}`}</h1>
             <p className="customization-hero-lead">{content.heroLead}</p>
             <div className="customization-hero-actions">
               <Link className="customization-button customization-button-red" href={builderHref}>Build Your Project <span aria-hidden="true">→</span></Link>
@@ -299,9 +299,9 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
         <section className="customization-overview customization-shell" aria-labelledby="rash-guard-order-route">
           <div className="customization-overview-heading">
             <p className="customization-kicker">ACADEMY ORDERS / PRIVATE LABEL</p>
-            <h2 id="rash-guard-order-route">Custom jiu jitsu rash guards: choose your order brief.</h2>
+            <h2 id="rash-guard-order-route">Private label rash guards for BJJ academies and brands</h2>
           </div>
-          <div className="customization-overview-copy"><p className="customization-overview-lead">Start with your team or brand requirements. Each route keeps the artwork, fit, sample and quantity decisions together.</p></div>
+          <div className="customization-overview-copy"><p className="customization-overview-lead">For an academy order, list rank colors and sizes. For a retail collection, send your neck label, packaging brief and fit reference. Confirm both artwork placement and seam comfort on the sample.</p></div>
           <div className="customization-audience-grid">
             <article><span>01</span><h3>BJJ academy and team orders</h3><p>Send the academy logo, sleeve choice and quantity by size. Identify any youth fits, athlete names or rank-color variants separately so each pattern and artwork version can be reviewed.</p><Link className="customization-card-link" href="/project-builder?product=Rash%20Guard&amp;use=Team%20%2F%20academy%20uniform&amp;source=rash-guard-academy-route&amp;reference=Academy%20rash%20guard%20order">Plan academy rash guards →</Link></article>
             <article><span>02</span><h3>Private-label rash guard collections</h3><p>Define the target customer, fit, brand colors, labels and packaging. Approve a material and finished sample before committing to a retail size range or repeat-order specification.</p><Link className="customization-card-link" href="/project-builder?product=Rash%20Guard&amp;use=Retail%20%2F%20private%20label&amp;source=rash-guard-brand-route&amp;reference=Private-label%20rash%20guard%20collection">Brief your private-label collection →</Link></article>
@@ -335,10 +335,10 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
         <section className="customization-overview customization-shell" aria-labelledby="fight-short-sourcing-title">
           <div className="customization-overview-heading">
             <p className="customization-kicker">PRIVATE LABEL / WHOLESALE SOURCING</p>
-            <h2 id="fight-short-sourcing-title">A sublimated MMA shorts manufacturer brief that buyers can compare.</h2>
+            <h2 id="fight-short-sourcing-title">Private label MMA shorts: compare cuts, liners and branding</h2>
           </div>
           <div className="customization-overview-copy">
-            <p className="customization-overview-lead">Start with the same product specification when comparing custom BJJ shorts, grappling shorts and private-label MMA shorts suppliers.</p>
+            <p className="customization-overview-lead">Compare a high split for kicking drills with a standard cut for more thigh coverage. For a like-for-like quote, specify the inseam, liner, waistband and logo positions for each style.</p>
             <p>Separate the visual design from the construction requirements. The high-split 2-in-1 style on this page is one reference; your intended sport, coverage, closure and liner requirements guide the final sample.</p>
           </div>
           <div className="customization-audience-grid">

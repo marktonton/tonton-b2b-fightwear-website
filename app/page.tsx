@@ -264,9 +264,9 @@ export default function HomePage() {
         <header className="custom-entry-heading">
           <div>
             <p>START WITH YOUR PRODUCT</p>
-            <h2 id="custom-entry-title">Three routes into a custom fightwear project.</h2>
+            <h2 id="custom-entry-title">Custom rash guards, grappling shorts and training shorts</h2>
           </div>
-          <p>Choose the product family closest to your idea. Review real product directions or open a preselected project brief.</p>
+          <p>Compare sample designs, fabrics and construction. Choose a style, then send your logo, size breakdown and target quantity for a private label quote.</p>
         </header>
 
         <div className="custom-entry-grid">

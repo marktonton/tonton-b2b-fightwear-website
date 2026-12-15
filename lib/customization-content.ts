@@ -45,7 +45,7 @@ export type CustomizationPageContent = {
 
 export const customizationPageContent: Record<string, CustomizationPageContent> = {
   'sublimated-rash-guards': {
-    seoDescription: 'Custom BJJ rash guard manufacturer for brands and academies. Compare long and short sleeves, sublimation, fabric, flatlock seams and low-MOQ private-label OEM options.',
+    seoDescription: 'Compare short and long sleeve BJJ rash guards, flatlock seams and optional grip hems. Request a private label sample with your logo, colors and neck label.',
     quickAnswerQuestion: 'Does TONTON manufacture custom rash guards for brands and academies?',
     quickAnswer: 'TONTON is a custom rash guard manufacturer supporting BJJ academies, MMA gyms and private-label brands. Review short or long sleeves, sublimation artwork, labels, fabric, flatlock seams and optional silicone hem grip. Selected projects start from 10 pieces; confirm MOQ by style, design and colorway, size allocation and physical sample approval before bulk production.',
     kicker: 'CUSTOM SUBLIMATED RASH GUARD MANUFACTURER',
@@ -199,7 +199,7 @@ export const customizationPageContent: Record<string, CustomizationPageContent> 
     ],
   },
   'sublimated-bjj-mma-shorts': {
-    seoDescription: 'Custom MMA shorts manufacturer for brands and BJJ academies. Compare fight-short cuts, liners, sponsor artwork and private-label OEM/ODM sample development.',
+    seoDescription: 'Source custom MMA and grappling shorts for your brand or BJJ academy. Compare high splits, liners and waistbands, then request a private label quote.',
     quickAnswerQuestion: 'Can TONTON make custom MMA fight shorts and BJJ grappling shorts?',
     quickAnswer: 'TONTON manufactures custom MMA fight shorts and BJJ grappling shorts for brands, gyms and teams. Compare outer-shell and 2-in-1 constructions, then specify side split, liner, waistband, sublimated logos, labels and size allocation. Selected projects start from 10 pieces; confirm minimums per style, design and colorway. Event uniform requirements must be checked separately before sample approval.',
     kicker: 'CUSTOM BJJ & MMA SHORTS MANUFACTURING',
