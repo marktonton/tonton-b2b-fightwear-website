@@ -8,12 +8,18 @@ const sourceFiles = ['app/products/[id]/RashGuardLanding.tsx', 'app/products/[id
 const sources = sourceFiles.map((file) => readFileSync(join(root, file), 'utf8')).join('\n').toLowerCase();
 const coreRequirements = {
   'blue-team-rash-guard': ['220gsm', '85% polyester', '15% spandex', 'silicone anti-slip'],
-  'white-logo-rash-guard': ['220gsm', '85% polyester', '15% spandex', 'silicone anti-slip'],
+  'white-short-sleeve-compression-rash-guard': ['220–250 gsm', '85% polyester', '15% spandex', 'opacity'],
   'samurai-graphic-rash-guard': ['220gsm', 'ultra-fine lycra', 'opaque'],
   'high-split-grappling-shorts': ['250gsm', 'four-way stretch', 'ultra-high', 'anti-slip silicone'],
 };
 
 let failures = 0;
+const redirects = readFileSync(join(root, 'next.config.js'), 'utf8');
+if (!redirects.includes("source: '/products/white-logo-rash-guard', destination: '/products/blue-team-rash-guard?color=white', permanent: true") ||
+    !sources.includes("sku: 'tt-rg-ss-01-wht'")) {
+  console.error('FAIL white team variant or permanent redirect missing');
+  failures += 1;
+}
 for (const [id, requirements] of Object.entries(coreRequirements)) {
   const product = productData.products.find((item) => item.id === id);
   if (!product) { console.error(`FAIL ${id}: product missing`); failures += 1; continue; }

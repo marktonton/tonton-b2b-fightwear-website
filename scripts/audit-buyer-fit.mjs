@@ -4,7 +4,7 @@ const products=JSON.parse(fs.readFileSync('data/products.json','utf8')).products
 const read=id=>fs.readFileSync(`.next/server/app/products/${id}.html`,'utf8');
 const records={
  'blue-team-rash-guard':['220gsm','85% polyester / 15% spandex','Silicone lower hem'],
- 'white-logo-rash-guard':['220gsm','85% polyester / 15% spandex','Silicone lower hem'],
+ 'white-short-sleeve-compression-rash-guard':['220–250 GSM development range','85% polyester / 15% spandex brief','Confirm hem on sample'],
  'samurai-graphic-rash-guard':['220gsm','Fiber ratio needs confirmation','Long sleeve; confirm hem'],
  'high-split-grappling-shorts':['Inner 250gsm; outer GSM needs confirmation','Both fiber ratios need confirmation; milk silk is a trade name','Drawcord and silicone waist grip'],
  'pro-mma-shorts-07':['GSM needs confirmation','88% polyester / 12% spandex','Elastic waist; hook-and-loop and drawcord'],
