@@ -1,7 +1,7 @@
 export const CONTENT_REVIEW_DATE = '2026-09-15';
 
 export const ROUTE_LAST_MODIFIED: Record<string, string> = {
-  '/products/mono-script-grip-hem-rash-guard': '2026-12-10',
+  '/products/mono-script-grip-hem-rash-guard': '2026-12-16',
   '/products/ice-mesh-silicone-grip-rash-guard': '2026-12-09',
   '/products/aero-block-short-sleeve-rash-guard': '2026-12-01',
   '/products/urban-shadow-short-sleeve-rash-guard': '2026-11-27',
@@ -13,7 +13,7 @@ export const ROUTE_LAST_MODIFIED: Record<string, string> = {
   '/products/midnight-navy-muay-thai-shorts': '2026-11-13',
   '/products/two-tone-long-sleeve-rash-guard': '2026-11-13',
   '/blog/how-to-choose-custom-mma-shorts': '2026-11-13',
-  '/blog': '2026-12-12',
+  '/blog': '2026-12-16',
   '/products/tactical-stripe-camo-scallop-fight-shorts': '2026-11-13',
   '/products/yin-yang-split-combat-training-shorts': '2026-11-12',
   '/products/cosmic-blast-short-sleeve-rash-guard': '2026-11-11',
@@ -47,10 +47,10 @@ export const ROUTE_LAST_MODIFIED: Record<string, string> = {
   '/products/dune-code-training-shorts': '2026-12-14',
   '/products/night-bloom-no-gi-kit': '2026-12-14',
   '/products': '2026-12-14',
-  '/products/category/rash-guards': '2026-12-14',
-  '/products/category/mma-grappling-shorts': '2026-12-14',
+  '/products/category/rash-guards': '2026-12-16',
+  '/products/category/mma-grappling-shorts': '2026-12-16',
   '/products/category/training-shorts': '2026-12-14',
-  '/products/category/teamwear-sets': '2026-12-14',
+  '/products/category/teamwear-sets': '2026-12-16',
 
   '/products/white-short-sleeve-compression-rash-guard': '2026-12-14',
   '/products/black-white-mma-kit': '2026-12-14',
@@ -69,9 +69,9 @@ export const ROUTE_LAST_MODIFIED: Record<string, string> = {
   '/factory/rotary-heat-transfer': '2026-10-21',
   '/factory/electric-straight-knife-cutting': '2026-10-21',
   '/factory/computerized-fabric-cutting': '2026-10-21',
-  '/': '2026-12-15',
+  '/': '2026-12-16',
   '/collections': '2026-10-28',
-  '/service-support': '2026-10-26',
+  '/service-support': '2026-12-16',
   '/factory': '2026-11-12',
   '/factory/multi-head-embroidery': '2026-10-20',
   '/factory/digital-sublimation-printing': '2026-10-21',

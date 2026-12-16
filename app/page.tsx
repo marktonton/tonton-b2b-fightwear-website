@@ -216,7 +216,7 @@ export default function HomePage() {
                 className={`slide ${i === currentBanner ? 'active' : ''}`}
                 aria-hidden={i !== currentBanner}
               >
-                <img src={resolveImage(banner.desktop)} alt="" loading={i === 0 ? 'eager' : 'lazy'} fetchPriority={i === 0 ? 'high' : 'low'} />
+                <img src={resolveImage(banner.desktop)} alt={banner.alt} loading={i === 0 ? 'eager' : 'lazy'} fetchPriority={i === 0 ? 'high' : 'low'} />
               </div>
             ))}
           </div>
@@ -407,7 +407,7 @@ export default function HomePage() {
             <p>CUSTOM OEM / ODM PROCESS</p>
             <h2 id="oem-process-title">From project brief to bulk production.</h2>
           </div>
-          <p>Know what to prepare, what our team confirms and what happens next at every stage of a custom fightwear project.</p>
+          <p>Use our <a style={{textDecoration: "underline"}} href="/blog">fightwear buying guides</a> to <a style={{textDecoration: "underline"}} href="/blog/custom-fightwear-manufacturer-quote-comparison">compare supplier quotes</a> and check your sample before bulk production.</p>
         </header>
 
         <div className="oem-process-list">

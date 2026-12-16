@@ -277,7 +277,7 @@ export default function ServiceSupportPage() {
               <p className="service-kicker">ORDER PROCESS</p>
               <h2>How your custom order moves forward.</h2>
             </div>
-            <p>Each stage has a clear input and outcome, so your team knows what to prepare, what to review, and when production can move ahead.</p>
+            <p>Working toward a tournament? <a style={{textDecoration: "underline"}} href="/blog/custom-fightwear-order-timeline-2027-events">Plan backward from the event date</a>, then use the <a style={{textDecoration: "underline"}} href="/blog/custom-fightwear-sample-approval-checklist">sample approval checklist</a> before releasing the order.</p>
           </div>
           <div className="service-order-flow">
             {orderFlow.map((item) => (

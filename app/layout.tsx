@@ -15,7 +15,7 @@ import { resolveImage } from '../lib/image-resolver';
 import SearchMeasurement from '../components/SearchMeasurement';
 import { BRAND_NAME, COMPANY_NAME, ORGANIZATION_SCHEMA, SITE_URL, WEBSITE_SCHEMA } from '../lib/site-entity';
 
-const SITE_DESCRIPTION = 'Custom MMA and BJJ fightwear manufacturer for brands, gyms and teams. Develop sublimated rash guards, grappling shorts and training shorts with TONTON OEM/ODM support.';
+const SITE_DESCRIPTION = 'TONTON makes custom MMA and BJJ rash guards, grappling shorts and training shorts for brands and gyms. Request a private label sample or quote.';
 const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
 const bingVerification = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION || 'D92B86221444C90139E4EF3FA861A265';
 
