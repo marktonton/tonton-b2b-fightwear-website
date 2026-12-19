@@ -1,3 +1,4 @@
+import ProductWorkshop from './ProductWorkshop';
 import BuyerFitSpecification from '../../../components/BuyerFitSpecification';
 import { procurementFamilyForProduct } from '../../../lib/product-procurement';
 import Link from 'next/link';
@@ -129,6 +130,8 @@ export default function CatalogProductLanding({ product }: { product: Product })
           </div>
         </section>
       )}
+
+      <ProductWorkshop id={product.id} />
 
       <section className="rg-custom-section">
         <div>

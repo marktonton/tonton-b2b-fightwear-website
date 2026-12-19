@@ -1,3 +1,4 @@
+import ProductWorkshop from './ProductWorkshop';
 import BuyerFitSpecification from '../../../components/BuyerFitSpecification';
 import Link from 'next/link';
 import ProductLandingLinks from '../../../components/ProductLandingLinks';
@@ -88,6 +89,8 @@ export default function TrainingShortsLanding({ product }: { product: Product })
           </div>
         </section>
       )}
+
+      <ProductWorkshop id={product.id} />
 
       <section className="rg-custom-section">
         <div><p className="rg-eyebrow">Customization Options</p><h2>Build the shorts around your market and brand</h2><p>Fit, materials and visual identity should be reviewed as one connected product specification before sampling.</p></div>

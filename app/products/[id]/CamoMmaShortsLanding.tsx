@@ -1,3 +1,4 @@
+import ProductWorkshop from './ProductWorkshop';
 import BuyerFitSpecification from '../../../components/BuyerFitSpecification';
 import Link from 'next/link';
 import { resolveImage } from '../../../lib/image-resolver';
@@ -173,6 +174,8 @@ export default function CamoMmaShortsLanding({ product }: { product: Product }) 
         intro="These customer-supplied wear photographs add fit and use-context evidence beyond studio product views. They show related custom programs, not a universal specification for every short."
         items={CUSTOMER_WEAR_PROOF}
       />
+
+      <ProductWorkshop id={product.id} />
 
       <section className="rg-custom-section">
         <div><p className="rg-eyebrow">Customization Scope</p><h2>Turn the base construction into your team short</h2><p>Use the product as a starting point, then confirm artwork, fit and construction on the digital mockup and physical sample.</p></div>

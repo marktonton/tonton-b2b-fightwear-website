@@ -1,3 +1,4 @@
+import ProductWorkshop from './ProductWorkshop';
 import BuyerFitSpecification from '../../../components/BuyerFitSpecification';
 import Link from 'next/link';
 import { resolveImage } from '../../../lib/image-resolver';
@@ -168,6 +169,8 @@ export default function GrapplingShortsLanding({ product }: { product: Product }
         intro="The photograph provides a real finished-product reference for buyers comparing liner coverage, waist control and side-opening construction before sampling."
         items={CUSTOMER_LAYERED_SHORTS_PROOF}
       />
+
+      <ProductWorkshop id={product.id} />
 
       <section className="rg-custom-section">
         <div><p className="rg-eyebrow">Customization Options</p><h2>Build the shorts around your fightwear brand</h2><p>As a custom grappling shorts manufacturer, TONTON develops the visual direction and garment specification together before sampling.</p></div>

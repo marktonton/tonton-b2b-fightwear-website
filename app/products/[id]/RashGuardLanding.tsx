@@ -1,3 +1,4 @@
+import ProductWorkshop from './ProductWorkshop';
 import TeamRashGuardColors from '../../../components/TeamRashGuardColors';
 import BuyerFitSpecification from '../../../components/BuyerFitSpecification';
 import AcademyCaseStudy from '../../../components/AcademyCaseStudy';
@@ -435,6 +436,8 @@ export default function RashGuardLanding({ product }: { product: Product }) {
         </div>
         <p className="rg-customer-case-note"><strong>Project context:</strong> {customerCases.note}</p>
       </section>
+
+      <ProductWorkshop id={product.id} />
 
       <section className="rg-custom-section">
         <div>

@@ -1,3 +1,4 @@
+import { WorkshopEditorial } from './ProductWorkshop';
 import BuyerLearningPath from '../../../components/BuyerLearningPath';
 import content from '../../../data/white-compression-product.json';
 import schema from '../../../data/white-compression-schema.json';
@@ -8,7 +9,7 @@ import './white-compression.css';
 export default function WhiteCompressionLanding() {
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeStructuredData(schema) }} />
-    <div dangerouslySetInnerHTML={{ __html: content.html }} />
+    <WorkshopEditorial id="white-short-sleeve-compression-rash-guard" html={content.html} />
     <BuyerLearningPath family="rashGuard" />
   </>;
 }

@@ -1,3 +1,4 @@
+import ProductWorkshop from './ProductWorkshop';
 import Link from 'next/link';
 import BuyerLearningPath from '../../../components/BuyerLearningPath';
 import FactoryVideo from '../../../components/FactoryVideo';
@@ -59,6 +60,8 @@ export default function KabutoRashGuardLanding() {
         ['Quote scope', 'Confirm garment specifications, branding, labels, packaging, sampling costs, shipping basis and delivery country.'],
         ['Approval', 'Inspect fit, seams, hem movement, print appearance under stretch and agreed wash-test requirements. Retain the approved specification for reorders.'],
       ].map(([name, value]) => <tr key={name}><th scope="row">{name}</th><td>{value}</td></tr>)}</tbody></table></section>
+      <ProductWorkshop id="samurai-kabuto-long-sleeve-rash-guard" />
+
       <section id="questions"><p className="oni-eyebrow">BUYER QUESTIONS</p><h2>Frequently Asked Questions</h2>{data.faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>
       <section className="oni-cta"><p className="oni-eyebrow">START WITH A CLEAR BRIEF</p><h2>Start Your Custom Samurai Rash Guard Project</h2><p>Send your artwork, quantity, size range and target delivery date.</p><Link className="oni-button" href={quote}>Build your rash guard project →</Link><p><Link href="/customization/sublimated-rash-guards">Rash guard customization</Link> · <Link href="/products/category/rash-guards">Compare rash guards</Link> · <Link href="/resources/custom-fightwear-sampling-moq">Sampling &amp; MOQ</Link></p></section>
     </div><BuyerLearningPath family="rashGuard" />

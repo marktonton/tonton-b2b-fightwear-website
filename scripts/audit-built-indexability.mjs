@@ -63,6 +63,12 @@ for (const urlString of urls) {
   if (!canonical) fail(`${url.pathname}: canonical missing`);
   else if (normalize(canonical) !== normalize(urlString)) fail(`${url.pathname}: canonical does not match sitemap URL (${canonical})`);
   if (/noindex/i.test(robotsMeta)) fail(`${url.pathname}: sitemap page contains noindex`);
+  if (/^\/products\/[^/]+$/.test(url.pathname)) {
+    const workshops = html.match(/<aside\b[^>]*\bid="product-workshop"/g) ?? [];
+    if (workshops.length !== 1 || !html.includes('source=product-workshop')) {
+      fail(`${url.pathname}: expected one factory walkthrough with a product inquiry link`);
+    }
+  }
   if (title) {
     if (seenTitles.has(title)) fail(`${url.pathname}: duplicate title also used by ${seenTitles.get(title)}`);
     else seenTitles.set(title, url.pathname);

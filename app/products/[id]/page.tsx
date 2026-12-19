@@ -1,3 +1,4 @@
+import ProductWorkshop from './ProductWorkshop';
 import MonoScriptLanding from './MonoScriptLanding';
 import MONO_SCRIPT from '../../../data/mono-script-product.json';
 import IceMeshLanding from './IceMeshLanding';
@@ -635,6 +636,8 @@ export default function ProductDetailPage({ params }: PageProps) {
           </div>
         </div>
       </div>
+      <ProductWorkshop id={product.id} />
+
       <RelatedResources slugs={product.categoryId === 'sublimated-rash-guards' ? ['rash-guard-fabric-construction', 'flatlock-vs-overlock-rash-guard-seams', 'rash-guard-sublimation-logo-placement'] : product.categoryId === 'sublimated-bjj-mma-shorts' ? ['high-split-grappling-shorts-specifications', 'high-split-vs-standard-grappling-shorts', '2-in-1-grappling-shorts-liner-construction'] : ['training-shorts-fabric-ventilation-pocket-guide', 'fightwear-quality-inspection-checklist', 'custom-fightwear-sampling-moq']} />
       <ProductLandingLinks productId={product.id} />
     </div>
