@@ -2,6 +2,7 @@
 import { serializeStructuredData } from '../lib/structured-data';
 
 import './home-product-media.css';
+import { FactoryFigures, Cooperation } from '../components/BuyerSections';
 
 import { ORGANIZATION_ID, SITE_URL } from '../lib/site-entity';
 import CustomerCaseTeaser from '../components/CustomerCaseTeaser';
@@ -75,6 +76,26 @@ const BANNERS = [
     desktop: 'assets/banners/banner-dark-desktop.jpg',
     mobile: 'assets/banners/banner-dark-mobile.jpg',
     alt: 'Custom fightwear manufacturing for teams and brands',
+  },
+  {
+    desktop: 'assets/factory/factory-slider-01.jpg',
+    alt: 'Intelligent hanging system and sewing operators in our Xiantao factory',
+    kind: 'workshop',
+    eyebrow: 'XIANTAO, HUBEI  /  TONTON FACTORY',
+    title: 'INSIDE OUR SEWING FLOOR',
+    description: 'Our overhead hanging system moves cut panels between sewing stations. See how the team handles each stage of production.',
+    link: '/factory/intelligent-garment-hanging-system',
+    action: 'SEE THE LINE IN ACTION',
+  },
+  {
+    desktop: 'assets/process/01-project-brief-design.webp',
+    alt: 'TONTON designers preparing custom sportswear artwork',
+    kind: 'studio',
+    eyebrow: 'DESIGN  /  SAMPLING  /  PRIVATE LABEL',
+    title: 'FROM ARTWORK TO APPROVED SAMPLE',
+    description: 'Choose a fabric, refine the fit and check your logo on a sample before bulk production.',
+    link: '#cooperation',
+    action: 'COMPARE SERVICES',
   },
   {
     desktop: 'assets/banners/banner-light-desktop.jpg',
@@ -191,14 +212,17 @@ function getProductWhatsAppHref(product: Product) {
 
 export default function HomePage() {
   const [currentBanner, setCurrentBanner] = useState(0);
+  const banner = BANNERS[currentBanner];
+  const [paused, setPaused] = useState(false);
   const [currentFactory, setCurrentFactory] = useState(0);
 
   useEffect(() => {
+    if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const bannerTimer = setInterval(() => {
       setCurrentBanner((prev) => (prev + 1) % BANNERS.length);
     }, 6000);
     return () => clearInterval(bannerTimer);
-  }, []);
+  }, [paused, currentBanner]);
 
   const nextBanner = () => setCurrentBanner((prev) => (prev + 1) % BANNERS.length);
   const prevBanner = () => setCurrentBanner((prev) => (prev - 1 + BANNERS.length) % BANNERS.length);
@@ -207,21 +231,36 @@ export default function HomePage() {
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeStructuredData({ '@context': 'https://schema.org', '@type': 'WebPage', url: SITE_URL + '/', name: 'Custom MMA & BJJ Fightwear Manufacturer', description: 'Custom MMA and BJJ fightwear manufacturer for brands, gyms and teams. Develop sublimated rash guards, grappling shorts and training shorts with TONTON OEM/ODM support.', about: { '@id': ORGANIZATION_ID } }) }} />
       {/* 1. HERO SECTION - Cinematic Full Width */}
-      <section className={`hero hero--${currentBanner === 0 ? 'dark' : 'light'}`} aria-labelledby="homepage-hero-title">
-        <div className="banner-slider" role="region" aria-roledescription="carousel" aria-label="TONTON custom fightwear">
+      <section className={`hero hero--${banner.desktop.includes('light-desktop') ? 'light' : 'dark'} ${banner.kind || ''}`} aria-label="Custom fightwear and manufacturing">
+        <div className="banner-slider" role="region" aria-roledescription="carousel" aria-label="TONTON custom fightwear" onFocusCapture={() => setPaused(true)} onBlurCapture={e => { if (!e.currentTarget.contains(e.relatedTarget)) setPaused(false); }}>
           <div className="slides" aria-live="off">
             {BANNERS.map((banner, i) => (
               <div
                 key={banner.desktop}
-                className={`slide ${i === currentBanner ? 'active' : ''}`}
+                className={`slide ${banner.kind || ''} ${i === currentBanner ? 'active' : ''}`}
                 aria-hidden={i !== currentBanner}
               >
-                <img src={resolveImage(banner.desktop)} alt={banner.alt} loading={i === 0 ? 'eager' : 'lazy'} fetchPriority={i === 0 ? 'high' : 'low'} />
+                {banner.kind === 'studio' ? <div className="tt-studio-grid">
+                  <img src={resolveImage(banner.desktop)} alt={banner.alt} loading="lazy" />
+                  <img src={resolveImage('assets/products/rash-guard-products/construction-details/stretch-fabric-seam.webp')} alt="Fabric stretch and seam detail" loading="lazy" />
+                  <img src={resolveImage('assets/process/02-pattern-cutting.webp')} alt="Cutting printed sample panels" loading="lazy" />
+                  <img src={resolveImage('assets/process/03-finished-garment-qc.webp')} alt="Inspecting finished garments" loading="lazy" />
+                </div> : <img src={resolveImage(banner.desktop)} alt={banner.alt} loading={i === 0 ? 'eager' : 'lazy'} fetchPriority={i === 0 ? 'high' : 'low'} />}
               </div>
             ))}
           </div>
 
           <div className="hero-copy">
+            {BANNERS.filter(item => item.kind).map(item => (
+              <div key={item.kind} className="tt-panel" aria-hidden={banner.kind !== item.kind}>
+              <p className="hero-eyebrow">{item.eyebrow}</p>
+              <h2>{item.title}</h2>
+              <p className="hero-description">{item.description}</p>
+              <div className="hero-actions"><a className="hero-cta-primary" href={item.link}>{item.action}</a>
+                <a className="hero-cta-secondary" href="/project-builder?source=home-banner">REQUEST A QUOTE</a></div>
+              </div>
+            ))}
+            <div className="tt-panel" aria-hidden={Boolean(banner.kind)}>
             <p className="hero-eyebrow">OEM / ODM FIGHTWEAR FACTORY</p>
             <h1 id="homepage-hero-title">CUSTOM MMA &amp; BJJ FIGHTWEAR MANUFACTURER</h1>
             <p className="hero-description">
@@ -235,7 +274,7 @@ export default function HomePage() {
             <div className="hero-actions">
               <a className="hero-cta-primary" href="/project-builder?source=homepage-pricing">GET CUSTOM PRICING</a>
               <a className="hero-cta-secondary" href="/factory">EXPLORE OUR FACTORY</a>
-            </div>
+            </div></div>
           </div>
 
           <button className="slider-arrow prev" onClick={prevBanner} aria-label="Previous slide">
@@ -258,6 +297,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <FactoryFigures />
 
       {/* 2. CUSTOMIZATION ENTRY CARDS */}
       <section className="custom-entry-section" aria-labelledby="custom-entry-title">
@@ -307,6 +348,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. PROCUREMENT TRUST STRIP */}
+      <Cooperation />
       <section className="procurement-trust-strip" aria-labelledby="procurement-trust-title">
         <header className="procurement-trust-heading">
           <p>BUYER CONFIDENCE</p>

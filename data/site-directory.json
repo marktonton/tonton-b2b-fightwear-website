@@ -1,5 +1,65 @@
 [
   {
+    "path": "/size-guide",
+    "title": "Size Guide Center",
+    "description": "Compare fit references and US / EU size labels, check tolerances and plan team quantities.",
+    "group": "Buyer guides"
+  },
+  {
+    "path": "/sports",
+    "title": "Browse by Sport",
+    "description": "Choose a sport, compare custom garments and start a brief for your team or brand.",
+    "group": "Products"
+  },
+  {
+    "path": "/sports/wrestling-singlets",
+    "title": "Wrestling Singlets",
+    "description": "Choose a neckline and leg opening for your club singlet. Map the school crest, team colors and athlete names across the front and back.",
+    "group": "Products"
+  },
+  {
+    "path": "/sports/boxing-shorts",
+    "title": "Boxing Shorts",
+    "description": "Start with the trunk length and waistband height. Reserve space for the boxer’s name, gym logo and sponsor artwork before sampling.",
+    "group": "Products"
+  },
+  {
+    "path": "/sports/muay-thai-shorts",
+    "title": "Muay Thai Shorts",
+    "description": "Compare a wide traditional leg with a shorter cut. Specify side slits, contrast piping and the front waistband patch for your gym.",
+    "group": "Products"
+  },
+  {
+    "path": "/sports/grappling-spats",
+    "title": "Grappling Spats",
+    "description": "Plan full-length or cropped spats for no-gi training. Select rise, panel layout and compression feel to match your rash guard range.",
+    "group": "Products"
+  },
+  {
+    "path": "/sports/vale-tudo-shorts",
+    "title": "Vale Tudo Shorts",
+    "description": "Develop a close-fitting fight short with a defined inseam and waistband. Decide whether it will be worn alone or beneath a fight short.",
+    "group": "Products"
+  },
+  {
+    "path": "/sports/womens-fightwear",
+    "title": "Women's Fightwear",
+    "description": "Build a women’s range around your own fit sample. Specify torso length, waist-to-hip shaping, coverage and separate top and bottom sizes.",
+    "group": "Products"
+  },
+  {
+    "path": "/sports/compression-sets",
+    "title": "Compression Sets",
+    "description": "Coordinate compression tops with shorts or spats. Set separate size runs and align the panel colors, logo scale and label positions across both pieces.",
+    "group": "Products"
+  },
+  {
+    "path": "/sports/custom-teamwear",
+    "title": "Custom Teamwear",
+    "description": "Plan team uniforms by roster and colorway. Share player names, numbers, sponsor artwork and a size breakdown for each garment.",
+    "group": "Products"
+  },
+  {
     "path": "/products/mono-script-grip-hem-rash-guard",
     "title": "Mono-Script Grip-Hem Rash Guard",
     "description": "Develop custom black BJJ and MMA rash guards with asymmetric sleeve artwork, raglan construction and a grip-hem reference. Plan fit, branding and samples with TONTON.",

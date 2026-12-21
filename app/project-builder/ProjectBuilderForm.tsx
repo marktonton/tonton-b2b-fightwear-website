@@ -1,5 +1,6 @@
 'use client';
 
+import { sports, services } from '../../lib/sports';
 import { parseAllocation, allocationSummary, allocationTotals } from '../../lib/size-allocation';
 
 import { getDiscoveryAttribution, REPORTED_DISCOVERY } from '../../lib/traffic-attribution';
@@ -44,6 +45,11 @@ const productConfigs: Record<string, ProductConfig> = {
     constructionOptions: ['Rash Guard and shorts set', 'Training top and shorts set', 'Mixed adult and youth range', 'To be discussed'],
     priorities: ['Coordinated colors', 'Sponsor placement', 'Size assortment', 'Repeat-order consistency', 'Private labels', 'Custom packaging'],
   },
+  ...Object.fromEntries(sports.map(item => [item.name, {
+    constructionLabel: 'Style direction',
+    constructionOptions: [...item.options, 'To be discussed'],
+    priorities: item.checks,
+  }])),
 };
 
 const initial: FormState = {
@@ -122,7 +128,11 @@ export default function ProjectBuilderForm() {
     const reference = params.get('reference')?.trim().slice(0, 240) ?? '';
     const source = formatSource(params.get('source')?.slice(0, 160) ?? null);
     const requestedUse = params.get('use');
-    const validUses = ['BJJ / grappling', 'MMA / combat training', 'Boxing / striking', 'Gym / functional training', 'Retail / private label', 'Team / academy uniform'];
+    const service = services.find(item => item.name === params.get('mode'));
+    if (service) setForm(current => ({ ...current, notes: service.name + ' — ' + service.note,
+      ...(service.name === 'Private Label ODM' ? { decoration: 'Private label and packaging', use: 'Retail / private label' } : {}) }));
+    if (params.get('source') === 'custom-sizing') setForm(current => ({ ...current, notes: 'Custom size development — please review our measurement chart, grading and tolerances before sampling.' }));
+    const validUses = ['Wrestling', 'BJJ / grappling', 'MMA / combat training', 'Boxing / striking', 'Gym / functional training', 'Retail / private label', 'Team / academy uniform'];
     if (requestedUse && validUses.includes(requestedUse)) setForm((current) => ({ ...current, use: requestedUse }));
 
     if (requestedProduct) {
@@ -146,7 +156,7 @@ export default function ProjectBuilderForm() {
   const setValue = (key: keyof FormState, value: string) => setForm((current) => ({ ...current, [key]: value }));
   const setProduct = (product: string) => {
     setReferenceProduct('');
-    setForm(current => ({ ...current, product, construction: 'To be discussed', priorities: [] }));
+    setForm(current => ({ ...current, product, use: sports.find(s => s.name === product)?.use ?? current.use, construction: 'To be discussed', priorities: [] }));
   };
   const togglePriority = (value: string) => setForm((current) => ({ ...current, priorities: current.priorities.includes(value) ? current.priorities.filter((item) => item !== value) : [...current.priorities, value] }));
   const summary = useMemo(() => [
@@ -270,7 +280,7 @@ export default function ProjectBuilderForm() {
       )}
       <label>Product type<select value={form.product} onChange={(event) => setProduct(event.target.value)} required>{Object.keys(productConfigs).map((product) => <option key={product}>{product}</option>)}</select></label>
       <label>Estimated quantity<select value={form.quantity} onChange={(event) => setValue('quantity', event.target.value)} required><option>Under 50 PCS</option><option>50–99 PCS</option><option>100–299 PCS</option><option>300+ PCS</option></select></label>
-      <label>Intended use<select value={form.use} onChange={(event) => setValue('use', event.target.value)} required><option>BJJ / grappling</option><option>MMA / combat training</option><option>Boxing / striking</option><option>Gym / functional training</option><option>Retail / private label</option><option>Team / academy uniform</option></select></label>
+      <label>Intended use<select value={form.use} onChange={(event) => setValue('use', event.target.value)} required><option>BJJ / grappling</option><option>MMA / combat training</option><option>Boxing / striking</option><option>Wrestling</option><option>Gym / functional training</option><option>Retail / private label</option><option>Team / academy uniform</option></select></label>
       <label>{config.constructionLabel}<select value={form.construction} onChange={(event) => setValue('construction', event.target.value)} required>{config.constructionOptions.map((option) => <option key={option}>{option}</option>)}</select></label>
       <label>Decoration and branding<select value={form.decoration} onChange={(event) => setValue('decoration', event.target.value)} required><option>Full sublimation artwork</option><option>Logo placement only</option><option>Private label and packaging</option><option>Mixed decoration / to be reviewed</option></select></label>
       <label>Artwork status<select value={form.artwork} onChange={(event) => setValue('artwork', event.target.value)} required><option>Logo ready; layout support needed</option><option>Complete production artwork ready</option><option>References only; design support needed</option><option>Reorder / existing specification</option></select></label>

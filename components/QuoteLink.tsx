@@ -8,7 +8,8 @@ function getQuoteTarget(path: string, source: string) {
   const params = new URLSearchParams({ source });
   // A category must never inherit a style just because it is listed first.
   let selector = '';
-  if (path.startsWith('/products/category/')) selector = '.catalog-help a[href*="source=product-catalog"]';
+  if (path.startsWith('/sports/')) selector = '[data-sport-quote]';
+  else if (path.startsWith('/products/category/')) selector = '.catalog-help a[href*="source=product-catalog"]';
   else if (path.startsWith('/products/')) selector = '[data-variant-quote], #product-workshop a[href*="product="]';
   else if (path.startsWith('/customization/')) selector = 'a[href*="source=customization-page"]';
   else if (path.startsWith('/blog/')) selector = 'a[href*="/project-builder?"][href*="product="]';
@@ -16,7 +17,7 @@ function getQuoteTarget(path: string, source: string) {
     const link = document.querySelector<HTMLAnchorElement>('main ' + selector);
     if (link) {
       const query = new URL(link.href).searchParams;
-      for (const key of ['product', 'reference']) {
+      for (const key of ['product', 'reference', 'use']) {
         const value = query.get(key);
         if (value) params.set(key, value);
       }
