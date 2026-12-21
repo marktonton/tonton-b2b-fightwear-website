@@ -11,7 +11,7 @@ export default function Sports() {
   return <div className="tt-block tt-directory">
     <p className="tt-label"><a href="/products">Products</a> / By sport</p>
     <h1>Browse by sport</h1>
-    <p>Choose a garment to compare cuts, sample checks and branding options. The drawings show style directions for custom development.</p>
+    <p>Choose a garment to compare cuts, sample checks and branding options. These AI-generated TONTON designs illustrate customization options. Confirm materials and fit with a physical sample.</p>
     <nav className="tt-cards" aria-label="Sports and collections">{sports.map(item =>
       <a key={item.slug} href={'/sports/' + item.slug}><Garment slug={item.slug}/><span className="tt-label">{item.discipline}</span><strong>{item.name} →</strong></a>
     )}</nav>
