@@ -91,12 +91,12 @@ export default function ProductWorkshop({ id }: { id: string }) {
             </figcaption>
           </figure>
           <figure>
-            <img loading="lazy" decoding="async" width="2400" height="1600" src={media + 'hanging/hanging-line-03.JPG'}
+            <img loading="lazy" decoding="async" width="1600" height="1067" src="/assets/process/04-smart-hanging-line.webp"
               alt="Overhead garment carriers beside sewing stations in the TONTON workshop" />
             <figcaption><strong>Assembly line</strong>{family.assembly}</figcaption>
           </figure>
           <figure>
-            <img loading="lazy" decoding="async" width="2400" height="1600" src={media + 'quality-control/quality-check-01.JPG'}
+            <img loading="lazy" decoding="async" width="1600" height="1066" src="/assets/process/03-finished-garment-qc.webp"
               alt="TONTON quality inspector checking a garment at the inspection table" />
             <figcaption><strong>Quality control</strong>{family.inspection}</figcaption>
           </figure>

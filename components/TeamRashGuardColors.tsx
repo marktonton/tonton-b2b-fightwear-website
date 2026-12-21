@@ -20,6 +20,6 @@ export default function TeamRashGuardColors() {
     <nav aria-label="Choose rash guard color">{variants.map(v=><a key={v.key} href={`?color=${v.key}`} aria-current={v.key===selected?'true':undefined} onClick={event=>{event.preventDefault();setSelected(v.key);const u=new URL(window.location.href);u.searchParams.set('color',v.key);window.history.pushState({},'',u);}}><span style={{backgroundColor:v.hex}} aria-hidden="true" />{v.color}</a>)}</nav>
     <table><caption>One product · three color SKUs</caption><thead><tr><th scope="col">Color</th><th scope="col">Color SKU</th></tr></thead><tbody>{variants.map(v=><tr key={v.key}><th scope="row">{v.color}</th><td>{v.sku}</td></tr>)}</tbody></table>
     <p className="team-color-note">Color SKU codes identify this website reference, not stock availability. Confirm size allocations, fabric and dye lot, logo artwork and sample approval for each color. Blue and White use the published 220gsm, 85% polyester / 15% spandex reference; approve the Olive material record before bulk production.</p>
-    <a className="rg-btn-primary" href={`/project-builder?product=Rash%20Guard&reference=${current.sku}&source=team-rash-guard-color`}>Request {current.color} / {current.sku} →</a>
+    <a className="rg-btn-primary" data-variant-quote="true" href={`/project-builder?product=Rash%20Guard&reference=${current.sku}&source=team-rash-guard-color`}>Request {current.color} / {current.sku} →</a>
   </section>;
 }

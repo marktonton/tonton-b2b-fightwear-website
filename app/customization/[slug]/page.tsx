@@ -265,11 +265,11 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
               <Link href="/">Home</Link><span>/</span><Link href="/collections">Customization</Link><span>/</span><span>{category.name}</span>
             </nav>
             <p className="customization-kicker">{content.kicker}</p>
-            <h1>{isRashGuardPage ? 'Custom BJJ Rash Guard Manufacturer' : isTrainingShortsPage ? 'Custom Functional Training Shorts' : isFightShortsPage ? 'Custom MMA & Grappling Shorts Manufacturer' : `Custom ${category.name}`}</h1>
+            <h1>{isRashGuardPage ? 'Custom BJJ Rash Guard Manufacturer' : isTrainingShortsPage ? 'Custom Training Shorts Manufacturer' : isFightShortsPage ? 'Custom MMA & Grappling Shorts Manufacturer' : `Custom ${category.name}`}</h1>
             <p className="customization-hero-lead">{content.heroLead}</p>
             <div className="customization-hero-actions">
-              <Link className="customization-button customization-button-red" href={builderHref}>Build Your Project <span aria-hidden="true">→</span></Link>
-              <Link className="customization-text-link" href="/service-support">View Customization Process <span aria-hidden="true">→</span></Link>
+              <Link className="customization-button customization-button-red" href={builderHref}>Request a Custom Quote <span aria-hidden="true">→</span></Link>
+              <Link className="customization-text-link" href="#factory-review">See Factory &amp; Sample Checks <span aria-hidden="true">→</span></Link>
             </div>
           </div>
           <figure className="customization-hero-media">
@@ -281,6 +281,17 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
           <div><strong>FREE</strong><span>Custom mockup</span></div>
           <div><strong>OEM / ODM</strong><span>Development support</span></div>
           <div><strong>2004</strong><span>Sportswear experience</span></div>
+        </div>
+      </section>
+      <section id="factory-review" className="mill-check">
+        <img loading="lazy" width="1600" height="1067"
+          src={resolveImage(isRashGuardPage ? '/assets/factory/factory-slider-07.jpg' : isTrainingShortsPage ? '/assets/factory/quality-control/quality-check-01.JPG' : '/assets/factory/factory-slider-04.jpg')}
+          alt={isRashGuardPage ? 'Operator sewing at the TONTON factory' : isTrainingShortsPage ? 'Garment inspection in Xiantao' : 'Sewing team handling printed panels on the hanging line'} />
+        <div>
+          <p className="mill-label">Xiantao workshop · Sample approval</p>
+          <h2>{isRashGuardPage ? 'Check the fit under stretch' : isTrainingShortsPage ? 'Check the waistband and hem in motion' : 'Set the split height before cutting the full run'}</h2>
+          <p>{isRashGuardPage ? 'Send your size chart and logo layout. On the first sample, raise both arms to check seam comfort, sleeve tension and how the print stretches across the chest.' : isTrainingShortsPage ? 'Specify your preferred length and pocket layout. Check the sample in a squat for coverage and waistband recovery, then compare both legs against the agreed measurements.' : 'Mark the opening on your reference shorts. Review the waistband, reinforcement at the split and coverage during a high kick. If you choose a liner, approve its length separately.'}</p>
+          <a href="/factory">Tour the factory →</a><a href="/service-support">Sampling &amp; production support →</a>
         </div>
       </section>
 
@@ -656,25 +667,7 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
 
       <ProcurementEvidence slug={category.id} />
 
-      <section className="customization-proof customization-shell">
-        <figure className="customization-proof-media">
-          <Image
-            src={isRashGuardPage ? resolveImage('/assets/products/rash-guard-products/rash-guard-3-features.webp') : '/assets/pages/factory-built-for-performance.webp'}
-            alt={isRashGuardPage ? 'Rash Guard 3.0 construction features showing neck label, breathable underarm mesh, flatlock sleeve seams, and silicone nonslip hem band' : 'TONTON sportswear manufacturing team and production environment'}
-            fill
-            sizes="(max-width: 900px) 100vw, 52vw"
-          />
-        </figure>
-        <div className="customization-proof-copy">
-          <p className="customization-kicker">PRODUCTION SUPPORT</p>
-          <h2>Check the people, process, and workshop behind the product.</h2>
-          <p>Product pages show what can be developed. Our Factory and Service &amp; Support pages show how artwork, materials, sampling, manufacturing, quality checks, and packing connect.</p>
-          <div className="customization-proof-links">
-            <Link className="customization-button customization-button-dark" href="/factory">Explore Factory <span aria-hidden="true">→</span></Link>
-            <Link className="customization-card-link" href="/service-support">Service &amp; Support <span aria-hidden="true">→</span></Link>
-          </div>
-        </div>
-      </section>
+
 
       {isRashGuardPage && <InternationalBuyerFeedback family="rash" />}
       {isFightShortsPage && <InternationalBuyerFeedback family="shorts" />}
