@@ -77,7 +77,7 @@ export default function RootLayout({
             <span>TONTON</span>
           </a>
           <nav aria-label="Main navigation">
-            <a href="/factory">Factory</a>
+            <a href="/">Home</a>
             <div className="nav-dropdown products-nav">
               <a href="/products" className="nav-link">Products ▼</a>
               <div className="dropdown-content">
@@ -96,6 +96,7 @@ export default function RootLayout({
                 <a href="/customization/sublimated-bjj-mma-shorts">Sublimated BJJ MMA Shorts</a>
               </div>
             </div>
+            <a href="/factory">Factory</a>
             <div className="nav-dropdown">
               <a href="/about" className="nav-link">Company ▼</a>
               <div className="dropdown-content">
@@ -169,7 +170,7 @@ export default function RootLayout({
               <a href="mailto:gary@tontonsportswear.com"><ContactIcon kind="email" />gary@tontonsportswear.com</a>
               <a href="tel:+8617722438678"><ContactIcon kind="phone" />+86 17722438678</a>
               <a href="https://wa.me/8617722438678"><ContactIcon kind="whatsapp" />WhatsApp: +86 17722438678</a>
-              <a href="/factory#locations">Xiantao factory &amp; locations →</a>
+              <a href="/factory#locations"><ContactIcon kind="location" /><span>Xiantao factory &amp; locations →</span></a>
               <address><ContactIcon kind="location" />Shenzhen office: Jiewei, Shangmugu Community, Pinghu Street, Longgang District, Shenzhen 207, Building A, Industrial City Phase III</address>
             </div>
           </div>

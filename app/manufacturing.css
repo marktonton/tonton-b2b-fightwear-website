@@ -187,3 +187,9 @@ p.mill-label{border-left:4px solid #f13346;padding-left:12px;color:inherit}
 .dual-tone .dt-gallery figure,.dual-tone .dt-details figure{margin:0;min-width:0;overflow-wrap:anywhere}
 /* Jump directly over long, lazy-loaded galleries so the workshop heading stays below the sticky header. */
 html:has(.sample-nav){scroll-behavior:auto}
+
+@media(min-width:951px) and (max-width:1150px){
+  .header.maker-header{gap:12px}
+  .header.maker-header>nav{gap:14px;font-size:13px}
+  .header.maker-header .nav-cta{padding-inline:14px}
+}
