@@ -52,8 +52,8 @@ export default function CollectionsPage() {
     <div className="section collections-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeStructuredData([collectionSchema, breadcrumbSchema]) }} />
       <div className="section-head">
-        <h1>Customization Collections</h1>
-        <p>Explore our specialized sublimated fightwear categories.</p>
+        <h1>Custom fightwear manufacturing</h1>
+        <p>Select a garment to compare fabrics, construction and private label options. Bring your own pattern or start with a TONTON sample.</p>
       </div>
       
       <div className="product-grid collections-grid">
@@ -61,15 +61,19 @@ export default function CollectionsPage() {
           <div className="product-card" key={category.id}>
             <div className={`collection-product-photo collection-product-photo-${category.id}`}><img src={resolveImage(category.image)} alt={category.name} /></div>
             <div>
-              <span>Collection</span>
+              <span>OEM / ODM</span>
               <h2>{category.name}</h2>
               <p>{category.description}</p>
               <Link href={`/customization/${category.id}`} className="cert-btn" style={{ marginTop: '15px', display: 'inline-block' }}>
-                Explore {category.name}
+                Review customization options →
               </Link>
             </div>
           </div>
         ))}
+      </div>
+      <div className="mill-brief">
+        <div><p className="mill-label">Sampling &amp; production</p><h2>Already have a tech pack?</h2><p>Share your drawings, size breakdown and target quantities. We’ll review the construction and identify what needs a physical sample.</p></div>
+        <div className="mill-links"><a href="/project-builder?source=collections">Discuss production →</a><a href="/factory">Visit the factory online →</a></div>
       </div>
       <BuyerFacts />
     </div>

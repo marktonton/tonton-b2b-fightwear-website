@@ -9,7 +9,7 @@ import BuyerLearningPath from '../components/BuyerLearningPath';
 import BuyerFacts from '../components/BuyerFacts';
 import BuyerSolutionsLinks from '../components/BuyerSolutionsLinks';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { resolveImage } from '../lib/image-resolver';
 import productsDataRaw from '../data/products.json';
 import RelatedResources from '../components/RelatedResources';
@@ -70,17 +70,14 @@ const FAQ_ITEMS = [
   },
 ];
 
-const BANNERS = [
-  {
-    desktop: 'assets/banners/banner-dark-desktop.jpg',
-    mobile: 'assets/banners/banner-dark-mobile.jpg',
-    alt: 'Custom fightwear manufacturing for teams and brands',
-  },
-  {
-    desktop: 'assets/banners/banner-light-desktop.jpg',
-    mobile: 'assets/banners/banner-light-mobile.jpg',
-    alt: 'OEM and ODM custom sportswear production',
-  },
+const workshopViews = [
+  'Sewing floor and overhead garment carriers',
+  'Sewing operator with panels on the hanging line',
+  'Garment carriers between workstations',
+  'Production team assembling printed sportswear',
+  'Panel handling at a sewing station',
+  'Numbered workstations on the hanging line',
+  'Close-up of a sewing operator at work',
 ];
 
 const CUSTOMIZATION_ENTRIES = [
@@ -190,80 +187,44 @@ function getProductWhatsAppHref(product: Product) {
 }
 
 export default function HomePage() {
-  const [currentBanner, setCurrentBanner] = useState(0);
   const [currentFactory, setCurrentFactory] = useState(0);
-
-  useEffect(() => {
-    const bannerTimer = setInterval(() => {
-      setCurrentBanner((prev) => (prev + 1) % BANNERS.length);
-    }, 6000);
-    return () => clearInterval(bannerTimer);
-  }, []);
-
-  const nextBanner = () => setCurrentBanner((prev) => (prev + 1) % BANNERS.length);
-  const prevBanner = () => setCurrentBanner((prev) => (prev - 1 + BANNERS.length) % BANNERS.length);
 
   return (
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeStructuredData({ '@context': 'https://schema.org', '@type': 'WebPage', url: SITE_URL + '/', name: 'Custom MMA & BJJ Fightwear Manufacturer', description: 'Custom MMA and BJJ fightwear manufacturer for brands, gyms and teams. Develop sublimated rash guards, grappling shorts and training shorts with TONTON OEM/ODM support.', about: { '@id': ORGANIZATION_ID } }) }} />
-      {/* 1. HERO SECTION - Cinematic Full Width */}
-      <section className={`hero hero--${currentBanner === 0 ? 'dark' : 'light'}`} aria-labelledby="homepage-hero-title">
-        <div className="banner-slider" role="region" aria-roledescription="carousel" aria-label="TONTON custom fightwear">
-          <div className="slides" aria-live="off">
-            {BANNERS.map((banner, i) => (
-              <div
-                key={banner.desktop}
-                className={`slide ${i === currentBanner ? 'active' : ''}`}
-                aria-hidden={i !== currentBanner}
-              >
-                <img src={resolveImage(banner.desktop)} alt={banner.alt} loading={i === 0 ? 'eager' : 'lazy'} fetchPriority={i === 0 ? 'high' : 'low'} />
-              </div>
-            ))}
-          </div>
-
-          <div className="hero-copy">
-            <p className="hero-eyebrow">OEM / ODM FIGHTWEAR FACTORY</p>
-            <h1 id="homepage-hero-title">CUSTOM MMA &amp; BJJ FIGHTWEAR MANUFACTURER</h1>
-            <p className="hero-description">
-              Custom sublimated rash guards, training shorts and BJJ/MMA shorts for brands, gyms and teams.
-            </p>
-            <ul className="hero-benefits" aria-label="Project benefits">
-              <li>LOW MOQ 10 PCS</li>
-              <li>FREE DESIGN MOCKUP</li>
-              <li>OEM / ODM SUPPORT</li>
-            </ul>
-            <div className="hero-actions">
-              <a className="hero-cta-primary" href="#inquiry">GET CUSTOM PRICING</a>
-              <a className="hero-cta-secondary" href="/project-builder?source=homepage-hero">BUILD YOUR PROJECT BRIEF</a>
+      <section className="mill-intro" aria-labelledby="homepage-hero-title">
+        <div className="mill-grid">
+          <div className="mill-copy">
+            <p className="mill-label">OEM / ODM · Private label</p>
+            <h1 id="homepage-hero-title">Custom MMA &amp; BJJ fightwear manufacturer</h1>
+            <p>We develop rash guards, fight shorts and team kits for brands and academies. Work with our team on fabric, fit and artwork, then approve a physical sample before bulk production.</p>
+            <div className="mill-links">
+              <a href="/project-builder?source=homepage-hero">Request a quote →</a>
+              <a href="#factory-film">Watch factory film ▷</a>
             </div>
           </div>
-
-          <button className="slider-arrow prev" onClick={prevBanner} aria-label="Previous slide">
-            <span aria-hidden="true">‹</span>
-          </button>
-          <button className="slider-arrow next" onClick={nextBanner} aria-label="Next slide">
-            <span aria-hidden="true">›</span>
-          </button>
-
-          <div className="banner-dots" aria-label="Choose banner slide">
-            {BANNERS.map((_, i) => (
-              <button
-                key={i}
-                className={`dot ${i === currentBanner ? 'active' : ''}`}
-                onClick={() => setCurrentBanner(i)}
-                aria-label={`Go to slide ${i + 1}`}
-                aria-current={i === currentBanner ? 'true' : undefined}
-              />
-            ))}
-          </div>
+          <figure className="mill-photo">
+            <img width="1500" height="1000" fetchPriority="high" src={resolveImage(FACTORY_IMAGES[currentFactory])} alt={workshopViews[currentFactory] + ' at TONTON in Xiantao, China'} />
+            <figcaption>
+              <div aria-live="polite"><b>0{currentFactory + 1} / 07 &nbsp; Xiantao, China</b><span>{workshopViews[currentFactory]}</span></div>
+              <button type="button" aria-label="Previous workshop photo" onClick={() => setCurrentFactory(n => (n + FACTORY_IMAGES.length - 1) % FACTORY_IMAGES.length)}>←</button>
+              <button type="button" aria-label="Next workshop photo" onClick={() => setCurrentFactory(n => (n + 1) % FACTORY_IMAGES.length)}>→</button>
+            </figcaption>
+          </figure>
         </div>
       </section>
+      <nav className="mill-route" aria-label="Manufacturing services">
+        <a href="/collections"><small>01 / Development</small>Fabric, fit &amp; branding ↗</a>
+        <a href="/resources/custom-fightwear-sampling-moq"><small>02 / Sampling</small>MOQ &amp; sample approval ↗</a>
+        <a href="/factory#equipment"><small>03 / Manufacturing</small>Machinery &amp; workshops ↗</a>
+        <a href="/factory#quality"><small>04 / Inspection</small>Quality control ↗</a>
+      </nav>
 
       {/* 2. CUSTOMIZATION ENTRY CARDS */}
       <section className="custom-entry-section" aria-labelledby="custom-entry-title">
         <header className="custom-entry-heading">
           <div>
-            <p>START WITH YOUR PRODUCT</p>
+            <p>CUSTOM MANUFACTURING SERVICES</p>
             <h2 id="custom-entry-title">Custom rash guards, grappling shorts and training shorts</h2>
           </div>
           <p>Compare sample designs, fabrics and construction. Choose a style, then send your logo, size breakdown and target quantity for a private label quote.</p>
@@ -288,7 +249,7 @@ export default function HomePage() {
                     Build This Project
                   </a>
                   <div className="product-detail-quick-actions">
-                    <a className="custom-entry-secondary" href={entry.categoryHref}>View Products <span aria-hidden="true">→</span></a>
+                    <a className="custom-entry-secondary" href={entry.categoryHref}>Compare sample styles <span aria-hidden="true">→</span></a>
                     <a
                       className="product-detail-whatsapp"
                       href={getCategoryWhatsAppHref(entry)}
@@ -347,7 +308,7 @@ export default function HomePage() {
         <header className="product-details-heading">
           <div>
             <p>REAL PRODUCT DETAILS</p>
-            <h2 id="product-details-title">Compare a practical starting point for your project.</h2>
+            <h2 id="product-details-title">Compare construction and sample specifications.</h2>
           </div>
           <p>Review product construction, buyer fit and customization scope before opening a product-specific brief.</p>
         </header>
@@ -501,128 +462,33 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. FACTORY DUAL-COLUMN SECTION (IMAGE 3 STYLE) - v1.0.2 */}
-      <section className="factory-container" id="factory">
-        {/* Left Column: Slider */}
-        <div className="factory-slider">
-          <div className="factory-slides" style={{ pointerEvents: 'none' }}>
-            {FACTORY_IMAGES.map((src, i) => (
-              <img 
-                key={i} 
-                src={resolveImage(src)} 
-                className={i === currentFactory ? 'active' : ''} 
-                alt={`TONTON garment manufacturing facility — supplied workshop photograph ${i + 1}`}
-              />
-            ))}
-          </div>
-          <div className="factory-overlay">
-            <p>SMART FACTORY</p>
-            <h2>Manufacturing Partner</h2>
-          </div>
-          <div className="slider-controls" style={{ position: 'absolute', top: '50%', left: 0, right: 0, transform: 'translateY(-50%)', display: 'flex', justifyContent: 'space-between', padding: '0 15px', zIndex: 9999, pointerEvents: 'none' }}>
-            <button 
-              onClick={() => setCurrentFactory((prev) => (prev - 1 + FACTORY_IMAGES.length) % FACTORY_IMAGES.length)}
-              style={{ width: '45px', height: '45px', borderRadius: '50%', background: 'rgba(0,0,0,0.6)', color: '#fff', border: '1px solid rgba(255,255,255,0.3)', cursor: 'pointer', pointerEvents: 'auto', display: 'flex', alignItems: 'center', justifyContent: 'center' }}
-            >{'<'}</button>
-            <button 
-              onClick={() => setCurrentFactory((prev) => (prev + 1) % FACTORY_IMAGES.length)}
-              style={{ width: '45px', height: '45px', borderRadius: '50%', background: 'rgba(0,0,0,0.6)', color: '#fff', border: '1px solid rgba(255,255,255,0.3)', cursor: 'pointer', pointerEvents: 'auto', display: 'flex', alignItems: 'center', justifyContent: 'center' }}
-            >{'>'}</button>
-          </div>
+      <section id="factory" className="mill-evidence">
+        <div>
+          <p className="mill-label">Tontonsports (Shenzhen) Co., Ltd.</p>
+          <h2>What stays on file for a repeat order?</h2>
+          <p>Agree on the fabric, size chart and artwork version when you sign off the sample. For the next run, identify any changes in quantity, sizing or labels so our team can review them against that reference.</p>
+          <a href="/factory#orders">See how we coordinate reorders →</a>
         </div>
-
-        {/* Right Column: Company Introduction */}
-        <div className="factory-features">
-          <p className="eyebrow">About TONTON</p>
-          <h2>Tontonsports (Shenzhen) Co., Ltd.</h2>
-          <div className="factory-intro">
-            <p>
-              With more than 20 years of experience in fight wear and professional sportswear, TONTON brings together a strong design and production team for custom apparel projects.
-            </p>
-            <p>
-              We support custom sportswear companies, brand buyers, start-up retailers, sports clubs, and teams with fight, team, active, gym, and custom apparel concepts.
-            </p>
-          </div>
-          <div className="factory-contact">
-            <a
-              className="factory-whatsapp-cta"
-              href="https://wa.me/8617722438678?text=Hello%20TONTON%2C%20I%20would%20like%20to%20discuss%20a%20custom%20sportswear%20project."
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Send a custom sportswear inquiry on WhatsApp"
-            >
-              WhatsApp Inquiry
-            </a>
-            <p className="factory-email">
-              Email: <a href="mailto:gary@tontonsportswear.com">gary@tontonsportswear.com</a>
-            </p>
-          </div>
-        </div>
+        <figure><img src={resolveImage('/assets/factory/quality-control/quality-check-01.JPG')} width="2400" height="1600" loading="lazy" alt="TONTON inspector examining garments at a quality control table" /><figcaption>Garment inspection · Xiantao production base</figcaption></figure>
       </section>
-
-      {/* WHY BRANDS CHOOSE TONTON */}
-      <section className="why-brands-section" aria-labelledby="why-brands-title">
-        <div className="why-brands-copy">
-          <p className="eyebrow">Why Brands Choose TONTON</p>
-          <h2 id="why-brands-title">Four capabilities for custom sportswear projects</h2>
-          <p>From design coordination to production support, our team helps turn custom sportswear concepts into clear, production-ready orders.</p>
-        </div>
-        <div className="why-brands-visual">
-          <img
-            src={resolveImage('/assets/factory/why-brands-choose-tonton.jpg')}
-            alt="Why brands choose TONTON capabilities"
-            loading="lazy"
-          />
-        </div>
-      </section>
-
       <BuyerFacts />
       <BuyerSolutionsLinks />
       <CustomerCaseTeaser />
       <BuyerLearningPath />
       <RelatedResources />
 
-      {/* 4. SEND YOUR INQUIRY */}
-      <section className="top-picks-inquiry" id="inquiry" aria-labelledby="send-inquiry-title">
-        <div className="top-picks-inquiry-heading">
-          <p className="eyebrow">Start Your Project</p>
-          <h2 id="send-inquiry-title">SEND YOUR INQUIRY</h2>
-          <p>Share your project details and our team will help you plan the next step.</p>
+      {/* 4. Discuss your production requirements */}
+      <section className="mill-brief" id="inquiry" aria-labelledby="send-inquiry-title">
+        <div><p className="mill-label">Work with our factory</p>
+          <h2 id="send-inquiry-title">Get a quote for your production run</h2>
+          <p>Start with the garment, estimated quantities by size and destination. A sketch or logo is enough to discuss sampling. We’ll review the fabric, branding, minimums and timing with you.</p>
         </div>
-        <form className="top-picks-inquiry-form">
-          <label>Name<input name="name" placeholder="Your name" required /></label>
-          <label>Company<input name="company" placeholder="Company name" /></label>
-          <label>Email<input type="email" name="email" placeholder="you@company.com" required /></label>
-          <label>Phone<input name="phone" placeholder="WhatsApp or phone" /></label>
-          <label>Product<input name="product" placeholder="Product or category" /></label>
-          <label>Quantity<input name="quantity" placeholder="Estimated quantity" /></label>
-          <label className="top-picks-inquiry-full">Message<textarea name="message" placeholder="Tell us about your design, logo, fabric or timeline" rows={5}></textarea></label>
-          <label className="top-picks-inquiry-full">Files<input type="file" name="files" /></label>
-          <button className="top-picks-inquiry-full" type="submit">SEND INQUIRY</button>
-        </form>
-        <section className="top-picks-faq" aria-labelledby="faq-title">
-          <div className="top-picks-faq-heading">
-            <p className="eyebrow">Helpful Answers</p>
-            <h2 id="faq-title">Frequently Asked Questions</h2>
-          </div>
-          <div className="top-picks-faq-grid">
-            {FAQ_ITEMS.map((item) => (
-              <details key={item.question}>
-                <summary>{item.question}</summary>
-                <p>{item.answer}</p>
-              </details>
-            ))}
-          </div>
-          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeStructuredData({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: FAQ_ITEMS.map((item) => ({
-              '@type': 'Question',
-              name: item.question,
-              acceptedAnswer: { '@type': 'Answer', text: item.answer },
-            })),
-          }) }} />
-        </section>
+        <div className="mill-links">
+          <a href="/project-builder?source=homepage-inquiry">Start a quote request →</a>
+          <a href="https://wa.me/8617722438678">WhatsApp</a>
+          <a href="mailto:gary@tontonsportswear.com">Email our team</a>
+        </div>
+      </section>
       </section>
 
       <a href="https://wa.me/8617722438678" className="whatsapp-float" target="_blank" rel="noopener noreferrer">

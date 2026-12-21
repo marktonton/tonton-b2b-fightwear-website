@@ -218,7 +218,7 @@ export default function ServiceSupportPage() {
           <p className="service-hero-lead">A clear, supported development route for custom fightwear—built around your product, brand, and order requirements.</p>
           <div className="service-hero-actions">
             <a className="service-button service-button-red" href="#service-process">Explore the process <ArrowIcon /></a>
-            <a className="service-text-link" href="/#inquiry">Start your project <ArrowIcon /></a>
+            <a className="service-text-link" href="/project-builder?source=service-support">Start your project <ArrowIcon /></a>
           </div>
         </div>
         <div className="service-hero-facts">
@@ -382,7 +382,7 @@ export default function ServiceSupportPage() {
           <p className="service-kicker service-kicker-light">READY TO DEVELOP YOUR PRODUCT?</p>
           <h2>Bring us the idea.<br />We will map the next steps.</h2>
           <p>Share your product type, quantities, logos, reference images, and target timing. Our team will help turn them into a practical custom project brief.</p>
-          <a className="service-button service-button-red" href="/#inquiry">Request a project review <ArrowIcon /></a>
+          <a className="service-button service-button-red" href="/project-builder?source=service-support">Request a project review <ArrowIcon /></a>
         </div>
       </section>
     </div>

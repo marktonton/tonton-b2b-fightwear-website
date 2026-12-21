@@ -11,6 +11,7 @@ import '../components/product-nav.css';
 import '../components/contact-access.css';
 import '../components/buyer-fit.css';
 import './site-map/site-map.css';
+import './manufacturing.css';
 import { resolveImage } from '../lib/image-resolver';
 import SearchMeasurement from '../components/SearchMeasurement';
 import { BRAND_NAME, COMPANY_NAME, ORGANIZATION_SCHEMA, SITE_URL, WEBSITE_SCHEMA } from '../lib/site-entity';
@@ -64,21 +65,18 @@ export default function RootLayout({
         <a className="skip-content" href="#main-content">Skip to page content</a>
         <SearchMeasurement />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeStructuredData([ORGANIZATION_SCHEMA, { ...WEBSITE_SCHEMA, description: SITE_DESCRIPTION }]) }} />
-        <div className="topbar">
-          <span>Custom MMA Fightwear Factory</span>
-          <span>10 PCS MOQ</span>
-          <span>Free Mockup</span>
-          <span>3-7 Days Sample</span>
+        <div className="factory-utility">
+          <span>Shenzhen office &nbsp; / &nbsp; Xiantao factory &nbsp; · &nbsp; Since 2004</span>
+          <HeaderContact />
         </div>
 
-        <header className="header">
+        <header className="header maker-header">
           <a className="brand" href="/">
             <img src={resolveImage('/assets/logo.png')} alt="TONTON" style={{ width: '130px' }} />
-            <span>OEM / ODM Manufacturer</span>
+            <span>Fightwear Manufacturing</span>
           </a>
-          <HeaderContact />
           <nav aria-label="Main navigation">
-            <a href="/">Home</a>
+            <a href="/factory">Factory</a>
             <div className="nav-dropdown products-nav">
               <a href="/products" className="nav-link">Products ▼</a>
               <div className="dropdown-content">
@@ -98,7 +96,7 @@ export default function RootLayout({
               </div>
             </div>
             <div className="nav-dropdown">
-              <a href="/about" className="nav-link">ABOUT TONTON ▼</a>
+              <a href="/about" className="nav-link">Company ▼</a>
               <div className="dropdown-content">
                 <a href="/about">Company Profile</a>
                 <a href="/factory">Factory &amp; Capabilities</a>
@@ -107,7 +105,7 @@ export default function RootLayout({
               </div>
             </div>
             <div className="nav-dropdown">
-              <a href="/blog" className="nav-link">Blog ▼</a>
+              <a href="/blog" className="nav-link">Resources ▼</a>
               <div className="dropdown-content">
                 <a href="/blog">All Articles</a>
                 <a href="/resources">Technical Buyer Resources</a>
@@ -115,9 +113,21 @@ export default function RootLayout({
                 <a href="/resources/custom-fightwear-sampling-moq">Sampling &amp; MOQ</a>
               </div>
             </div>
-            <a className="nav-cta" href="/project-builder?source=global-navigation">Build Your Project</a>
+            <a className="nav-cta" href="/project-builder?source=global-navigation">Request a Quote</a>
           </nav>
-          <div className="mobile-quick-links"><a className="mobile-products-link" href="/products">Products →</a><a className="mobile-blog-link" href="/blog">Blog →</a><a className="mobile-blog-link" href="/cases">Cases →</a></div>
+          <div className="maker-mobile">
+            <a href="/project-builder?source=global-navigation">Request a Quote</a>
+            <details>
+              <summary>Menu</summary>
+              <nav aria-label="Mobile navigation">
+                <a href="/">Home</a><a href="/factory">Factory &amp; equipment</a>
+                <a href="/products">Products</a><a href="/collections">Customization</a>
+                <a href="/cases">Customer cases</a><a href="/about">About TONTON</a>
+                <a href="/blog">Blog</a><a href="/resources">Buyer resources</a>
+                <a href="/service-support">Service &amp; support</a>
+              </nav>
+            </details>
+          </div>
         </header>
 
         <main id="main-content">{children}</main>
@@ -127,10 +137,10 @@ export default function RootLayout({
             <div className="footer-column footer-brand">
               <img className="footer-logo" src={resolveImage('/assets/logo.png')} alt="TONTON" />
               <p><strong>{COMPANY_NAME}</strong></p>
-              <p>Professional MMA & Sportswear OEM Factory. Building premium fightwear brands since 2004.</p>
+              <p>Custom sportswear since 2004. Our Shenzhen team coordinates your brief with our production base in Xiantao, Hubei.</p>
             </div>
             <div className="footer-column">
-              <h2>Quick Solutions</h2>
+              <h2>Custom Manufacturing</h2>
               <a href="/products">All Products</a>
               <a href="/collections">Product Collections</a>
               <a href="/customization/sublimated-rash-guards">Custom Rash Guards</a>
@@ -138,14 +148,14 @@ export default function RootLayout({
               <a href="/customization/sublimated-bjj-mma-shorts">Custom BJJ & MMA Shorts</a>
             </div>
             <div className="footer-column">
-              <h2>Top Picks</h2>
+              <h2>Buyer Resources</h2>
               <a href="/service-support">Service &amp; Support</a>
               <a href="/about">About TONTON</a>
               <a href="/cases">Customer Cases</a>
               <a href="/blog">Fightwear Blog</a>
-              <a href="/resources">Buyer Resources</a>
+              <a href="/resources">Technical Guides</a>
               <a href="/project-builder?source=footer">Project Builder</a>
-              <a href="/#products">Featured Products</a>
+              <a href="/#products">Sample Specifications</a>
               <a href="/#inquiry">Send Your Inquiry</a>
               <a href="/site-map">All Products &amp; Guides</a>
             </div>
@@ -154,7 +164,8 @@ export default function RootLayout({
               <a href="mailto:gary@tontonsportswear.com"><ContactIcon kind="email" />gary@tontonsportswear.com</a>
               <a href="tel:+8617722438678"><ContactIcon kind="phone" />+86 17722438678</a>
               <a href="https://wa.me/8617722438678"><ContactIcon kind="whatsapp" />WhatsApp: +86 17722438678</a>
-              <address><ContactIcon kind="location" />Jiewei, Shangmugu Community, Pinghu Street, Longgang District, Shenzhen 207, Building A, Industrial City Phase III Factory</address>
+              <a href="/factory#locations">Xiantao factory &amp; locations →</a>
+              <address><ContactIcon kind="location" />Shenzhen office: Jiewei, Shangmugu Community, Pinghu Street, Longgang District, Shenzhen 207, Building A, Industrial City Phase III</address>
             </div>
           </div>
           <div className="footer-bottom">

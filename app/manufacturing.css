@@ -1,0 +1,73 @@
+/* Site-wide factory identity, sourcing navigation and production photography. */
+.factory-utility,.header.maker-header{padding-inline:max(5%,calc((100% - 1480px)/2));background:#101b24;color:#fff}
+.factory-utility{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:38px;color:#d1dce2;font-size:12px;border-bottom:1px solid #ffffff24}
+.header.maker-header{display:flex;gap:22px;padding-block:13px;border-bottom:1px solid #ffffff20}
+.header.maker-header .brand{display:grid;gap:5px}
+.header.maker-header .brand span{font-size:10px;letter-spacing:.05em}
+.header.maker-header>nav{gap:clamp(14px,2vw,34px);font-size:14px;font-weight:600}
+.header.maker-header nav a{text-transform:none}
+.header.maker-header .nav-cta,.maker-mobile>a,.mill-links a:first-child{background:#cd1629;color:#fff;border-radius:2px;padding:14px 20px;font-weight:700}
+.header.maker-header .nav-cta:hover,.maker-mobile>a:hover,.mill-links a:first-child:hover{background:#ae1022}
+.header.maker-header .dropdown-content{border-radius:0;box-shadow:0 10px 25px #0002;background:#14242e}
+.maker-mobile{display:none}
+@media(max-width:950px){
+  .header.maker-header>nav,.factory-utility>span,.header.maker-header .brand span{display:none}
+  .factory-utility .header-contact{width:100%;padding:0;border:0;justify-content:center}
+  .factory-utility{min-height:32px}
+  .header.maker-header{flex-wrap:nowrap;gap:8px;position:sticky}
+  .header.maker-header .brand img{max-width:clamp(78px,22vw,120px)}
+  .maker-mobile{display:flex;gap:14px;align-items:center;font-size:13px}
+  .maker-mobile>a{padding:12px}
+  .maker-mobile summary{cursor:pointer;padding:12px 0;font-weight:700}
+  .header.maker-header .maker-mobile nav{display:grid;position:absolute;top:100%;inset-inline:0;max-height:70vh;overflow:auto;background:#101b24;gap:0;padding:0 5% 15px}
+  .maker-mobile nav a{border-top:1px solid #ffffff29;padding:14px 0}
+}
+@media(max-width:365px){.maker-mobile{gap:9px;font-size:12px}.maker-mobile>a{padding-inline:8px}.factory-utility .header-contact{font-size:11px;gap:8px}}
+.mill-intro,.mill-brief{background:#101b24;color:white}
+.mill-grid,.mill-brief,.mill-evidence,.mill-check{display:grid;grid-template-columns:43fr 57fr;align-items:center;gap:clamp(26px,4vw,72px);padding:clamp(32px,4vw,72px) max(5%,calc((100% - 1480px)/2))}
+.mill-grid{padding-top:clamp(24px,3.2vw,52px)}
+.mill-copy h1,.mill-evidence h2,.mill-check h2,.mill-brief h2{font-weight:700;font-size:clamp(34px,4.25vw,76px);line-height:1.04;letter-spacing:-.043em;text-transform:none;margin:20px 0;color:inherit;text-wrap:balance}
+.mill-copy p,.mill-brief p,.mill-check p,.mill-evidence p{font-size:clamp(16px,1.22vw,20px);line-height:1.6;max-width:55ch;margin:0;color:#d1dbe0}
+p.mill-label,.mill-route small{font-size:12px;line-height:1.4;letter-spacing:.13em;font-weight:700;text-transform:uppercase}
+p.mill-label{border-left:4px solid #f13346;padding-left:12px;color:inherit}
+.mill-links{margin-top:28px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:15px;font-weight:700}
+.mill-links a:not(:first-child),.mill-check a,.mill-evidence a{text-decoration:underline;text-underline-offset:5px}
+.mill-photo,.mill-evidence figure{min-width:0;margin:0}
+.mill-photo img,.mill-evidence img,.mill-check img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.mill-photo figcaption{display:flex;align-items:center;gap:8px;padding-top:12px}
+.mill-photo figcaption div{margin-right:auto;font-size:14px;line-height:1.5;color:#c3d3df}
+.mill-photo b{display:block;color:white;text-transform:uppercase;font-size:11px;letter-spacing:.12em}
+.mill-photo button{flex:none;border:1px solid #ffffff66;background:none;color:white;width:44px;height:44px;cursor:pointer;font-size:21px}
+.mill-photo button:hover{background:#ffffff22}
+.mill-route{display:grid;grid-template-columns:repeat(4,1fr);background:#edf1f3;color:#112530;padding:0 max(5%,calc((100% - 1480px)/2))}
+.mill-route a{padding:26px 16px 26px 0;font-size:clamp(15px,1.2vw,20px);font-weight:700}
+.mill-route small{display:block;font-size:11px;color:#52636d;margin-bottom:8px}
+.mill-route a:hover,.mill-check a:hover,.mill-evidence a:hover{color:#bc1729}
+.mill-evidence,.mill-check{color:#152833;text-align:left;max-width:1440px;margin:auto;padding-inline:6%}
+.mill-check{grid-template-columns:36fr 64fr}
+.mill-check p:not(.mill-label),.mill-evidence p:not(.mill-label){color:#425563}
+.mill-evidence h2,.mill-check h2,.mill-brief h2{font-size:clamp(28px,3vw,48px)}
+.mill-evidence figcaption{font-size:13px;margin-top:12px;color:#485b65}
+.mill-evidence a,.mill-check a{display:inline-block;margin:20px 20px 0 0;font-weight:bold;font-size:15px;line-height:1.6}
+.mill-brief{grid-template-columns:55fr 45fr;text-align:left}
+.mill-brief .mill-links{margin:0}
+.collections-page .mill-brief{margin-top:40px;padding:5%}
+#factory-film,#factory-review,#inquiry,#factory{scroll-margin-top:90px}
+@media(max-width:950px){
+ .mill-route{grid-template-columns:repeat(2,1fr)}
+ .mill-route a{padding-block:18px}
+ .mill-grid,.mill-evidence,.mill-brief{grid-template-columns:1fr}
+ .mill-copy h1{font-size:clamp(36px,7.6vw,56px);max-width:18ch}
+ .mill-copy p{max-width:65ch}
+ .mill-check{grid-template-columns:40fr 60fr}
+}
+@media(max-width:680px){
+ .mill-check{grid-template-columns:1fr}
+ .mill-grid{padding-top:32px}
+ .mill-copy h1{margin:15px 0}
+ .mill-links{font-size:14px;gap:17px;margin-top:20px}
+ .mill-links a:first-child{padding:14px}
+ .mill-photo figcaption div{font-size:12px}
+ .mill-route small{font-size:10px;letter-spacing:.08em}
+ .mill-route a{font-size:14px;line-height:1.4}
+}
