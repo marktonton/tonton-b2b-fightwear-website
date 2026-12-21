@@ -31,7 +31,7 @@ export default function Style({params}: Props) {
         <a className="tt-action" data-sport-quote href={'/project-builder?' + query}>Request a quote →</a>
       </div>
       {sample && item.sample ? <a className="tt-sample" href={'/products/' + sample.id}><img src={resolveImage(sample.image)} alt={sample.name}/>{item.sample[1]} →</a> :
-        <figure className="tt-sample"><Garment slug={item.slug}/><figcaption>Style illustration · Cut and artwork to be confirmed</figcaption></figure>}
+        <figure className="tt-sample"><Garment slug={item.slug}/><figcaption>TONTON design concept · AI-generated preview</figcaption></figure>}
     </div>
     <nav className="tt-tools"><a href="/sports">All sports →</a><a href="/size-guide">Size Guide Center →</a><a href="/factory">See our factory →</a><a href="/#cooperation">Compare services →</a></nav>
   </div>;
