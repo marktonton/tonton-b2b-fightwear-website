@@ -489,7 +489,31 @@ export default function HomePage() {
           <a href="mailto:gary@tontonsportswear.com">Email our team</a>
         </div>
       </section>
-      </section>
+      <div className="top-picks-inquiry">
+<section className="top-picks-faq" aria-labelledby="faq-title">
+          <div className="top-picks-faq-heading">
+            <p className="eyebrow">Helpful Answers</p>
+            <h2 id="faq-title">Frequently Asked Questions</h2>
+          </div>
+          <div className="top-picks-faq-grid">
+            {FAQ_ITEMS.map((item) => (
+              <details key={item.question}>
+                <summary>{item.question}</summary>
+                <p>{item.answer}</p>
+              </details>
+            ))}
+          </div>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeStructuredData({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: FAQ_ITEMS.map((item) => ({
+              '@type': 'Question',
+              name: item.question,
+              acceptedAnswer: { '@type': 'Answer', text: item.answer },
+            })),
+          }) }} />
+        </section>
+      </div>
 
       <a href="https://wa.me/8617722438678" className="whatsapp-float" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
