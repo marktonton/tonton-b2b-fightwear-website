@@ -59,7 +59,9 @@
   .tt-panel h2{font-size:clamp(31px,9vw,50px)}
 }
 @media(min-width:725px) and (max-width:900px){
-  .hero .banner-slider .slide:not(.studio,.workshop) img{transform:scale(1.12);transform-origin:right center}
+  .hero .slide:not(.studio,.workshop){background:var(--edge)}
+  .hero .banner-slider .slide:not(.studio,.workshop) img{width:720px;margin:auto;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 94%,transparent)}
+  .hero .slide:not(.studio,.workshop)::after{display:none}
 }
 @media(min-width:901px) and (max-width:1200px){
   .hero .hero-copy{left:76px}
