@@ -1,0 +1,75 @@
+.tt-mark{display:block;width:176px;height:auto;color:#fff}
+.header.maker-header .products-nav:is(:hover,:focus-within) .tt-products{display:grid;grid-template-columns:1fr 1fr;width:490px;max-height:72vh;overflow:auto}
+.header.maker-header .tt-products>div+div{border-left:1px solid #ffffff38}
+.header.maker-header .tt-products a{padding:10px 17px;font-size:14px}
+.tt-products a:first-child{font-weight:800;background:#ffffff0b}
+.tt-products a:first-child:hover{background:#c4142b}
+.hero.workshop::after,.hero.studio::after{background:linear-gradient(90deg,#08121c 0%,#08121c 36%,#08121cea 42%,transparent 56%)}
+.banner-slider .slide.workshop img,.tt-studio-grid{width:59%;margin-left:auto;display:block;object-position:50% 48%}
+.tt-studio-grid{height:100%;display:grid;grid-template-columns:1.95fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:4px;background:#08121c}
+.banner-slider .tt-studio-grid img{min-height:0;min-width:0;object-position:center}
+.tt-studio-grid img:first-child{grid-row:1/3;grid-column:1}
+.tt-studio-grid img:last-child{grid-row:2;grid-column:2/4}
+.hero:is(.workshop,.studio) .hero-copy{width:min(40vw,630px)}
+.hero:is(.workshop,.studio) .hero-eyebrow{color:white;border-left:4px solid #ef2436;padding-left:12px}
+.tt-figures{display:grid;grid-template-columns:repeat(4,1fr);background:white;color:#101114;padding:32px max(3%,calc((100% - 1510px)/2));border-bottom:1px solid #dde1e4}
+.tt-figures>div{display:flex;justify-content:center;align-items:center;gap:clamp(9px,1.2vw,22px)}
+.tt-figures>div+div{border-left:1px solid #ddd}
+.tt-figures svg{width:clamp(29px,3vw,46px)}
+.tt-figures strong,.tt-figures span{display:block}
+.tt-figures strong{font-size:clamp(25px,2.6vw,44px);font-weight:900;letter-spacing:-.04em;line-height:1.15}
+.tt-figures small{font-size:clamp(11px,1vw,16px);letter-spacing:.02em}
+.tt-figures span{font-size:clamp(12px,1vw,16px);color:#455360;margin-top:4px}
+.tt-block{background:#fff;color:#131f29;padding:60px max(5%,calc((100% - 1320px)/2));scroll-margin-top:92px;line-height:1.55}
+.tt-block h1,.tt-block h2,.tt-block h3{font-weight:850;line-height:1.08;letter-spacing:-.035em;margin:12px 0 20px;color:#101b24}
+.tt-block h1{font-size:clamp(38px,4.8vw,72px)}
+.tt-block h2{font-size:clamp(30px,3.1vw,48px)}
+.tt-block h3{font-size:clamp(23px,2vw,32px)}
+.tt-block p{max-width:74ch;margin-bottom:1em;color:#415160}
+.tt-block .tt-label{display:block;color:#b60e23;font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:800}
+.tt-modes,.tt-cards,.tt-style{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr));margin:30px 0}
+.tt-modes article{background:#f2f4f6;padding:clamp(20px,2.2vw,36px);border-top:3px solid #ce142c;display:flex;flex-direction:column}
+.tt-modes a{margin-top:auto;font-weight:800;padding-top:16px}
+.tt-tools{display:flex;gap:10px 26px;flex-wrap:wrap;padding:14px 0;margin:10px 0 18px;color:#a71125;font-weight:750;font-size:15px}
+.tt-block a:hover,.tt-tools a:hover{text-decoration:underline}
+.tt-cards{grid-template-columns:repeat(4,minmax(0,1fr));margin:30px 0 55px}
+.tt-cards a,.tt-sample{display:block;border:1px solid #dfe4e8;padding:18px;transition:border-color .2s}
+.tt-cards a:hover{border-color:#cc1129;text-decoration:none}
+.tt-cards svg{display:block;height:145px;width:100%;margin:12px auto 22px}
+.tt-cards strong{font-size:clamp(18px,1.55vw,24px);letter-spacing:-.03em;line-height:1.2;display:block;margin-top:8px}
+.tt-style{grid-template-columns:1.2fr 1fr;align-items:start;gap:6%}
+.tt-style h2{font-size:24px;margin:26px 0 10px}
+.tt-style ul{list-style:disc;padding-left:20px;margin:0 0 24px}
+.tt-style li::marker{color:#ce142c}
+.tt-sample{text-align:center;background:#f1f4f5;font-size:14px;font-weight:700;margin:0}
+.tt-sample svg,.tt-sample img{display:block;margin:20px auto;width:100%;height:clamp(260px,31vw,510px);object-fit:contain}
+.tt-block .tt-action{display:inline-flex;padding:14px 20px;background:#c11428;color:white;font-weight:750}
+@media(max-width:1150px){.tt-mark{width:134px}}
+@media(max-width:950px){.tt-mark{width:clamp(92px,29vw,165px)}.tt-figures{grid-template-columns:1fr 1fr;row-gap:25px}.tt-figures>div:nth-child(3){border:0}.tt-figures>div{justify-content:start;padding-left:10%}.tt-cards{grid-template-columns:1fr 1fr}.tt-modes{grid-template-columns:1fr}.tt-style{grid-template-columns:1fr;gap:24px}.tt-block{padding-block:36px}}
+@media(max-width:900px){.banner-slider .slide.workshop img,.tt-studio-grid,.hero:is(.workshop,.studio) .hero-copy{width:100%}.tt-studio-grid{grid-template-columns:1fr 1fr}.tt-studio-grid img:first-child,.tt-studio-grid img:last-child{grid-column:auto;grid-row:auto}}
+@media(max-width:540px){.maker-mobile summary{list-style:none}.maker-mobile,.maker-mobile>a{white-space:nowrap;font-size:12px}.maker-mobile{gap:9px}.maker-mobile>a{padding-inline:9px}.tt-cards{gap:10px}.tt-cards a{padding:11px}.tt-cards svg{height:104px}.tt-figures{padding:22px 3%;gap:18px 0}.tt-figures>div{display:grid;gap:6px;padding:0 8px}.tt-figures span{font-size:11px}.tt-figures small{font-size:10px}.tt-figures svg{width:25px}.tt-figures strong{font-size:23px}.tt-block .tt-label{font-size:11px}}
+@media(max-width:365px){.header.maker-header .tt-mark{width:84px}}
+
+.hero .hero-copy{display:grid;grid-template-columns:minmax(0,1fr)}
+.tt-panel{grid-area:1/1;align-self:center}
+.tt-panel[aria-hidden=true]{visibility:hidden;pointer-events:none}
+.tt-panel h2{margin:0;font-size:clamp(36px,4vw,66px);letter-spacing:-.045em;line-height:1;font-weight:900;text-wrap:balance}
+@media(max-width:900px){
+  .hero .banner-slider .slide:not(.studio,.workshop) img{object-position:100% center}
+  .tt-panel h2{font-size:clamp(31px,9vw,50px)}
+}
+@media(min-width:725px) and (max-width:900px){
+  .hero .banner-slider .slide:not(.studio,.workshop) img{transform:scale(1.12);transform-origin:right center}
+}
+@media(min-width:901px) and (max-width:1200px){
+  .hero .hero-copy{left:76px}
+  .hero:is(.workshop,.studio) .hero-copy{width:38vw}
+}
+@media(max-width:900px){
+  .hero .slide:not(.studio,.workshop)::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--edge) 0%,var(--edge) 4%,transparent 13%)}
+  .hero--dark{--edge:#020305}
+  .hero--light{--edge:#f7f6f4}
+}
+@media(min-width:901px){
+  .hero--dark:not(.studio,.workshop)::after{background:linear-gradient(90deg,#020305 0%,#020305 50%,transparent 68%)}
+}

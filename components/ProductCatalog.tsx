@@ -20,6 +20,7 @@ export default function ProductCatalog({ slug }: { slug?: string }) {
     <nav className="catalog-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link> / {category ? <><Link href="/products">All Products</Link> / {category.name}</> : 'All Products'}</nav>
     <header className="catalog-heading"><div><p className="catalog-eyebrow">OEM / ODM · SAMPLE LIBRARY</p><h1>{title}</h1><p>{description}</p></div><Link className="catalog-customization" href="/collections">Compare OEM services →</Link></header>
     <nav className="catalog-filters" aria-label="Product categories"><Link href="/products" aria-current={!category?'page':undefined}>All Products ({catalogProducts().length})</Link>{PRODUCT_CATALOG_CATEGORIES.map(c=><Link key={c.slug} href={`/products/category/${c.slug}`} aria-current={category?.slug===c.slug?'page':undefined}>{c.name} ({catalogProducts(c.slug).length})</Link>)}</nav>
+    <nav className="tt-tools" aria-label="Buyer tools"><a href="/sports">Browse by Sport →</a><a href="/size-guide">Size Guide Center →</a><a href="/#cooperation">Compare customization services →</a></nav>
     <div className="catalog-route">
       <div><b>01 / Select a reference</b>Choose a cut or send a tech pack.</div>
       <div><b>02 / Develop a sample</b>Confirm fabric, sizing, artwork and labels.</div>

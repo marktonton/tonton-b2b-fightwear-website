@@ -13,6 +13,9 @@ import '../components/contact-access.css';
 import '../components/buyer-fit.css';
 import './site-map/site-map.css';
 import './manufacturing.css';
+import './buyer-tools.css';
+import Wordmark from '../components/Wordmark';
+import { sports } from '../lib/sports';
 import { resolveImage } from '../lib/image-resolver';
 import SearchMeasurement from '../components/SearchMeasurement';
 import { BRAND_NAME, COMPANY_NAME, ORGANIZATION_SCHEMA, SITE_URL, WEBSITE_SCHEMA } from '../lib/site-entity';
@@ -73,24 +76,27 @@ export default function RootLayout({
 
         <header className="header maker-header">
           <a className="brand" href="/">
-            <img src={resolveImage('/assets/logo.png')} alt="TONTON" style={{ width: '86px' }} />
-            <span>TONTON</span>
+            <Wordmark />
           </a>
           <nav aria-label="Main navigation">
             <a href="/">Home</a>
             <div className="nav-dropdown products-nav">
               <a href="/products" className="nav-link">Products ▼</a>
-              <div className="dropdown-content">
+              <div className="dropdown-content tt-products"><div>
                 <a href="/products">All Products</a>
                 <a href="/products/category/rash-guards">Rash Guards</a>
                 <a href="/products/category/mma-grappling-shorts">MMA &amp; Grappling Shorts</a>
                 <a href="/products/category/training-shorts">Training Shorts</a>
                 <a href="/products/category/teamwear-sets">Teamwear Sets</a>
+                <a href="/size-guide">Size Guide Center</a></div>
+                <div><a href="/sports">Browse by Sport →</a>
+                {sports.map(item => <a key={item.slug} href={'/sports/' + item.slug}>{item.name}</a>)}</div>
               </div>
             </div>
             <div className="nav-dropdown">
               <a href="/collections" className="nav-link">Customization ▼</a>
               <div className="dropdown-content">
+                <a href="/#cooperation">Compare cooperation models</a>
                 <a href="/customization/sublimated-rash-guards">Sublimated Rash Guards</a>
                 <a href="/customization/sublimated-training-shorts">Sublimated Training Shorts</a>
                 <a href="/customization/sublimated-bjj-mma-shorts">Sublimated BJJ MMA Shorts</a>
@@ -112,6 +118,7 @@ export default function RootLayout({
               <div className="dropdown-content">
                 <a href="/solutions/private-label-fightwear">Private Label Programs</a>
                 <a href="/solutions/bjj-academy-uniforms">Academy Team Orders</a>
+                <a href="/size-guide">Size Guide Center</a>
                 <a href="/blog">All Articles</a>
                 <a href="/resources">Technical Buyer Resources</a>
                 <a href="/resources#downloads">Free Downloads</a>
@@ -126,7 +133,7 @@ export default function RootLayout({
               <summary>Menu</summary>
               <nav aria-label="Mobile navigation">
                 <a href="/">Home</a><a href="/factory">Factory &amp; equipment</a>
-                <a href="/products">Products</a><a href="/collections">Customization</a>
+                <a href="/products">Products</a><a href="/sports">Browse by sport</a><a href="/size-guide">Size Guide Center</a><a href="/collections">Customization</a>
                 <a href="/cases">Customer cases</a><a href="/about">About TONTON</a>
                 <a href="/blog">Blog</a><a href="/resources">Buyer resources</a>
                 <a href="/service-support">Service &amp; support</a>
@@ -141,7 +148,7 @@ export default function RootLayout({
         <footer className="footer">
           <div className="footer-main" data-footer-layout="four-column">
             <div className="footer-column footer-brand">
-              <img className="footer-logo" src={resolveImage('/assets/logo.png')} alt="TONTON" />
+              <Wordmark />
               <p><strong>{COMPANY_NAME}</strong></p>
               <p>Custom sportswear since 2004. Our Shenzhen team coordinates your brief with our production base in Xiantao, Hubei.</p>
             </div>
@@ -155,6 +162,7 @@ export default function RootLayout({
             </div>
             <div className="footer-column">
               <h2>Buyer Resources</h2>
+              <a href="/size-guide">Size Guide Center</a><a href="/sports">Browse by Sport</a>
               <a href="/service-support">Service &amp; Support</a>
               <a href="/about">About TONTON</a>
               <a href="/cases">Customer Cases</a>

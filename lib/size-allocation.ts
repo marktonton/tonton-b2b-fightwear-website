@@ -1,7 +1,7 @@
-export const ALLOCATION_SIZES = ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL'] as const;
+export const ALLOCATION_SIZES = ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL', 'YXS', 'YS', 'YM', 'YL', 'YXL'] as const;
 export type AllocationRow = { size: string; tops: number; shorts: number };
 export function parseAllocation(value: string | null): AllocationRow[] {
-  if (!value || value.length > 200) return [];
+  if (!value || value.length > 240) return [];
   const seen = new Set<string>();
   const rows: AllocationRow[] = [];
   for (const item of value.split(',')) {
