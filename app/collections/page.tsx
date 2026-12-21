@@ -5,7 +5,7 @@ import BuyerFacts from '../../components/BuyerFacts';
 import './collections.css';
 import Link from 'next/link';
 import { resolveImage } from '../../lib/image-resolver';
-import { customizationCategories as categories } from '../../lib/customization-pages';
+import { CUSTOMIZATION_ENTRIES as categories } from '../../lib/manufacturing-services';
 import type { Metadata } from 'next';
 
 const SITE_URL = 'https://www.tontongear.com';
@@ -34,8 +34,8 @@ export default function CollectionsPage() {
       itemListElement: categories.map((category, index) => ({
         '@type': 'ListItem',
         position: index + 1,
-        name: category.name,
-        url: `${SITE_URL}/customization/${category.id}`,
+        name: category.title,
+        url: `${SITE_URL}${category.categoryHref}`,
       })),
     },
   };
@@ -58,17 +58,14 @@ export default function CollectionsPage() {
       
       <div className="product-grid collections-grid">
         {categories.map((category) => (
-          <div className="product-card" key={category.id}>
-            <div className={`collection-product-photo collection-product-photo-${category.id}`}><img src={resolveImage(category.image)} alt={category.name} /></div>
-            <div>
-              <span>OEM / ODM</span>
-              <h2>{category.name}</h2>
-              <p>{category.description}</p>
-              <Link href={`/customization/${category.id}`} className="cert-btn" style={{ marginTop: '15px', display: 'inline-block' }}>
-                Review customization options →
-              </Link>
-            </div>
-          </div>
+          <article className="product-card" key={category.categoryHref}>
+            <Link href={category.categoryHref}>
+              <img src={resolveImage(category.image)} alt={category.alt} />
+              <h2>{category.title} →</h2>
+            </Link>
+            <p>{category.description}</p>
+            <Link href={category.categoryHref + '#factory-review'}>Workshop and sample checks →</Link>
+          </article>
         ))}
       </div>
       <div className="mill-brief">

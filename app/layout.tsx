@@ -1,3 +1,4 @@
+import QuoteLink from '../components/QuoteLink';
 import ContactIcon from '../components/ContactIcon';
 import './footer-contact.css';
 import HeaderContact from '../components/HeaderContact';
@@ -72,8 +73,8 @@ export default function RootLayout({
 
         <header className="header maker-header">
           <a className="brand" href="/">
-            <img src={resolveImage('/assets/logo.png')} alt="TONTON" style={{ width: '130px' }} />
-            <span>Fightwear Manufacturing</span>
+            <img src={resolveImage('/assets/logo.png')} alt="TONTON" style={{ width: '86px' }} />
+            <span>TONTON</span>
           </a>
           <nav aria-label="Main navigation">
             <a href="/factory">Factory</a>
@@ -99,6 +100,7 @@ export default function RootLayout({
               <a href="/about" className="nav-link">Company ▼</a>
               <div className="dropdown-content">
                 <a href="/about">Company Profile</a>
+                <a href="/factory#credentials">Factory Documents</a>
                 <a href="/factory">Factory &amp; Capabilities</a>
                 <a href="/cases">Customer Cases</a>
                 <a href="/service-support">Service &amp; Support</a>
@@ -107,16 +109,18 @@ export default function RootLayout({
             <div className="nav-dropdown">
               <a href="/blog" className="nav-link">Resources ▼</a>
               <div className="dropdown-content">
+                <a href="/solutions/private-label-fightwear">Private Label Programs</a>
+                <a href="/solutions/bjj-academy-uniforms">Academy Team Orders</a>
                 <a href="/blog">All Articles</a>
                 <a href="/resources">Technical Buyer Resources</a>
                 <a href="/resources#downloads">Free Downloads</a>
                 <a href="/resources/custom-fightwear-sampling-moq">Sampling &amp; MOQ</a>
               </div>
             </div>
-            <a className="nav-cta" href="/project-builder?source=global-navigation">Request a Quote</a>
+            <QuoteLink className="nav-cta" source="global-navigation">Request a Quote</QuoteLink>
           </nav>
           <div className="maker-mobile">
-            <a href="/project-builder?source=global-navigation">Request a Quote</a>
+            <QuoteLink source="global-navigation">Request a Quote</QuoteLink>
             <details>
               <summary>Menu</summary>
               <nav aria-label="Mobile navigation">
@@ -128,6 +132,7 @@ export default function RootLayout({
               </nav>
             </details>
           </div>
+          <FloatingContact />
         </header>
 
         <main id="main-content">{children}</main>
@@ -156,7 +161,7 @@ export default function RootLayout({
               <a href="/resources">Technical Guides</a>
               <a href="/project-builder?source=footer">Project Builder</a>
               <a href="/#products">Sample Specifications</a>
-              <a href="/#inquiry">Send Your Inquiry</a>
+              <a href="/project-builder?source=footer-inquiry">Send Your Inquiry</a>
               <a href="/site-map">All Products &amp; Guides</a>
             </div>
             <div className="footer-column footer-contact">
@@ -170,10 +175,9 @@ export default function RootLayout({
           </div>
           <div className="footer-bottom">
             <p>© 2026 {BRAND_NAME}. All rights reserved.</p>
-            <p>Privacy Policy | Terms of Service</p>
+            <p><a href="/service-support">Order support</a></p>
           </div>
         </footer>
-        <FloatingContact />
       </body>
     </html>
   );

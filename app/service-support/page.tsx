@@ -215,23 +215,23 @@ export default function ServiceSupportPage() {
         <div className="service-shell service-hero-content">
           <p className="service-kicker service-kicker-light">FROM BRIEF TO DELIVERY</p>
           <h1>Service<br />&amp; Support</h1>
-          <p className="service-hero-lead">A clear, supported development route for custom fightwear—built around your product, brand, and order requirements.</p>
+          <p className="service-hero-lead">Review artwork, approve a sample and agree on bulk production checks with our team.</p>
           <div className="service-hero-actions">
             <a className="service-button service-button-red" href="#service-process">Explore the process <ArrowIcon /></a>
             <a className="service-text-link" href="/project-builder?source=service-support">Start your project <ArrowIcon /></a>
           </div>
         </div>
         <div className="service-hero-facts">
-          <div><strong>10 PCS MOQ</strong><span>Small-batch friendly</span></div>
+          <div><strong>FROM 10 PCS</strong><span>Selected styles</span></div>
           <div><strong>FREE MOCKUP</strong><span>Review your direction</span></div>
-          <div><strong>3–7 DAYS</strong><span>Sample target</span></div>
+          <div><strong>3–7 DAYS</strong><span>Sample target after artwork and specs</span></div>
         </div>
       </section>
 
       <section className="service-intro service-shell">
         <div className="service-intro-heading">
           <p className="service-kicker">DEVELOPMENT PARTNER</p>
-          <h2>More clarity.<br />Fewer production surprises.</h2>
+          <h2>What we check<br />before sampling</h2>
         </div>
         <div className="service-intro-copy">
           <p className="service-intro-lead">Good custom manufacturing starts before the first garment is sewn. TONTON helps buyers define the product, prepare artwork, select materials, review a sample, and keep the approved details connected to production.</p>

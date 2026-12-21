@@ -1,18 +1,15 @@
 'use client';
 import { serializeStructuredData } from '../lib/structured-data';
 
-import './home-product-media.css';
+import { CUSTOMIZATION_ENTRIES } from '../lib/manufacturing-services';
 
 import { ORGANIZATION_ID, SITE_URL } from '../lib/site-entity';
 import CustomerCaseTeaser from '../components/CustomerCaseTeaser';
-import BuyerLearningPath from '../components/BuyerLearningPath';
-import BuyerFacts from '../components/BuyerFacts';
 import BuyerSolutionsLinks from '../components/BuyerSolutionsLinks';
 
 import React, { useState } from 'react';
 import { resolveImage } from '../lib/image-resolver';
 import productsDataRaw from '../data/products.json';
-import RelatedResources from '../components/RelatedResources';
 
 interface Product {
   id: string;
@@ -54,7 +51,7 @@ const FAQ_ITEMS = [
   },
   {
     question: 'What artwork files should we send?',
-    answer: 'Please send your logo, design references and any available artwork files through the inquiry form. Our team will review the materials and advise on the next step.',
+    answer: 'Attach a logo or design reference to your quote request. We can review a PNG, JPG, WEBP, PDF or AI file up to 4 MB.',
   },
   {
     question: 'How are sampling and production timing confirmed?',
@@ -80,41 +77,6 @@ const workshopViews = [
   'Close-up of a sewing operator at work',
 ];
 
-const CUSTOMIZATION_ENTRIES = [
-  {
-    number: '01',
-    title: 'Custom Rash Guards',
-    description: 'Full-sublimation Rash Guards for academies, fightwear brands and coordinated team programs.',
-    image: 'assets/products/rash-guard-products/home-category-white-rash-guard-v1.webp',
-    alt: 'White custom short-sleeve TONTON Rash Guard on a model',
-    categoryHref: '/customization/sublimated-rash-guards',
-    builderProduct: 'Rash Guard',
-  },
-  {
-    number: '02',
-    title: 'Custom Training Shorts',
-    description: 'Lightweight training shorts with custom colors, logos, waistband and construction options.',
-    image: 'assets/products/grappling-shorts-products/home-training-shorts-model-v2.webp',
-    alt: 'Athletic male model wearing olive green custom training shorts in a studio',
-    categoryHref: '/customization/sublimated-training-shorts',
-    builderProduct: 'Training Shorts',
-  },
-  {
-    number: '03',
-    title: 'Custom BJJ & MMA Shorts',
-    description: 'Custom grappling and fight shorts with split, liner, waistband and artwork directions.',
-    image: 'assets/products/grappling-shorts-products/high-split-2-in-1/high-split-grappling-shorts-main-v1.webp',
-    alt: 'High-split two-in-one custom grappling shorts construction',
-    categoryHref: '/customization/sublimated-bjj-mma-shorts',
-    builderProduct: 'BJJ / MMA Shorts',
-  },
-] as const;
-
-function getCategoryWhatsAppHref(entry: (typeof CUSTOMIZATION_ENTRIES)[number]) {
-  const message = `Hello TONTON, I would like to request a quote for ${entry.title}. Please send me more information about customization, MOQ and sampling.`;
-  return `https://wa.me/8617722438678?text=${encodeURIComponent(message)}`;
-}
-
 const FACTORY_IMAGES = [
   'assets/factory/factory-slider-01.jpg',
   'assets/factory/factory-slider-02.jpg',
@@ -128,37 +90,31 @@ const FACTORY_IMAGES = [
 const PRODUCT_DETAIL_ENTRIES = [
   {
     id: 'blue-team-rash-guard',
-    buyer: 'Academies, fightwear brands and coordinated team programs',
     specs: ['220gsm Ultra-Fine Lycra', '85% Polyester / 15% Spandex', 'Silicone Anti-Slip Hem'],
     customization: 'Full sublimation, colors, logos, sleeves, labels and hem details',
   },
   {
     id: 'samurai-graphic-rash-guard',
-    buyer: 'Brands developing premium long-sleeve competition collections',
     specs: ['220gsm Ultra-Fine Lycra', 'Long-Sleeve Compression Fit', 'Opaque Four-Way Stretch'],
     customization: 'Full-body artwork, panel graphics, sleeve branding and neckline logos',
   },
   {
     id: 'custom-logo-shorts',
-    buyer: 'Clubs and brands needing a clear entry-level competition short',
     specs: ['Elastic Waistband', 'Full-Color Sublimation', 'Custom Logo Placement'],
     customization: 'Colors, logos, waistband direction, labels and artwork layout',
   },
   {
     id: 'pro-mma-shorts-07',
-    buyer: 'MMA gyms and fightwear brands developing lightweight combat and No-Gi training shorts',
     specs: ['88% Polyester / 12% Spandex', 'Adjustable Elastic Waist', 'Reinforced Split & Topstitched Hem'],
     customization: 'Sublimated camo, asymmetric graphics, colors, logos, waistband direction and private labels',
   },
   {
     id: 'high-split-grappling-shorts',
-    buyer: 'Grappling and MMA brands requiring mobility and layered construction',
     specs: ['Quick-Dry Four-Way Stretch Shell', '250gsm Milk-Silk Liner', 'Anti-Slip Waistband'],
     customization: 'High-split shape, liner artwork, waistband, labels and team graphics',
   },
   {
     id: 'black-white-mma-kit',
-    buyer: 'Teams ordering a coordinated rash guard and shorts program',
     specs: ['Matching Rash Guard + Shorts', 'Coordinated Sublimation Artwork', 'Team-Ready Set'],
     customization: 'Shared color system, logos, athlete names, labels and set packaging',
   },
@@ -181,11 +137,6 @@ function getProductBuilderHref(product: Product) {
   return `/project-builder?${params.toString()}`;
 }
 
-function getProductWhatsAppHref(product: Product) {
-  const message = `Hello TONTON, I would like to request a quote for ${product.name}. Please send me more information about customization, MOQ and sampling.`;
-  return `https://wa.me/8617722438678?text=${encodeURIComponent(message)}`;
-}
-
 export default function HomePage() {
   const [currentFactory, setCurrentFactory] = useState(0);
 
@@ -197,10 +148,10 @@ export default function HomePage() {
           <div className="mill-copy">
             <p className="mill-label">OEM / ODM · Private label</p>
             <h1 id="homepage-hero-title">Custom MMA &amp; BJJ fightwear manufacturer</h1>
-            <p>We develop rash guards, fight shorts and team kits for brands and academies. Work with our team on fabric, fit and artwork, then approve a physical sample before bulk production.</p>
+            <p>Send a sketch, sample or tech pack. Our Shenzhen team develops the fit and artwork with you. Our Xiantao factory prints, cuts and sews your order after sample approval.</p>
             <div className="mill-links">
               <a href="/project-builder?source=homepage-hero">Request a quote →</a>
-              <a href="#factory-film">Watch factory film ▷</a>
+              <a href="#factory-film">Watch factory film</a>
             </div>
           </div>
           <figure className="mill-photo">
@@ -214,151 +165,63 @@ export default function HomePage() {
         </div>
       </section>
       <nav className="mill-route" aria-label="Manufacturing services">
-        <a href="/collections"><small>01 / Development</small>Fabric, fit &amp; branding ↗</a>
-        <a href="/resources/custom-fightwear-sampling-moq"><small>02 / Sampling</small>MOQ &amp; sample approval ↗</a>
-        <a href="/factory#equipment"><small>03 / Manufacturing</small>Machinery &amp; workshops ↗</a>
-        <a href="/factory#quality"><small>04 / Inspection</small>Quality control ↗</a>
+        <a href="/collections"><small>01 / Development</small>Fabric, fit &amp; branding →</a>
+        <a href="/resources/custom-fightwear-sampling-moq"><small>02 / Sampling</small>MOQ &amp; sample approval →</a>
+        <a href="/factory#equipment"><small>03 / Manufacturing</small>Machinery &amp; workshops →</a>
+        <a href="/factory#quality"><small>04 / Inspection</small>Quality control →</a>
       </nav>
 
-      {/* 2. CUSTOMIZATION ENTRY CARDS */}
-      <section className="custom-entry-section" aria-labelledby="custom-entry-title">
-        <header className="custom-entry-heading">
-          <div>
-            <p>CUSTOM MANUFACTURING SERVICES</p>
-            <h2 id="custom-entry-title">Custom rash guards, grappling shorts and training shorts</h2>
-          </div>
-          <p>Compare sample designs, fabrics and construction. Choose a style, then send your logo, size breakdown and target quantity for a private label quote.</p>
-        </header>
-
-        <div className="custom-entry-grid">
-          {CUSTOMIZATION_ENTRIES.map((entry) => (
-            <article className="custom-entry-card" key={entry.title}>
-              <a className="custom-entry-media" href={entry.categoryHref} aria-label={`Explore ${entry.title}`}>
+      <section className="sourcing-block" aria-labelledby="custom-entry-title">
+        <p className="mill-label">Custom manufacturing services</p>
+        <h2 id="custom-entry-title">What would you like to make?</h2>
+        <div className="sourcing-families">
+          {CUSTOMIZATION_ENTRIES.map(entry => (
+            <article key={entry.title}>
+              <a href={entry.categoryHref}>
                 <img src={resolveImage(entry.image)} alt={entry.alt} loading="lazy" />
-                <span aria-hidden="true">{entry.number}</span>
+                <h3>{entry.title} →</h3>
               </a>
-              <div className="custom-entry-copy">
-                <p>PRODUCT CATEGORY</p>
-                <h3>{entry.title}</h3>
-                <span>{entry.description}</span>
-                <div className="custom-entry-actions">
-                  <a
-                    className="custom-entry-primary"
-                    href={`/project-builder?product=${encodeURIComponent(entry.builderProduct)}&reference=${encodeURIComponent(entry.title)}&source=homepage-category`}
-                  >
-                    Build This Project
-                  </a>
-                  <div className="product-detail-quick-actions">
-                    <a className="custom-entry-secondary" href={entry.categoryHref}>Compare sample styles <span aria-hidden="true">→</span></a>
-                    <a
-                      className="product-detail-whatsapp"
-                      href={getCategoryWhatsAppHref(entry)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`Request a WhatsApp quote for ${entry.title}`}
-                    >
-                      <span aria-hidden="true">→</span> Quote on WhatsApp
-                    </a>
-                  </div>
-                </div>
-              </div>
+              <p>{entry.description}</p>
+              <a href={entry.categoryHref + '#factory-review'}>See sample checks →</a>
             </article>
           ))}
         </div>
       </section>
 
-      {/* 3. PROCUREMENT TRUST STRIP */}
-      <section className="procurement-trust-strip" aria-labelledby="procurement-trust-title">
-        <header className="procurement-trust-heading">
-          <p>BUYER CONFIDENCE</p>
-          <h2 id="procurement-trust-title">Clear starting points before production.</h2>
-          <span>Review the usual project baseline, then confirm the exact terms for your product brief.</span>
-        </header>
-
-        <div className="procurement-trust-grid">
-          <article>
-            <strong>10 PCS</strong>
-            <h3>Low MOQ</h3>
-            <p>Available for selected styles; the final size and color breakdown is confirmed with your brief.</p>
-            <a href="/resources/custom-fightwear-sampling-moq">Read MOQ Guide <span aria-hidden="true">→</span></a>
-          </article>
-          <article>
-            <strong>FREE</strong>
-            <h3>Design Mockup</h3>
-            <p>Review colors, logo placement and artwork direction before the sampling route is confirmed.</p>
-            <a href="/service-support">View Service Process <span aria-hidden="true">→</span></a>
-          </article>
-          <article>
-            <strong>3–7 DAYS</strong>
-            <h3>Target Sample Lead Time</h3>
-            <p>Target window after product details and usable artwork files have been confirmed.</p>
-            <a href="/service-support">Plan a Sample <span aria-hidden="true">→</span></a>
-          </article>
-          <article>
-            <strong>OEM / ODM</strong>
-            <h3>Factory Support</h3>
-            <p>Design, sampling, production and QC support for brands, gyms and team programs.</p>
-            <a href="/factory">Explore Factory <span aria-hidden="true">→</span></a>
-          </article>
+      <section id="factory-film" className="production-film" aria-labelledby="factory-film-title">
+        <div>
+          <p className="mill-label">Xiantao production base · Hubei, China</p>
+          <h2 id="factory-film-title">Inside the TONTON factory</h2>
+          <p>Follow printed panels through sewing and inspection. See how the team handles your design from the first sample to a repeat order.</p>
+          <dl>
+            <div><dt>Employees</dt><dd>200+</dd></div>
+            <div><dt>Designers</dt><dd>30+</dd></div>
+            <div><dt>Monthly capacity</dt><dd>100,000 pcs</dd></div>
+          </dl>
+          <a href="/factory#capacity">Review capacity and workshop videos →</a>
         </div>
+        <video controls playsInline preload="none" width="1920" height="1080"
+          aria-label="Inside the TONTON factory, from printing to inspection"
+          poster={resolveImage('assets/home/tonton-arc.mp4/tonton-arc.webp')}
+          src={resolveImage('assets/home/tonton-arc.mp4/tonton-arc.mp4')} />
       </section>
 
-      {/* 4. REAL PRODUCT DETAILS */}
-      <section className="product-details-section" id="products" aria-labelledby="product-details-title">
-        <header className="product-details-heading">
-          <div>
-            <p>REAL PRODUCT DETAILS</p>
-            <h2 id="product-details-title">Compare construction and sample specifications.</h2>
-          </div>
-          <p>Review product construction, buyer fit and customization scope before opening a product-specific brief.</p>
-        </header>
-
-        <div className="product-details-grid">
-          {PRODUCT_DETAIL_ENTRIES.map((entry) => {
-            const product = productsData.products.find((item) => item.id === entry.id);
-            if (!product) return null;
-
-            return (
-              <article className="product-detail-card" key={entry.id}>
-                <a className={`product-detail-media${product.id === 'black-white-mma-kit' ? ' product-detail-media-clean-kit' : ''}`} href={`/products/${product.id}`} aria-label={`View ${product.name} details`}>
-                  <img src={resolveImage(product.image)} alt={product.name} loading="lazy" />
-                </a>
-                <div className="product-detail-copy">
-                  <p className="product-detail-audience">{entry.buyer}</p>
-                  <h3>{product.name}</h3>
-                  <dl className="product-detail-baseline">
-                    <div><dt>MOQ</dt><dd>From 10 pcs*</dd></div>
-                    <div><dt>Target Sample</dt><dd>3–7 days*</dd></div>
-                  </dl>
-                  <ul aria-label={`${product.name} specifications`}>
-                    {entry.specs.map((spec) => <li key={spec}>{spec}</li>)}
-                  </ul>
-                  <div className="product-detail-customization">
-                    <span>Customization</span>
-                    <p>{entry.customization}</p>
-                  </div>
-                  <div className="product-detail-actions">
-                    <a className="product-detail-primary" href={getProductBuilderHref(product)}>Get Pricing for This Product</a>
-                    <div className="product-detail-quick-actions">
-                      <a className="product-detail-secondary" href={`/products/${product.id}`}>View Details <span aria-hidden="true">→</span></a>
-                      <a
-                        className="product-detail-whatsapp"
-                        href={getProductWhatsAppHref(product)}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`Request a WhatsApp quote for ${product.name}`}
-                      >
-                        <span aria-hidden="true">→</span> Quote on WhatsApp
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-        <p style={{marginTop:24}}><a className="product-detail-secondary" href="/products">View All Products →</a></p>
-        <p className="product-details-note">*MOQ and target sampling windows apply to selected styles and begin after product details and usable artwork are confirmed.</p>
+      <section className="sourcing-block" id="products" aria-labelledby="product-details-title">
+        <p className="mill-label">Sample specifications</p>
+        <h2 id="product-details-title">Compare fabrics, cuts and branding</h2>
+        <p className="sourcing-note">Selected styles start at 10 pieces. We aim to make your sample in 3–7 days after confirming the details and artwork. We’ll confirm the minimum per color and the production schedule with your quote.</p>
+        <div className="spec-row spec-head" aria-hidden="true"><span>Sample</span><span>Construction</span><span>Custom options</span><span>Quotation</span></div>
+        {PRODUCT_DETAIL_ENTRIES.map(entry => {
+          const product = productsData.products.find(item => item.id === entry.id);
+          if (!product) return null;
+          return <article key={entry.id} className="spec-row">
+            <h3><a href={'/products/' + product.id}>{product.name} →</a></h3>
+            <p><b>Construction</b>{entry.specs.join(' · ')}</p>
+            <p><b>Custom options</b>{entry.customization}</p>
+            <a href={getProductBuilderHref(product)} aria-label={'Request a quote for ' + product.name}>Get a quote →</a>
+          </article>;
+        })}
+        <a className="all-styles" href="/products">View the full sample catalog →</a>
       </section>
 
       {/* 5. OEM / ODM PROCESS */}
@@ -448,20 +311,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="factory-film" aria-labelledby="factory-film-title" style={{ background: '#080e19', color: '#fff', padding: 'clamp(28px, 5vw, 72px) 5%' }}>
-        <div style={{ maxWidth: 1080, margin: '0 auto' }}>
-          <h2 id="factory-film-title" style={{ color: '#fff', fontSize: 'clamp(26px, 4vw, 46px)', lineHeight: 1.1, margin: '0 0 12px' }}>Inside the TONTON factory</h2>
-          <p style={{ color: '#d2d7df', fontSize: 16, lineHeight: 1.5, margin: '0 0 24px' }}>Follow our team from printing and stitching to final inspection in 20 seconds.</p>
-          <video controls playsInline preload="none" width="1920" height="1080"
-            aria-label="Inside the TONTON factory: printing, sewing and final inspection"
-            poster={resolveImage('assets/home/tonton-arc.mp4/tonton-arc.webp')}
-            style={{ display: 'block', width: '100%', height: 'auto', aspectRatio: '16 / 9', background: '#000' }}>
-            <source src={resolveImage('assets/home/tonton-arc.mp4/tonton-arc.mp4')} type="video/mp4" />
-            <a href={resolveImage('assets/home/tonton-arc.mp4/tonton-arc.mp4')}>Watch the factory film</a>
-          </video>
-        </div>
-      </section>
-
       <section id="factory" className="mill-evidence">
         <div>
           <p className="mill-label">Tontonsports (Shenzhen) Co., Ltd.</p>
@@ -471,11 +320,8 @@ export default function HomePage() {
         </div>
         <figure><img src={resolveImage('/assets/factory/quality-control/quality-check-01.JPG')} width="2400" height="1600" loading="lazy" alt="TONTON inspector examining garments at a quality control table" /><figcaption>Garment inspection · Xiantao production base</figcaption></figure>
       </section>
-      <BuyerFacts />
       <BuyerSolutionsLinks />
       <CustomerCaseTeaser />
-      <BuyerLearningPath />
-      <RelatedResources />
 
       {/* 4. Discuss your production requirements */}
       <section className="mill-brief" id="inquiry" aria-labelledby="send-inquiry-title">
@@ -490,7 +336,7 @@ export default function HomePage() {
         </div>
       </section>
       <div className="top-picks-inquiry">
-<section className="top-picks-faq" aria-labelledby="faq-title">
+        <section className="top-picks-faq" aria-labelledby="faq-title">
           <div className="top-picks-faq-heading">
             <p className="eyebrow">Helpful Answers</p>
             <h2 id="faq-title">Frequently Asked Questions</h2>
@@ -515,11 +361,6 @@ export default function HomePage() {
         </section>
       </div>
 
-      <a href="https://wa.me/8617722438678" className="whatsapp-float" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
-          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-        </svg>
-      </a>
     </div>
   );
 }

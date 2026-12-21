@@ -48,7 +48,7 @@ const productConfigs: Record<string, ProductConfig> = {
 
 const initial: FormState = {
   product: 'Rash Guard', quantity: 'Under 50 PCS', use: 'BJJ / grappling',
-  artwork: 'Logo ready; layout support needed', construction: productConfigs['Rash Guard'].constructionOptions[0],
+  artwork: 'Logo ready; layout support needed', construction: 'To be discussed',
   decoration: 'Full sublimation artwork', priorities: [], sizes: '', destination: '', notes: '',
 };
 
@@ -75,7 +75,7 @@ function resolveBuilderProduct(value: string | null) {
   if (!value) return null;
   const normalized = value.trim().toLowerCase();
   return Object.keys(productConfigs).find((product) => product.toLowerCase() === normalized)
-    ?? productAliases[normalized]
+    ?? (Object.prototype.hasOwnProperty.call(productAliases, normalized) ? productAliases[normalized] : null)
     ?? null;
 }
 
@@ -129,7 +129,7 @@ export default function ProjectBuilderForm() {
       setForm((current) => ({
         ...current,
         product: requestedProduct,
-        construction: productConfigs[requestedProduct].constructionOptions[0],
+        construction: 'To be discussed',
         priorities: [],
       }));
     }
@@ -144,7 +144,10 @@ export default function ProjectBuilderForm() {
 
   const config = productConfigs[form.product];
   const setValue = (key: keyof FormState, value: string) => setForm((current) => ({ ...current, [key]: value }));
-  const setProduct = (product: string) => setForm((current) => ({ ...current, product, construction: productConfigs[product].constructionOptions[0], priorities: [] }));
+  const setProduct = (product: string) => {
+    setReferenceProduct('');
+    setForm(current => ({ ...current, product, construction: 'To be discussed', priorities: [] }));
+  };
   const togglePriority = (value: string) => setForm((current) => ({ ...current, priorities: current.priorities.includes(value) ? current.priorities.filter((item) => item !== value) : [...current.priorities, value] }));
   const summary = useMemo(() => [
     'Hello TONTON, I would like a custom fightwear project review.',
@@ -258,11 +261,11 @@ export default function ProjectBuilderForm() {
 
   return <div className="project-builder-layout">
     <form id="project-builder-rfq" className="project-builder-form" onSubmit={submitRfq} onChange={markStarted} encType="multipart/form-data">
-      {(referenceProduct || entrySource !== 'Direct visit') && (
+      {referenceProduct && (
         <div className="project-builder-context" role="status">
-          <span>PROJECT CONTEXT</span>
-          <strong>{referenceProduct || form.product}</strong>
-          <p>Started from {entrySource}. The product type below has been preselected and can still be changed.</p>
+          <span>YOUR SELECTED REFERENCE</span>
+          <strong>{referenceProduct}</strong>
+          <p>Change product type to start a different request.</p>
         </div>
       )}
       <label>Product type<select value={form.product} onChange={(event) => setProduct(event.target.value)} required>{Object.keys(productConfigs).map((product) => <option key={product}>{product}</option>)}</select></label>
