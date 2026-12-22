@@ -7,7 +7,7 @@
   "description": "Plan custom BJJ rash guards for an academy or private-label brand with a practical guide to fit, fabric, seams, artwork, sizing, MOQ and samples.",
   "answer": "Custom BJJ rash guards should be specified around the wearer, fit, sleeve length, fabric, seam construction, artwork, size range and intended order—not selected from a graphic mockup alone. Define use, compare construction options, confirm the written size and material specification, approve a physical sample, then finalize quantities, labels and packaging.",
   "published": "2026-11-14",
-  "updated": "2026-11-20",
+  "updated": "2026-12-22",
   "author": "TONTON",
   "hero": {
     "src": "https://assets.tontongear.com/assets/products/cosmic-blast-rash-guard/cosmic-blast-customer-front.webp",
@@ -281,6 +281,7 @@
     "how-to-choose-fabric-for-custom-rash-guards"
   ],
   "links": [
+    ["Download the team order sheet by size and rank", "/blog/club-fightwear-reorder-sheet"],
     [
       "Custom sublimated rash guards",
       "/customization/sublimated-rash-guards"

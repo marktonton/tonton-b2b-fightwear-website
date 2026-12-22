@@ -10,6 +10,6 @@ export default function BuyerFitSpecification({ family, productType, reference }
     <div className="buyer-fit-table"><table><caption>{item.label}: material, fit and procurement decisions</caption><tbody>
       {([['Material record', item.material], ['Measurements and fit', item.sizing], ['Customization scope', item.customization], ['Evidence behind this direction', item.evidence], ...ORDER_CONFIRMATION_ROWS] as const).map(([name, value]) => <tr key={name}><th scope="row">{name}</th><td>{value}</td></tr>)}
     </tbody></table></div>
-    <p><Link href="/resources/custom-fightwear-sampling-moq">Review sampling and MOQ conditions →</Link> <Link href={{pathname: "/project-builder", query: {source: "product-fit-specification", product: productType ?? {rashGuard:"Rash Guard",training:"Training Shorts",highSplit:"High-Split Grappling Shorts",teamKit:"Coordinated Team Kit"}[family], reference:reference ?? item.label}}}>Request a project-specific quote →</Link></p>
+    <p><Link href="/resources/custom-fightwear-sampling-moq">Review sampling and MOQ conditions →</Link> <Link href={{pathname: "/project-builder", query: {source: "product-fit-specification", product: productType ?? {trunks:"BJJ / MMA Shorts",rashGuard:"Rash Guard",training:"Training Shorts",highSplit:"High-Split Grappling Shorts",teamKit:"Coordinated Team Kit"}[family], reference:reference ?? item.label}}}>Request a project-specific quote →</Link></p>
   </section>;
 }

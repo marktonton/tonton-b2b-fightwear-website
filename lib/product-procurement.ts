@@ -45,7 +45,16 @@ const teamKit: ProcurementDirection = {
   customization: 'Approve logo scale, colors and artwork placement across the worn kit, then record labels and packing by garment.',
   evidence: 'Published kit photographs and separately attributed academy buyer feedback. Each approved project needs its own written garment specifications.',
 };
-export const PROCUREMENT_DIRECTIONS = { rashGuard, highSplit, training, teamKit } as const;
+const trunks: ProcurementDirection = {
+  label: 'Custom MMA trunks',
+  fit: 'Teams and private labels ordering a short outer shell that athletes can wear over their own compression layer.',
+  limit: 'For an attached liner, compare the high-split 2-in-1 cut. For longer coverage, send the finished outseam of a pair that fits.',
+  material: 'Compare stretch-woven swatches for recovery after lunges. Record the approved weight, fiber mix and color against the sample ID.',
+  sizing: 'Measure relaxed waist, front rise, inseam and leg opening on the same base size. Check waistband roll and hem clearance through a squat and high kick.',
+  customization: 'Specify patch width and leg print offset from the hem. Check both on the smallest size before grading the logo across the run.',
+  evidence: 'See the close-ups of the waistband, curved front seam, leg branding and reinforced hem above.',
+};
+export const PROCUREMENT_DIRECTIONS = { trunks, rashGuard, highSplit, training, teamKit } as const;
 export type ProcurementFamily = keyof typeof PROCUREMENT_DIRECTIONS;
 export function procurementFamilyForProduct(id: string): ProcurementFamily {
   if (id === 'night-bloom-no-gi-kit' || id === 'black-white-mma-kit') return 'teamKit';

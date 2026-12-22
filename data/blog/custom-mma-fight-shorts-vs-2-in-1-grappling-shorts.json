@@ -7,7 +7,7 @@
   "description": "Compare custom MMA fight shorts and 2-in-1 grappling shorts for training, competition, team kits and private-label retail before you sample or order.",
   "answer": "Custom MMA fight shorts are usually the clearer starting point when a gym, team or brand needs a flexible outer short for striking, grappling drills, competition-oriented development or a simpler retail SKU. 2-in-1 grappling shorts add a built-in compression liner and can provide a more layered, coverage-focused feel for high-mobility training, but they are not automatically legal for every event. Choose by intended use first, then confirm the rules, construction, size range, artwork and physical sample before bulk production.",
   "published": "2026-11-24",
-  "updated": "2026-11-24",
+  "updated": "2026-12-22",
   "author": "TONTON",
   "hero": {
     "src": "https://assets.tontongear.com/assets/products/dazzle-vector-combat-shorts/dazzle-vector-front.webp",
@@ -235,6 +235,7 @@
     "custom-fightwear-sample-approval-checklist"
   ],
   "links": [
+    ["Compare short custom MMA trunks and waistband details", "/products/custom-logo-shorts"],
     [
       "Custom BJJ and MMA shorts",
       "/customization/sublimated-bjj-mma-shorts"

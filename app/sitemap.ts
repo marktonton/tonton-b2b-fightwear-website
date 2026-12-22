@@ -19,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: SITE_URL + path, lastModified: modified(path), changeFrequency: 'monthly' as const, priority: 0.8,
     })),
     { url: `${SITE_URL}/cases`, lastModified: modified('/cases'), changeFrequency: 'monthly', priority: 0.8 },
-    ...CUSTOMER_CASES.map(item => ({ url: `${SITE_URL}/cases/${item.slug}`, lastModified: new Date(`${item.published}T00:00:00.000Z`), changeFrequency: 'monthly' as const, priority: 0.7 })),
+    ...CUSTOMER_CASES.map(item => ({ url: `${SITE_URL}/cases/${item.slug}`, lastModified: modified(`/cases/${item.slug}`), changeFrequency: 'monthly' as const, priority: 0.7 })),
     { url: `${SITE_URL}/products`, lastModified: modified('/products'), changeFrequency: 'weekly', priority: 0.8 },
     { url: `${SITE_URL}/products/category/rash-guards`, lastModified: modified('/products/category/rash-guards'), changeFrequency: 'weekly', priority: 0.8 },
     { url: `${SITE_URL}/products/category/mma-grappling-shorts`, lastModified: modified('/products/category/mma-grappling-shorts'), changeFrequency: 'weekly', priority: 0.8 },
@@ -64,7 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const solutionRoutes = BUYER_SOLUTIONS.map((item) => ({ url: `${SITE_URL}/solutions/${item.slug}`, lastModified: new Date('2026-10-15T00:00:00.000Z'), changeFrequency: 'monthly' as const, priority: 0.8 }));
+  const solutionRoutes = BUYER_SOLUTIONS.map((item) => ({ url: `${SITE_URL}/solutions/${item.slug}`, lastModified: modified(`/solutions/${item.slug}`), changeFrequency: 'monthly' as const, priority: 0.8 }));
   const fabricRoutes = MATERIAL_GUIDES.map((item) => ({ url: `${SITE_URL}/fabrics/${item.slug}`, lastModified: modified(`/fabrics/${item.slug}`), changeFrequency: 'monthly' as const, priority: 0.8 }));
   return [{ url: `${SITE_URL}/blog`, lastModified: new Date(`${BLOG_POSTS.reduce((latest, post) => post.updated > latest ? post.updated : latest, getRouteModifiedDate('/blog'))}T00:00:00.000Z`), changeFrequency: 'weekly' as const, priority: 0.8 }, ...BLOG_POSTS.map(post => ({ url: `${SITE_URL}/blog/${post.slug}`, lastModified: new Date(`${post.updated}T00:00:00.000Z`), changeFrequency: 'monthly' as const, priority: 0.7 })), ...fabricRoutes, ...solutionRoutes, ...staticRoutes, ...customizationRoutes, ...productRoutes, ...resourceRoutes];
 }

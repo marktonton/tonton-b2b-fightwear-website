@@ -1,0 +1,139 @@
+{
+  "slug": "club-fightwear-reorder-sheet",
+  "title": "How to reorder custom BJJ rash guards by rank and size",
+  "seoTitle": "BJJ Team Order Sheet by Rank & Size | Free CSV | TONTON",
+  "builderProduct": "Rash Guard",
+  "category": "Academy Buying Guide",
+  "description": "Download a team order sheet, check a 30-piece BJJ rash guard example and separate rank changes from replacement tops before requesting a factory quote.",
+  "answer": "Count each athlete once per garment. Put sleeve colors in rows and sizes in columns. Add each row for the artwork quantities, then each column for the cutting quantities. Both totals must match before you send the order.",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "author": "TONTON",
+  "hero": {
+    "src": "https://assets.tontongear.com/assets/products/cosmic-blast-rash-guard/cosmic-blast-customer-front.webp",
+    "alt": "Customer-supplied custom academy rash guard with cosmic artwork and academy branding",
+    "caption": "Customer-supplied academy rash guard reference · Artwork and construction are confirmed separately for each project."
+  },
+  "basis": "The quantities and changes below are planning examples. The customer photo illustrates garment construction. The linked U.S. case documents separate orders and does not supply these figures.",
+  "sections": [
+    {
+      "id": "rank-matrix",
+      "title": "A 30-piece academy order",
+      "paragraphs": [
+        "This example uses one adult short-sleeve pattern and one chest logo. Only the sleeve colors change. Start a separate sheet for a youth block or a long-sleeve version so the same size label cannot send two patterns to cutting."
+      ],
+      "table": {
+        "caption": "Example quantities by sleeve color and adult size",
+        "columns": [
+          "Sleeve",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "Pieces"
+        ],
+        "rows": [
+          [
+            "White",
+            "3",
+            "5",
+            "3",
+            "1",
+            "12"
+          ],
+          [
+            "Blue",
+            "2",
+            "4",
+            "3",
+            "1",
+            "10"
+          ],
+          [
+            "Purple",
+            "1",
+            "3",
+            "3",
+            "1",
+            "8"
+          ],
+          [
+            "Total",
+            "6",
+            "12",
+            "9",
+            "3",
+            "30"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rank-change",
+      "title": "A promotion changes the artwork count",
+      "paragraphs": [
+        "One medium athlete moves from white to blue before approval. Change white M from 5 to 4 and blue M from 4 to 5. The new color totals are 11 white, 11 blue and 8 purple. You still need 12 medium tops and 30 garments overall.",
+        "Send the revised file with a new revision number. Ask the factory to confirm that the previous version has been replaced before printing. If panels have already been printed, request the cost and timing of a replacement first."
+      ]
+    },
+    {
+      "id": "repeat",
+      "title": "Separate a replacement from a new kit",
+      "paragraphs": [
+        "A member who needs a replacement top adds a garment to the order. A promotion before printing only moves an existing unit. Keep shorts on a separate sheet because the same athlete may need a different waist size."
+      ],
+      "bullets": [
+        "Replace the example quantities in the CSV. Recheck totals after editing.",
+        "Identify the last approved sample, sleeve artwork revision and size chart. Use team codes instead of personal details.",
+        "Ask whether each color meets the minimum and whether a revised swatch or sample is needed.",
+        "Confirm the final roster cutoff, destination and required arrival date before approving the quote."
+      ]
+    },
+    {
+      "id": "brief",
+      "title": "A quote request you can copy",
+      "paragraphs": [
+        "Please quote 30 adult short-sleeve rash guards in one fit with three sleeve colors. The attached sheet replaces the previous roster. Confirm the minimum per color, unit price by variant, artwork fees, sample cost, freight to our postcode and earliest dispatch after approval. Please return the size and color totals with the proof."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Can I combine youth and adult sizes?",
+      "List each pattern separately and ask the supplier to confirm how its minimum applies before collecting payments."
+    ],
+    [
+      "Does a repeat order need another sample?",
+      "Compare the original pattern, fabric, artwork and trim revisions. Request a new proof for changed artwork and a fit sample when the pattern or material changes."
+    ]
+  ],
+  "related": [
+    "custom-bjj-rash-guards-academy-buying-guide",
+    "custom-mma-bjj-fightwear-sizing-guide"
+  ],
+  "links": [
+    [
+      "Compare custom BJJ rash guards",
+      "/customization/sublimated-rash-guards"
+    ],
+    [
+      "Plan a full academy kit",
+      "/solutions/bjj-academy-uniforms"
+    ],
+    [
+      "See a documented repeat order",
+      "/cases/us-repeat-customer"
+    ],
+    [
+      "Calculate quantities online",
+      "/resources/custom-fightwear-size-quantity-planning#quantity-planner"
+    ]
+  ],
+  "sources": [
+    {
+      "label": "TONTON size guide",
+      "url": "https://www.tontongear.com/size-guide",
+      "note": "Measurement and fit guidance for team orders."
+    }
+  ]
+}

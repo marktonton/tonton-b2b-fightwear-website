@@ -64,7 +64,8 @@ export default function TrainingShortsLanding({ product }: { product: Product })
       <ProductSpecificationTable title={isMmaFightShorts ? 'MMA fight-short construction at a glance' : 'Training-short construction at a glance'} intro="The page separates what is visible in the current sample from material values that must be confirmed during development." rows={content.materialRows} />
 
       <section className="gs-benefits-section" aria-labelledby="training-benefits-title">
-        <div className="rg-section-heading"><p className="rg-eyebrow">Product Direction</p><h2 id="training-benefits-title">A clearer starting point for buyers and product teams</h2><p>Use the sample to align fit, function, branding and the questions that still need to be confirmed before production.</p></div>
+        <div className="rg-section-heading"><p className="rg-eyebrow">Product Direction</p><h2 id="training-benefits-title">{isMmaFightShorts ? 'Short MMA trunks or lined grappling shorts?' : 'A clearer starting point for buyers and product teams'}</h2>
+          {isMmaFightShorts ? <p>Choose these trunks for a short outer layer with a waist patch and leg logo. If your team wants compression sewn into the shorts, <Link href="/products/high-split-grappling-shorts"><u>compare the high-split 2-in-1 sample</u></Link>. For a wholesale quote, send your size breakdown and indicate which logos change by athlete.</p> : <p>Use the sample to align fit, function, branding and the questions that still need to be confirmed before production.</p>}</div>
         <div className="gs-benefit-grid">
           {content.benefits.map((item, index) => <article key={item.title}><span>{String(index + 1).padStart(2, '0')}</span><h3>{item.title}</h3><p>{item.copy}</p></article>)}
         </div>
@@ -112,7 +113,7 @@ export default function TrainingShortsLanding({ product }: { product: Product })
         <div className="rg-faq-list">{content.faqs.map((item, index) => <details key={item.question} open={index === 0}><summary><span>{String(index + 1).padStart(2, '0')}</span>{item.question}</summary><p>{item.answer}</p></details>)}</div>
       </section>
 
-      <BuyerFitSpecification productType={builderProduct} reference={product.name} family="training" />
+      <BuyerFitSpecification productType={builderProduct} reference={product.name} family={isMmaFightShorts ? "trunks" : "training"} />
 
       <RelatedResources slugs={isMmaFightShorts ? ['high-split-grappling-shorts-specifications', 'high-split-vs-standard-grappling-shorts', 'fightwear-quality-inspection-checklist', 'custom-fightwear-sampling-moq'] : ['training-shorts-fabric-ventilation-pocket-guide', 'fightwear-quality-inspection-checklist', 'prepare-artwork-for-sublimation', 'custom-fightwear-sampling-moq']} />
       <ProductLandingLinks productId={product.id} />
