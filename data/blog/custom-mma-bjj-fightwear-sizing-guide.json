@@ -7,7 +7,7 @@
   "description": "Build a reliable custom MMA and BJJ fightwear sizing system with measurement points, size grading, team allocation, sample checks and production tips.",
   "answer": "The best approach is to build the size system around the garment’s use, not around labels such as S, M or L. Measure the intended customer group, separate rash guard and short requirements, define consistent measurement points, create a size chart, and test representative samples before bulk production. For a team order, collect quantities by product, colorway, adult or youth range and size rather than using one shared chart for every garment.",
   "published": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-22",
   "author": "TONTON",
   "hero": {
     "src": "/assets/process/03-finished-garment-qc.webp",
@@ -260,6 +260,27 @@
         "A physical sample is required to confirm fit, movement, coverage, seams and finished measurements.",
         "Competition rules, textile labelling and testing requirements must be checked against current official sources and the destination market.",
         "Keep the approved chart, tolerances, sample, artwork version and quote together for repeat orders."
+      ]
+    },
+    {
+      "id": "factory-order-route",
+      "title": "Turn the size chart into a team order",
+      "paragraphs": [
+        "Use separate adult, women’s and youth pattern and quantity lists for each garment; confirm the intended fit and measurement tolerances before bulk production. TONTON can review garment references and graded sizing with your project."
+      ],
+      "links": [
+        [
+          "Build a compression shirt specification",
+          "/sports/compression-shirts"
+        ],
+        [
+          "Customize wrestling singlets",
+          "/sports/wrestling-singlets"
+        ],
+        [
+          "Plan team sizes and quantities",
+          "/resources/custom-fightwear-size-quantity-planning"
+        ]
       ]
     }
   ],

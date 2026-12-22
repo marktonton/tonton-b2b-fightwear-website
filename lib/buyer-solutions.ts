@@ -49,7 +49,7 @@ export const BUYER_SOLUTIONS = [
     title: 'Private Label Fightwear Manufacturer | Custom Brand Development',
     description: 'Develop private-label Rash Guards and fight shorts with TONTON: product specifications, sublimation artwork, labels, sampling and quality-control planning for independent brands.',
     eyebrow: 'FOR INDEPENDENT FIGHTWEAR BRANDS',
-    heading: 'Private-label fightwear development for your next collection',
+    heading: 'Private Label Fightwear Manufacturer for Brands & Distributors',
     intro: 'Turn a brand direction into a reviewable Rash Guard or fight-short specification. Define the fit, materials, artwork and branding before committing to sampling and bulk production.',
     answer: 'A private-label fightwear project needs more than a logo: define the target wearer, product construction, size range, artwork, labels and quantity by style. TONTON supports OEM / ODM review for custom Rash Guards, BJJ / MMA shorts and coordinated collections, with final scope confirmed against the approved sample.',
     builderProduct: 'Rash Guard',

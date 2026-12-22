@@ -1,3 +1,5 @@
+import WholesaleLanding from '../../../components/WholesaleLanding';
+import { wholesaleLandings } from '../../../lib/wholesale-landing';
 import Singlets from '../wrestling/Singlets';
 import { notFound } from 'next/navigation';
 import { sports } from '../../../lib/sports';
@@ -16,6 +18,10 @@ type Props = {params:{slug:string}};
 function getStyle(slug:string) { return sports.find(item => item.slug === slug) ?? notFound(); }
 export function generateMetadata({params}: Props) {
   const item = getStyle(params.slug);
+  if(item.slug === 'compression-shirts' || item.slug === 'muay-thai-shorts') {
+    const c=wholesaleLandings[item.slug];
+    return withPageSocialMetadata({title:{absolute:c.title},description:c.intro,alternates:{canonical:'/sports/'+item.slug},openGraph:{images:[{url:c.styles[0].image,alt:c.product+' reference'}]}});
+  }
   if(item.slug === 'wrestling-singlets') return withPageSocialMetadata({
     title:{absolute:'Custom Wrestling Singlets Manufacturer for Teams | TONTON'},
     description:'Custom wrestling singlets for schools, clubs and brands. Compare adult and youth fits, full sublimation, trim and team sizing. Request a factory quote.',
@@ -31,6 +37,7 @@ export function generateMetadata({params}: Props) {
 export default function Style({params}: Props) {
   const item = getStyle(params.slug);
   if(item.slug === 'wrestling-singlets') return <Singlets/>;
+  if(item.slug === 'compression-shirts' || item.slug === 'muay-thai-shorts') return <WholesaleLanding slug={item.slug}/>;
   const note = orderNotes[item.slug];
   const sample = data.products.find(p => p.id === item.sample?.[0]);
   const query = new URLSearchParams({ source:'by-sport', use:item.use, product:item.name, reference:item.name });

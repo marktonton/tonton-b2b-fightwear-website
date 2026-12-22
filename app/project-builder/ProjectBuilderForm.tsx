@@ -160,6 +160,17 @@ export default function ProjectBuilderForm() {
         notes: total ? `Wrestling roster: ${adult} adult + ${youth} youth = ${total} singlets. Confirm the minimum per design and color.` : 'Wrestling roster and quantities to be confirmed.',
       }));
     }
+    if (requestedProduct && ['Compression Shirts','Muay Thai Shorts'].includes(requestedProduct) && params.get('source') === 'wholesale-studio') {
+      const cut = params.get('cut') || '', branding = params.get('branding') || '';
+      const material=(params.get('material') || '').slice(0,160), raw=params.get('quantity') || '';
+      const qty=/^\d{1,5}$/.test(raw) ? Number(raw) : 0;
+      setForm(current => ({...current,
+        construction: productConfigs[requestedProduct].constructionOptions.includes(cut) ? cut : 'To be discussed',
+        decoration: ['Full sublimation artwork','Logo placement only','Private label and packaging'].includes(branding) ? branding : current.decoration,
+        quantity: qty < 50 ? 'Under 50 PCS' : qty < 100 ? '50–99 PCS' : qty < 300 ? '100–299 PCS' : '300+ PCS',
+        notes: [material && 'Fabric direction: '+material, qty > 0 ? 'Estimated total: '+qty+' pieces' : 'Quantity to be confirmed'].filter(Boolean).join('. '),
+      }));
+    }
     setReferenceProduct(reference);
     setEntrySource(source);
   }, []);

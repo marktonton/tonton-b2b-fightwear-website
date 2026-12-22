@@ -61,6 +61,7 @@ export default function Singlets(){
     <div><p className={s.tag}>04 &nbsp; / &nbsp; Ordering</p><h2>Team order FAQ</h2><a className={s.line} href="/resources/custom-fightwear-size-quantity-planning#quantity-planner">Plan quantities by size →</a></div>
     <div>{questions.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
   </section>
+  <section className={s.wrap}><h2>Team and private-label order resources</h2><p>Confirm fabric weight, neckline, fit, print layout, team quantities and any event-specific uniform requirements on your approved sample.</p><p className={s.orderLinks}><a href="/downloads/tonton-sample-approval-checklist-v1.pdf">Sample approval checklist (PDF)</a><a href="/factory/digital-sublimation-printing">Sublimation workshop</a><a href="/project-builder?product=Wrestling%20Singlets&amp;source=wrestling-guide">Request a wholesale quote</a></p></section>
   <footer className={s.end}><h2>Ready to brief our team?</h2><a className={s.cta} href="#customize">Review your choices <span>↑</span></a></footer>
  </article>
 }

@@ -37,6 +37,13 @@ export const sports = [
     checks:['Chest and shoulder movement','Rise and hip ease','Coverage during grappling'],
   },
   {
+    slug:'compression-shirts', name:'Compression Shirts', discipline:'Training & No-Gi', use:'Gym / functional training',
+    brief:'Develop custom wholesale compression shirts for brands, gyms and teams. Compare sleeve length, fit, fabric and private label options.',
+    options:['Short sleeve / close fit','Long sleeve / close fit','Custom sleeveless fit'],
+    checks:['Opacity under stretch','Seam comfort','Stretch recovery','Hem grip'],
+    sample:['white-short-sleeve-compression-rash-guard','White compression top reference'],
+  },
+  {
     slug:'compression-sets', name:'Compression Sets', discipline:'Training & No-Gi', use:'Gym / functional training',
     brief:'Coordinate compression tops with shorts or spats. Set separate size runs and align the panel colors, logo scale and label positions across both pieces.',
     options:['Rash guard and compression shorts','Long sleeve and spats','Three-piece kit'],

@@ -5,7 +5,7 @@
   "description": "A buyer guide to rash guard fabric composition, GSM, stretch, coverage and print compatibility, using TONTON’s 220 GSM polyester/spandex reference.",
   "answer": "Choose rash guard fabric by matching composition, weight, stretch recovery, coverage and decoration to the intended fit. TONTON’s 220 GSM, 85% polyester / 15% spandex knit is one documented starting point. Approve the actual color, printed fabric and finished garment together; GSM or spandex percentage alone cannot establish comfort, opacity or compression performance.",
   "published": "2026-10-29",
-  "updated": "2026-11-18",
+  "updated": "2026-12-22",
   "author": "TONTON",
   "hero": {
     "src": "https://assets.tontongear.com/assets/fabrics/220gsm-stretch-knit/main-fabric.webp",
@@ -143,6 +143,27 @@
           ]
         ]
       }
+    },
+    {
+      "id": "factory-order-route",
+      "title": "Put the fabric choice into a wholesale project",
+      "paragraphs": [
+        "TONTON develops custom compression shirts and sublimated rash guards for brands, academies and gyms. Compare the selected 220 GSM stretch knit reference, opacity, seam finish and optional silicone hem against a physical sample. Send quantities by style, color and size for a project-specific quote."
+      ],
+      "links": [
+        [
+          "Configure wholesale compression shirts",
+          "/sports/compression-shirts"
+        ],
+        [
+          "Custom rash guard printing",
+          "/customization/sublimated-rash-guards"
+        ],
+        [
+          "Inspect sublimation production",
+          "/factory/digital-sublimation-printing"
+        ]
+      ]
     }
   ],
   "faqs": [

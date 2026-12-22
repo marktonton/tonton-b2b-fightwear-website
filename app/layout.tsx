@@ -98,6 +98,9 @@ export default function RootLayout({
               <div className="dropdown-content">
                 <a href="/#cooperation">Compare cooperation models</a>
                 <a href="/sports/wrestling-singlets">Custom Wrestling Singlets</a>
+                <a href="/sports/compression-shirts">Custom Compression Shirts</a>
+                <a href="/sports/muay-thai-shorts">Custom Muay Thai Shorts</a>
+                <a href="/solutions/private-label-fightwear">Private Label Fightwear</a>
                 <a href="/customization/sublimated-rash-guards">Sublimated Rash Guards</a>
                 <a href="/customization/sublimated-training-shorts">Sublimated Training Shorts</a>
                 <a href="/customization/sublimated-bjj-mma-shorts">Sublimated BJJ MMA Shorts</a>

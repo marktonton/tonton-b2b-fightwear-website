@@ -1,0 +1,32 @@
+export const wholesaleLandings = {
+  'compression-shirts': {
+    title: 'Wholesale Custom Compression Shirts Manufacturer | TONTON',
+    heading: 'Custom Compression Shirts Manufacturer for Brands & Teams',
+    intro: 'Develop private-label compression shirts for fitness brands, combat sports gyms, clubs and team programs. Choose a fit, fabric and branding direction before requesting a factory quote.',
+    product: 'Compression Shirts', use: 'Gym / functional training',
+    styles: [
+      {name:'Short sleeve / close fit', id:'white-short-sleeve-compression-rash-guard', image:'https://assets.tontongear.com/assets/products/white-compression-rash-guard/white-rash-guard-front.webp'},
+      {name:'Long sleeve / close fit', id:'two-tone-long-sleeve-rash-guard', image:'https://assets.tontongear.com/assets/products/two-tone-long-sleeve-rash-guard/two-tone-long-sleeve-white.webp'},
+    ],
+    options:['220 GSM stretch knit (85% polyester / 15% spandex)','Alternative stretch knit / mesh panels – confirm on sample','Material to be discussed'],
+    specs:[['Fabric','220 GSM, 85% polyester / 15% spandex is one available reference; confirm the selected weight and composition.'],['Fit','Close athletic fit; short or long sleeves, sleeveless and separate men’s, women’s or youth patterns can be discussed.'],['Construction','Flatlock seam direction, optional side/underarm mesh and silicone hem grip; approve the exact construction.'],['Artwork','All-over sublimation on compatible polyester; logo-only decoration options reviewed for stretch and wash performance.'],['Sample checks','Opacity under stretch, seam comfort, recovery, print alignment, hem movement, measurements and tolerances.'],['Order terms','Selected designs from 10 pieces; confirm minimum per style, design and colorway, sampling and delivery in your quote.']],
+    faqs:[['Where can I buy wholesale custom compression shirts?','TONTON is the brand of Tontonsports (Shenzhen) Co., Ltd., a B2B manufacturer established in 2004 with a production base in Xiantao, Hubei. Brands, gyms and teams can request a project-specific quote for custom compression shirts, artwork, labels and bulk production.'],['What is the MOQ for custom compression shirts?','Selected projects start at 10 pieces. Confirm the minimum for each style, design, colorway and pattern with your written quote.'],['Can I order private label compression shirts?','Yes. Discuss your logo, printed neck label, care and size labels, hangtags and packaging. Approve those details on the sample before bulk production.'],['How do I prevent white show-through on printed compression shirts?','Compare a physical swatch and fit sample under stretch, especially at the chest and shoulder. Evaluate fabric weight, stretch, print color and fit together rather than relying on a GSM number alone.'],['Can I approve a sample before ordering in bulk?','Yes. Share the target fit, size chart and artwork. Review color, opacity, seam finish, stretch and measurements on the sample before confirming bulk production.']],
+    links:[['220 GSM fabric specification','/fabrics/220-gsm-stretch-knit'],['Custom rash guard printing','/customization/sublimated-rash-guards'],['Compression sets','/sports/compression-sets'],['Rash guard fabric selection','/blog/how-to-choose-fabric-for-custom-rash-guards'],['Flatlock vs overlock','/resources/flatlock-vs-overlock-rash-guard-seams'],['Silicone hem grip','/resources/rash-guard-silicone-anti-slip-band']],
+  },
+  'muay-thai-shorts': {
+    title: 'Custom Muay Thai Shorts Manufacturer & Wholesale | TONTON',
+    heading: 'Custom Muay Thai Shorts Manufacturer',
+    intro: 'Develop custom Muay Thai and kickboxing shorts for gyms, fight teams, brands and distributors. Compare leg cuts, waistbands, artwork and labels before sampling.',
+    product: 'Muay Thai Shorts', use:'Boxing / striking',
+    styles:[
+      {name:'Wide-leg cut',id:'midnight-navy-muay-thai-shorts',image:'https://assets.tontongear.com/assets/products/midnight-navy-muay-thai-shorts/midnight-navy-muay-thai-shorts-front.webp'},
+      {name:'Short retro cut',id:'midnight-navy-muay-thai-shorts',image:'https://assets.tontongear.com/assets/products/midnight-navy-muay-thai-shorts/midnight-navy-muay-thai-shorts-back.webp'},
+      {name:'Custom side slit',id:'midnight-navy-muay-thai-shorts',image:'https://assets.tontongear.com/assets/products/midnight-navy-muay-thai-shorts/midnight-navy-muay-thai-shorts-model-fit.webp'},
+    ],
+    options:['Satin-look shell reference','Alternative woven fabric – discuss','Material to be discussed'],
+    specs:[['Cut','Traditional wide leg, short retro direction or custom leg opening and side slit.'],['Fabric','Satin-look woven reference; confirm actual composition, weight and stretch.'],['Waist','Wide gathered elastic waistband; confirm relaxed and stretched dimensions.'],['Branding','Gym crest, custom colors, piping, patches or printed graphics; confirm compatible decoration and placement.'],['Sample checks','High-knee and kick clearance, elastic recovery, seam strength, patch comfort and roster sizes.'],['Order terms','Selected projects from 10 pieces; confirm the minimum per design and color and sample timing.']],
+    faqs:[['Can I order custom Muay Thai shorts in bulk for my gym?','Yes. Send your gym logo, preferred leg cut, waistband height, target quantities by size and design, and delivery destination. TONTON reviews the project and provides a written quote.'],['Can you customize the waistband, side slit and piping?','Yes. Identify the reference and specify relaxed waist, waistband height, leg opening and side slit. Approve the changes on a fit sample before production.'],['Can I create a private-label Muay Thai shorts collection?','Yes. Discuss label design, care and size information, artwork, packing and repeat-order requirements; approve the garment and branding together.'],['What is the minimum order for custom Muay Thai shorts?','Selected projects start from 10 pieces. The applicable minimum depends on style, artwork, materials and colorway and will be confirmed before ordering.']],
+    links:[['Navy Muay Thai shorts reference','/products/midnight-navy-muay-thai-shorts'],['Custom boxing shorts','/sports/boxing-shorts'],['Custom MMA shorts','/customization/sublimated-bjj-mma-shorts'],['Quality inspection checklist','/resources/fightwear-quality-inspection-checklist']],
+  },
+} as const;
+export type WholesaleSlug = keyof typeof wholesaleLandings;
