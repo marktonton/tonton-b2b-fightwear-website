@@ -69,6 +69,10 @@ export default function CollectionsPage() {
         ))}
       </div>
       <div className="mill-brief">
+        <div><p className="mill-label">Wrestling / Team orders</p><h2>Custom wrestling singlets</h2><p>Explore front and back views, choose binding and branding, and separate youth and adult quantities.</p></div>
+        <div className="mill-links"><a href="/sports/wrestling-singlets">Customize your singlet →</a></div>
+      </div>
+      <div className="mill-brief">
         <div><p className="mill-label">Sampling &amp; production</p><h2>Already have a tech pack?</h2><p>Share your drawings, size breakdown and target quantities. We’ll review the construction and identify what needs a physical sample.</p></div>
         <div className="mill-links"><a href="/project-builder?source=collections">Discuss production →</a><a href="/factory">Visit the factory online →</a></div>
       </div>

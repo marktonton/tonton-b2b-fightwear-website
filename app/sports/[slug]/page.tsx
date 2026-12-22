@@ -1,3 +1,4 @@
+import Singlets from '../wrestling/Singlets';
 import { notFound } from 'next/navigation';
 import { sports } from '../../../lib/sports';
 import { withPageSocialMetadata } from '../../../lib/page-metadata';
@@ -6,7 +7,6 @@ import { resolveImage } from '../../../lib/image-resolver';
 import data from '../../../data/products.json';
 
 const orderNotes: Record<string, [string, string, string]> = {
-  'wrestling-singlets': ['Custom wrestling singlets for teams', 'Split the roster into youth and adult patterns before assigning sizes. For example, a club ordering 24 singlets might need 8 youth and 16 adult pieces. Record torso length alongside chest and hip measurements for each size group.', 'Proof the longest surname on the smallest back panel. Check both shoulder tension in a stance and leg grip during a shot before signing off.'],
   'boxing-shorts': ['Custom boxing trunks for fight teams', 'Measure from the top of the waistband to the hem with the intended protector in place. Send a front and back layout showing the fighter name, gym crest and sponsor marks.', 'Compare embroidery and printed lettering on the waistband sample. Check the longest name while the elastic is stretched and confirm which sponsor marks change per boxer.'],
   'muay-thai-shorts': ['Custom Muay Thai shorts for gyms', 'Send a flat measurement of your preferred leg opening and side slit. A shorter retro cut and a wide traditional cut can share artwork but need separate fit approvals.', 'Check that the piping clears the thigh on a high knee. Approve patch placement above the slit and list each gym colorway separately.'],
 };
@@ -16,6 +16,12 @@ type Props = {params:{slug:string}};
 function getStyle(slug:string) { return sports.find(item => item.slug === slug) ?? notFound(); }
 export function generateMetadata({params}: Props) {
   const item = getStyle(params.slug);
+  if(item.slug === 'wrestling-singlets') return withPageSocialMetadata({
+    title:{absolute:'Custom Wrestling Singlets for Teams & Brands | TONTON'},
+    description:'Design custom wrestling singlets for clubs, schools and private labels. Compare front and back views, specify trim and artwork, and request an adult or youth team quote.',
+    alternates:{canonical:'/sports/wrestling-singlets'},
+    openGraph:{images:[{url:'https://www.tontongear.com/wrestling/print-angle.webp',alt:'Wrestling singlet design reference'}]},
+  });
   return withPageSocialMetadata({
     title:{absolute: (item.name.startsWith('Custom ') ? '' : 'Custom ') + item.name + ' | TONTON OEM & Private Label'},
     description:item.brief,
@@ -24,6 +30,7 @@ export function generateMetadata({params}: Props) {
 }
 export default function Style({params}: Props) {
   const item = getStyle(params.slug);
+  if(item.slug === 'wrestling-singlets') return <Singlets/>;
   const note = orderNotes[item.slug];
   const sample = data.products.find(p => p.id === item.sample?.[0]);
   const query = new URLSearchParams({ source:'by-sport', use:item.use, product:item.name, reference:item.name });

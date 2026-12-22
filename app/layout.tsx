@@ -97,6 +97,7 @@ export default function RootLayout({
               <a href="/collections" className="nav-link">Customization ▼</a>
               <div className="dropdown-content">
                 <a href="/#cooperation">Compare cooperation models</a>
+                <a href="/sports/wrestling-singlets">Custom Wrestling Singlets</a>
                 <a href="/customization/sublimated-rash-guards">Sublimated Rash Guards</a>
                 <a href="/customization/sublimated-training-shorts">Sublimated Training Shorts</a>
                 <a href="/customization/sublimated-bjj-mma-shorts">Sublimated BJJ MMA Shorts</a>
@@ -133,7 +134,7 @@ export default function RootLayout({
               <summary>Menu</summary>
               <nav aria-label="Mobile navigation">
                 <a href="/">Home</a><a href="/factory">Factory &amp; equipment</a>
-                <a href="/products">Products</a><a href="/sports">Browse by sport</a><a href="/size-guide">Size Guide Center</a><a href="/collections">Customization</a>
+                <a href="/products">Products</a><a href="/sports">Browse by sport</a><a href="/size-guide">Size Guide Center</a><a href="/collections">Customization</a><a href="/sports/wrestling-singlets">Custom Wrestling Singlets</a>
                 <a href="/cases">Customer cases</a><a href="/about">About TONTON</a>
                 <a href="/blog">Blog</a><a href="/resources">Buyer resources</a>
                 <a href="/service-support">Service &amp; support</a>

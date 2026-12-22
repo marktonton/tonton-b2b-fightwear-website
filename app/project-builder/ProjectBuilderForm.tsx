@@ -148,6 +148,18 @@ export default function ProjectBuilderForm() {
       const units = allocationTotals(allocation).units;
       if (units > 0) setForm(current => ({ ...current, notes: allocationSummary(allocation), sizes: allocation.filter(row => row.tops || row.shorts).map(row => row.size).join(', '), quantity: units < 50 ? 'Under 50 PCS' : units < 100 ? '50–99 PCS' : units < 300 ? '100–299 PCS' : '300+ PCS' }));
     }
+    if (requestedProduct === 'Wrestling Singlets' && params.get('source') === 'singlet-studio') {
+      const count = (key: string) => /^\d{1,5}$/.test(params.get(key) || '') ? Number(params.get(key)) : 0;
+      const adult = count('adult'), youth = count('youth'), total = adult + youth;
+      const cut = params.get('cut') || '';
+      const branding = params.get('branding') || '';
+      setForm(current => ({...current,
+        construction: productConfigs[requestedProduct].constructionOptions.includes(cut) ? cut : 'To be discussed',
+        decoration: ['Full sublimation artwork','Logo placement only','Private label and packaging'].includes(branding) ? branding : current.decoration,
+        quantity: total < 50 ? 'Under 50 PCS' : total < 100 ? '50–99 PCS' : total < 300 ? '100–299 PCS' : '300+ PCS',
+        notes: total ? `Wrestling roster: ${adult} adult + ${youth} youth = ${total} singlets. Confirm the minimum per design and color.` : 'Wrestling roster and quantities to be confirmed.',
+      }));
+    }
     setReferenceProduct(reference);
     setEntrySource(source);
   }, []);
