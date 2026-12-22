@@ -44,7 +44,7 @@ p.mill-label{border-left:4px solid #f13346;padding-left:12px;color:inherit}
 .mill-route small{display:block;font-size:11px;color:#52636d;margin-bottom:8px}
 .mill-route a:hover,.mill-check a:hover,.mill-evidence a:hover{color:#bc1729}
 .mill-evidence,.mill-check{color:#152833;text-align:left;max-width:1440px;margin:auto;padding-inline:6%}
-.mill-check{grid-template-columns:36fr 64fr}
+.mill-check{grid-template-columns:48fr 52fr;max-width:1580px;padding-inline:5%;gap:clamp(24px,3vw,48px)}
 .mill-check p:not(.mill-label),.mill-evidence p:not(.mill-label){color:#425563}
 .mill-evidence h2,.mill-check h2,.mill-brief h2{font-size:clamp(28px,3vw,48px)}
 .mill-evidence figcaption{font-size:13px;margin-top:12px;color:#485b65}
@@ -59,7 +59,7 @@ p.mill-label{border-left:4px solid #f13346;padding-left:12px;color:inherit}
  .mill-grid,.mill-evidence,.mill-brief{grid-template-columns:1fr}
  .mill-copy h1{font-size:clamp(36px,7.6vw,56px);max-width:18ch}
  .mill-copy p{max-width:65ch}
- .mill-check{grid-template-columns:40fr 60fr}
+ .mill-check{grid-template-columns:45fr 55fr}
 }
 @media(max-width:680px){
  .mill-check{grid-template-columns:1fr}

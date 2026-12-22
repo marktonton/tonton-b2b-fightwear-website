@@ -23,3 +23,37 @@
     margin-right: clamp(-38px, calc(28px - 4.5vw), -16px);
   }
 }
+
+/* The remaining process steps use two landscape photographs of equal weight. */
+#custom-process .oem-process-step:not(:first-child) .oem-process-media {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(6px, .6vw, 12px);
+}
+#custom-process .oem-process-step:not(:first-child) figure {
+  aspect-ratio: 1.12;
+  min-width: 0;
+}
+#custom-process .oem-process-step:not(:first-child) img {
+  object-fit: cover;
+  object-position: center;
+}
+@media (min-width: 1051px) {
+  #custom-process .oem-process-step:not(:first-child) {
+    --outer-extension: clamp(-64px, calc(844px - 50vw), -12px);
+    --inner-extension: clamp(-38px, calc(28px - 4.5vw), -16px);
+    padding-block: clamp(32px, 3vw, 48px);
+  }
+  #custom-process .oem-process-step:nth-child(3) .oem-process-media {
+    margin-inline: var(--outer-extension) var(--inner-extension);
+  }
+  #custom-process .oem-process-step:nth-child(even) .oem-process-media {
+    margin-inline: var(--inner-extension) var(--outer-extension);
+  }
+  #custom-process .oem-process-step:not(:first-child) figure {
+    aspect-ratio: auto;
+    height: clamp(290px, 25vw, 452px);
+  }
+}
+@media (max-width: 660px) {
+  #custom-process .oem-process-step:not(:first-child) figure { aspect-ratio: .94; }
+}

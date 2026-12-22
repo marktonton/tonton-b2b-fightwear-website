@@ -1,7 +1,7 @@
 .panel[id] {
   box-sizing: border-box;
   margin: clamp(32px, 5vw, 68px) auto;
-  max-width: 1280px;
+  max-width: 1480px;
   width: 100%;
   background: #111417;
   color: #fff;
@@ -30,7 +30,7 @@
 }
 .panel .grid {
   display: grid;
-  grid-template-columns: 1.65fr 1fr 1fr;
+  grid-template-columns: 1.2fr 1fr 1fr;
   gap: clamp(16px, 2vw, 28px);
 }
 .panel[id] figure { margin: 0; padding: 0; background: transparent; min-width: 0; }

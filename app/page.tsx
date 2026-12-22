@@ -530,7 +530,7 @@ export default function HomePage() {
       </section>
 
       <section id="factory-film" aria-labelledby="factory-film-title" style={{ background: '#080e19', color: '#fff', padding: 'clamp(28px, 5vw, 72px) 5%' }}>
-        <div style={{ maxWidth: 1080, margin: '0 auto' }}>
+        <div style={{ maxWidth: 1320, margin: '0 auto' }}>
           <h2 id="factory-film-title" style={{ color: '#fff', fontSize: 'clamp(26px, 4vw, 46px)', lineHeight: 1.1, margin: '0 0 12px' }}>Inside the TONTON factory</h2>
           <p style={{ color: '#d2d7df', fontSize: 16, lineHeight: 1.5, margin: '0 0 24px' }}>Follow our team from printing and stitching to final inspection in 20 seconds.</p>
           <video controls playsInline preload="none" width="1920" height="1080"

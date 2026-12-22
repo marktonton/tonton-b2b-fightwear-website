@@ -4725,3 +4725,20 @@
 .brief-extras > label { display:grid; gap:8px; margin-top:14px; }
 .brief-extras input { min-width:0; }
 .project-builder-context, .project-builder-summary { overflow-wrap:anywhere; }
+
+/* Allocate space based on the two original technical boards. */
+@media (min-width: 901px) {
+  .fight-shorts-evidence-grid { grid-template-columns: minmax(0, .715fr) minmax(0, 1fr); max-width: 1180px; margin-inline: auto; }
+  .fight-shorts-evidence-grid figure > img { aspect-ratio: auto; }
+}
+@media (min-width: 1051px) {
+  .customer-field-proof-grid:not(.is-single) { max-width: 1500px; }
+  .customer-field-proof-grid:not(.is-single) figure { grid-template-columns: 52fr 48fr; }
+  .customer-field-proof-grid:not(.is-single) figcaption { padding: clamp(18px, 1.6vw, 28px); }
+  .customer-field-proof-grid:not(.is-single) .customer-field-proof-image { min-height: 0; }
+}
+@media (min-width: 641px) and (max-width: 1050px) {
+  .customer-field-proof-grid:not(.is-single) { grid-template-columns: 1fr; }
+  .customer-field-proof-grid:not(.is-single) figure { grid-template-columns: 45fr 55fr; }
+  .customer-field-proof-image { min-height: 0; }
+}
