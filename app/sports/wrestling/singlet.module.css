@@ -22,14 +22,17 @@
 .page .cta:hover{background:#a00920}
 .wrap{padding:clamp(48px,5vw,90px) 0;scroll-margin-top:85px}
 .grid,.faq{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start}
+.gallery>a,.details a{display:block;cursor:zoom-in}
+.gallery[data-photo=true]>a>img{background:#e6e7e9}
+.details a img{aspect-ratio:4/3}
 .gallery{position:sticky;top:90px}
-.gallery>img{object-fit:contain;height:clamp(370px,40vw,660px);background:linear-gradient(146deg,#c6c7c8,#414243)}
+.gallery>a>img{object-fit:contain;height:clamp(370px,40vw,660px);background:linear-gradient(146deg,#c6c7c8,#414243)}
 .views,.options,.counts{display:flex;gap:9px;flex-wrap:wrap}
 .views{margin:10px 0}
 .page button{background:white;color:inherit;font:inherit;font-size:14px;font-weight:650;border:1px solid #c8ced1;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;padding:12px 14px}
 .page button:hover,.page button[aria-pressed=true]{border-color:#111e29;box-shadow:inset 0 0 0 1px #111e29;background:#f2f5f6}
 .views button{flex:1;padding:5px}
-.views img{width:38px}
+.views img{width:38px;height:48px;object-fit:contain}
 .options i{width:17px;height:17px;border-radius:50%}
 .panel fieldset{border:0;min-width:0;margin-bottom:24px}
 .panel legend{margin-bottom:12px;letter-spacing:.065em}
@@ -63,7 +66,7 @@
  .copy p:not(.tag){max-width:none;margin-bottom:18px;font-size:15px}
  .page .tag{font-size:10px;letter-spacing:.06em}
  .grid,.faq,.details,.process,.end{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
- .gallery{position:static}.gallery>img{height:clamp(300px,100vw,490px)}
+ .gallery{position:static}.gallery>a>img{height:clamp(300px,100vw,490px)}
  .views button{padding:4px;gap:4px}.views img{width:22px}
  .page .cta{padding:15px;gap:12px}.end{padding:35px 6% 72px}
 }

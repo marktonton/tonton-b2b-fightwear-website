@@ -19,7 +19,7 @@ export default function Singlets(){
  return <article className={s.page}>
   <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeStructuredData({'@context':'https://schema.org','@type':'Service',name:'Custom wrestling singlet manufacturing',provider:{'@type':'Organization',name:'Tontonsports (Shenzhen) Co., Ltd.',url:'https://www.tontongear.com/'},url:'https://www.tontongear.com/sports/wrestling-singlets',serviceType:'Team uniforms and private label wrestling singlets'})}}/>
   <header className={s.hero}>
-   <div className={s.visual}><img src="/wrestling/print-angle.webp" width="990" height="1238" alt="Blue and black wrestling singlet with lime binding and blue leg cuffs"/></div>
+   <div className={s.visual}><img src="/wrestling/green-front.webp" width="1162" height="1353" alt="Black and green TONTON wrestling singlet with outlined team lettering"/></div>
    <div className={s.copy}>
     <p className={s.tag}>TONTON &nbsp; / &nbsp; Teamwear manufacturing</p>
     <h1>Custom <br/>Wrestling<br/>Singlets<span>.</span></h1>
@@ -29,12 +29,12 @@ export default function Singlets(){
   </header>
   <Studio/>
   <div className={s.dark}><section className={s.wrap}>
-    <p className={s.tag}>02 &nbsp; / &nbsp; Sample review</p><h2>Check the fit in motion</h2>
+    <p className={s.tag}>02 &nbsp; / &nbsp; Sample review</p><h2>Inspect the finished singlets</h2>
     <div className={s.details}>{[
-     ['print-back','Racerback & binding','Check the edge against the shoulder in a low stance. Keep the back logo clear of the curved seam.'],
-     ['print-front','Print & fabric','Compare opacity and logo shape at full stretch. Request a swatch to confirm knit weight, recovery and hand feel.'],
-     ['black-angle','Leg opening & grip','Measure the relaxed opening and test for ride-up through a shot. Compare a self-fabric cuff with a gripper option.']
-    ].map(([pic,title,copy],i)=><div key={pic}><img loading="lazy" src={'/wrestling/'+pic+'.webp'} alt={title+' reference'} style={{objectPosition:'50% '+[5,32,98][i]+'%'}}/><h3>{title}</h3><p>{copy}</p></div>)}</div>
+     ['chevron','Back lettering & binding','The team name sits between the contrast seam and the red panel. Check the longest name on the smallest size and test the sky-blue binding in a low stance.'],
+     ['mesh','Mesh gusset & stitching','Follow the seam from the striped leg band along the blue mesh insert. On your sample, stretch the join and check for puckering or rubbing during a shot.'],
+     ['stars','Panel print & leg bands','Compare the star panel and red binding against your color proof. Check both leg bands for even width and test for ride-up during a squat.']
+    ].map(([pic,title,copy])=><div key={pic}><a href={'/wrestling/'+pic+'.webp'} target="_blank" rel="noopener" aria-label={'Enlarge '+title}><img loading="lazy" src={'/wrestling/'+pic+'.webp'} alt={title+' on a photographed wrestling singlet'}/></a><h3>{title}</h3><p>{copy}</p></div>)}</div>
     <a className={s.line} href="/size-guide">Open the size guide →</a>
   </section></div>
   <section id="factory-review" className={s.wrap}>
