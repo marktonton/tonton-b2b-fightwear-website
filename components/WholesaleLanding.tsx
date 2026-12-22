@@ -1,3 +1,4 @@
+import WholesaleHero from './WholesaleHero';
 import { wholesaleLandings, type WholesaleSlug } from '../lib/wholesale-landing';
 import { services } from '../lib/sports';
 import { serializeStructuredData } from '../lib/structured-data';
@@ -14,7 +15,7 @@ export default function WholesaleLanding({slug}:{slug:WholesaleSlug}) {
       {'@context':'https://schema.org','@type':'FAQPage',mainEntity:c.faqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))},
       {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:SITE_URL},{'@type':'ListItem',position:2,name:'By sport',item:SITE_URL+'/sports'},{'@type':'ListItem',position:3,name:c.product,item:url}]}
     ])}}/>
-    <header className="wholesale-hero"><div><p className="wholesale-kicker">TONTON / OEM &amp; ODM MANUFACTURING</p><h1>{c.heading}</h1><p>{c.intro}</p><a href="#customize" className="wholesale-cta">Customize your garment ↓</a></div><img src={c.styles[0].image} alt={c.product+' design reference'} width={800} height={800} fetchPriority="high"/></header>
+    <header className="wholesale-hero"><div><p className="wholesale-kicker">TONTON / OEM &amp; ODM MANUFACTURING</p><h1>{c.heading}</h1><p>{c.intro}</p><a href="#customize" className="wholesale-cta">Customize your garment ↓</a></div><WholesaleHero slug={slug} fallback={c.styles[0].image} name={c.product}/></header>
     <section className="wholesale-facts" aria-label="TONTON manufacturing facts">{[['2004','Established'],['30+','Designers'],['200+','Employees'],['100,000 pcs','Monthly factory capacity']].map(([n,label])=><div key={label}><strong>{n}</strong><span>{label}</span></div>)}</section>
     <WholesaleConfigurator slug={slug}/>
     <section className="wholesale-wrap wholesale-spec"><h2>Technical specification &amp; sample approval</h2><table><caption>Development reference — final specification is confirmed in writing.</caption><tbody>{c.specs.map(([k,v])=><tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody></table><nav className="wholesale-links"><a href="/size-guide">Size Guide Center →</a><a href="/resources/custom-fightwear-sampling-moq">Sampling &amp; MOQ →</a><a href="/downloads/tonton-fabric-construction-selection-guide-v1.pdf">Download fabric &amp; construction guide (PDF) ↓</a></nav></section>
