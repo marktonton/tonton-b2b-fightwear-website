@@ -1,4 +1,5 @@
 import ProductWorkshop from './ProductWorkshop';
+import productsData from '../../../data/products.json';
 import BuyerFitSpecification from '../../../components/BuyerFitSpecification';
 import Link from 'next/link';
 import ProductLandingLinks from '../../../components/ProductLandingLinks';
@@ -48,7 +49,7 @@ export default function TrainingShortsLanding({ product }: { product: Product })
             {content.features.map((feature) => <li key={feature}>{feature}</li>)}
           </ul>
           <div className="rg-hero-actions">
-            <Link className="rg-btn-primary" href={{ pathname: '/project-builder', query: { product: builderProduct, reference: product.name, source: 'product-page' } }}>Build This Product Brief</Link>
+            <Link className="rg-btn-primary" href={{ pathname: '/project-builder', query: { product: builderProduct, reference: product.name, source: 'product-page' } }}>{isMmaFightShorts ? 'Request a Custom Quote' : 'Build This Product Brief'}</Link>
             <a className="rg-btn-secondary" href="#construction">Review Construction</a>
           </div>
         </div>
@@ -70,6 +71,18 @@ export default function TrainingShortsLanding({ product }: { product: Product })
           {content.benefits.map((item, index) => <article key={item.title}><span>{String(index + 1).padStart(2, '0')}</span><h3>{item.title}</h3><p>{item.copy}</p></article>)}
         </div>
       </section>
+
+      {isMmaFightShorts && <section className="gs-benefits-section" aria-labelledby="compare-fight-cuts">
+        <div className="rg-section-heading"><h2 id="compare-fight-cuts">Compare custom fight shorts by construction</h2><p>Choose a cut before quoting. Each reference has a different shell, liner or side opening; confirm measurements and fabric on the specific sample.</p></div>
+        <div className="rg-detail-grid">
+          {[
+            ['custom-logo-shorts','Short MMA trunks','Short outer shell; separate compression layer.'],
+            ['high-split-grappling-shorts','High-split 2-in-1 shorts','High side split with attached compression liner.'],
+            ['pro-mma-shorts-07','Side-split fight shorts','Compare coverage, side opening and waistband fit.']
+          ].map(([id,title,copy])=>{const item=productsData.products.find(p=>p.id===id)!;return <article key={id}><div className="rg-detail-image" style={{aspectRatio:'1 / 1',background:'#f3f3f1'}}><img src={resolveImage(item.image)} alt={title+' product reference'} loading="lazy" style={{objectFit:'contain'}}/></div><div className="rg-detail-copy"><h3>{title}</h3><p>{copy}</p>{id===product.id?<strong>Current product</strong>:<Link href={'/products/'+id}><u>View construction →</u></Link>}</div></article>})}
+        </div>
+        <p style={{marginTop:'1.5rem'}}>Planning a matching collection? <Link href="/customization/sublimated-rash-guards"><u>Pair your shorts with custom BJJ rash guards</u></Link>. Use the <Link href="/size-guide"><u>Size Guide Center</u></Link> to record your roster, or <Link href="/solutions/private-label-fightwear"><u>develop your private label range</u></Link>.</p>
+      </section>}
 
       <section className="rg-fit-section" id="construction">
         <div><p className="rg-eyebrow">Material &amp; Construction</p><h2>Confirm the construction before bulk production</h2></div>

@@ -27,7 +27,7 @@ export default function Studio(){
       <p>Design references only. Your cut, trim and artwork will be shown on a separate proof.</p>
     </div>
     <div className={s.panel}>
-     <Options label="01  /  Design reference" choices={looks} value={style} change={i=>{setStyle(i);setBrand(i);setEdge(i)}}/>
+     <Options label="01  /  Design reference" choices={looks} value={style} change={setStyle}/>
      <Options label="02  /  Neckline & armholes" choices={cuts} value={cut} change={setCut}/>
      <Options label="03  /  Trim" choices={edges} value={edge} change={setEdge}/>
      <Options label="04  /  Branding" choices={brands} value={brand} change={setBrand}/>

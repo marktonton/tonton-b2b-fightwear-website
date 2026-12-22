@@ -25,10 +25,10 @@ type LandingContent = {
 export const TRAINING_SHORTS_LANDING_CONTENT: Record<TrainingShortsProductId, LandingContent> = {
   'custom-logo-shorts': {
     seoTitle: 'Custom MMA Trunks & Fight Shorts Manufacturer | TONTON',
-    seoDescription: 'Order custom MMA trunks for your gym or private label. Compare the short cut, waist patch and leg print. Request a sample and a quote from 10 pieces.',
+    seoDescription: 'Order custom MMA trunks and fight shorts for gyms or private labels. Compare short outer-shell and lined cuts, approve branding and request a bulk quote.',
     eyebrow: 'CUSTOM MMA FIGHT SHORTS',
     headline: 'Custom MMA Trunks & Fight Shorts',
-    intro: 'Short, mobility-focused outer fight shorts for MMA, BJJ, Sanda, boxing and functional combat training, with a broad elastic waist, articulated front-crotch construction and reinforced contrast stitching.',
+    intro: 'TONTON develops custom MMA trunks for gyms, fight teams and private-label brands. This short outer-shell style has a broad elastic waist, articulated front-crotch construction and reinforced contrast stitching. Specify your colors, waist patch, leg logo and sizes for a bulk quote.',
     specs: [
       ['MOQ', 'From 10 pieces'],
       ['Short cut', 'Athlete mobility'],

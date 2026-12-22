@@ -17,8 +17,8 @@ function getStyle(slug:string) { return sports.find(item => item.slug === slug) 
 export function generateMetadata({params}: Props) {
   const item = getStyle(params.slug);
   if(item.slug === 'wrestling-singlets') return withPageSocialMetadata({
-    title:{absolute:'Custom Wrestling Singlets for Teams & Brands | TONTON'},
-    description:'Design custom wrestling singlets for clubs, schools and private labels. Compare front and back views, specify trim and artwork, and request an adult or youth team quote.',
+    title:{absolute:'Custom Wrestling Singlets Manufacturer for Teams | TONTON'},
+    description:'Custom wrestling singlets for schools, clubs and brands. Compare adult and youth fits, full sublimation, trim and team sizing. Request a factory quote.',
     alternates:{canonical:'/sports/wrestling-singlets'},
     openGraph:{images:[{url:'https://www.tontongear.com/wrestling/print-angle.webp',alt:'Wrestling singlet design reference'}]},
   });

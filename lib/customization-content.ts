@@ -45,7 +45,7 @@ export type CustomizationPageContent = {
 
 export const customizationPageContent: Record<string, CustomizationPageContent> = {
   'sublimated-rash-guards': {
-    seoDescription: 'Compare short and long sleeve BJJ rash guards, flatlock seams and optional grip hems. Request a private label sample with your logo, colors and neck label.',
+    seoDescription: 'Custom BJJ rash guards for academies, fightwear brands and wholesale buyers. Compare sleeve lengths, 220 GSM fabric options, printing and private label services.',
     quickAnswerQuestion: 'Does TONTON manufacture custom rash guards for brands and academies?',
     quickAnswer: 'TONTON is a custom rash guard manufacturer supporting BJJ academies, MMA gyms and private-label brands. Review short or long sleeves, sublimation artwork, labels, fabric, flatlock seams and optional silicone hem grip. Selected projects start from 10 pieces; confirm MOQ by style, design and colorway, size allocation and physical sample approval before bulk production.',
     kicker: 'CUSTOM SUBLIMATED RASH GUARD MANUFACTURER',

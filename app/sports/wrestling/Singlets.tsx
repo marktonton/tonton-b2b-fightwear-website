@@ -43,6 +43,20 @@ export default function Singlets(){
     <div className={s.process}>{steps.map(([file,title,body],i)=><div key={file}><img loading="lazy" src={'/assets/process/'+file+'.webp'} alt={'TONTON workshop — '+title}/><h3><span>0{i+1}</span> {title}</h3><p>{body}</p></div>)}</div>
     <a className={s.line} href="/factory">Tour our factory →</a>
   </section>
+  <section id="team-order" className={s.wrap+' '+s.order}>
+    <h2>Custom wrestling uniforms for teams &amp; brands</h2>
+    <p>Choose the intended fit before developing the artwork. The two renders in the studio are design references, not separate men's, women's or youth pattern approvals.</p>
+    <div className={s.fitChoices}>
+      <article><h3>Men's wrestling singlets</h3><p>Compare neckline, back coverage and torso length against your team’s existing adult fit. Approve the leg opening in a wrestling stance.</p><a className={s.line} href="#customize">Choose your design →</a></article>
+      <article><h3>Women's wrestling singlets</h3><p>Provide a women's fit reference and preferred neckline, armhole and chest coverage. Confirm a dedicated pattern and size run before production.</p><a className={s.line} href="/sports/womens-fightwear">Explore women's fightwear →</a></article>
+      <article><h3>Youth wrestling singlets</h3><p>Group school or club wrestlers by youth size and torso measurement, rather than scaling down the adult pattern automatically.</p><a className={s.line} href="/resources/custom-fightwear-size-quantity-planning#quantity-planner">Plan youth quantities →</a></article>
+      <article><h3>Freestyle &amp; Greco-Roman</h3><p>Send the event’s current uniform requirements, approved colors and logo placement. Confirm eligibility and fit with your organizer before production.</p><a className={s.line} href="#customize">Specify your cut →</a></article>
+    </div>
+    <div className={s.orderBottom}>
+      <div><h3>Prepare a bulk or private label order</h3><p>Send quantities by design, adult/youth size breakdown, team crest, destination and target delivery date. Confirm the knit weight, stretch recovery, print and binding on an approved sample. Selected projects start from 10 pieces; the minimum is confirmed per design and color.</p><p className={s.orderLinks}><a href="/size-guide">Size Guide Center</a><a href="/solutions/private-label-fightwear">Private label manufacturing</a><a href="/resources/custom-fightwear-sampling-moq">Sampling &amp; MOQ</a></p></div>
+      <a className={s.cta} href="#customize">Request a team quote <span>↑</span></a>
+    </div>
+  </section>
   <section className={s.wrap+' '+s.faq}>
     <div><p className={s.tag}>04 &nbsp; / &nbsp; Ordering</p><h2>Team order FAQ</h2><a className={s.line} href="/resources/custom-fightwear-size-quantity-planning#quantity-planner">Plan quantities by size →</a></div>
     <div>{questions.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
