@@ -20,7 +20,7 @@ export function generateMetadata({params}: Props) {
     title:{absolute:'Custom Wrestling Singlets for Teams & Brands | TONTON'},
     description:'Design custom wrestling singlets for clubs, schools and private labels. Compare front and back views, specify trim and artwork, and request an adult or youth team quote.',
     alternates:{canonical:'/sports/wrestling-singlets'},
-    openGraph:{images:[{url:'https://www.tontongear.com/wrestling/green-front.webp',alt:'Black and green TONTON wrestling singlet'}]},
+    openGraph:{images:[{url:'https://www.tontongear.com/wrestling/print-angle.webp',alt:'Wrestling singlet design reference'}]},
   });
   return withPageSocialMetadata({
     title:{absolute: (item.name.startsWith('Custom ') ? '' : 'Custom ') + item.name + ' | TONTON OEM & Private Label'},
