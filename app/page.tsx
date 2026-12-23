@@ -307,7 +307,7 @@ export default function HomePage() {
             <p>START WITH YOUR PRODUCT</p>
             <h2 id="custom-entry-title">Custom rash guards, grappling shorts and training shorts</h2>
           </div>
-          <p>Compare sample designs, fabrics and construction. Choose a style, then send your logo, size breakdown and target quantity for a private label quote.</p>
+          <p>Compare sample designs, fabrics and construction. Send your logo and quantities for a private label quote. Outfitting a wrestling team? <a style={{textDecoration:'underline',fontWeight:700}} href="/sports/wrestling-singlets">Design custom wrestling singlets →</a></p>
         </header>
 
         <div className="custom-entry-grid">

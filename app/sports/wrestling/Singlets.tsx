@@ -9,6 +9,7 @@ const steps=[
  ['03-stitching-size-inspection','Inspection & packing','Compare the finished measurements with your approved sample. Sort garments by size and verify the roster before packing.']
 ];
 const questions=[
+ ['Can we order custom wrestling singlets with names?', 'Yes. List the exact printed name, size and color for each singlet. For a two-color set, specify whether each athlete needs both colors. Check spelling and placement on the smallest youth size before approving the proof.'],
  ['Can I order adult and youth wrestling singlets together?', 'List each group separately. Send the chest, hip and torso measurements for each fit. We will confirm whether the patterns can share a minimum and where separate samples are needed.'],
  ['What is the minimum order and sample time?', 'Selected TONTON projects start at 10 pieces. We confirm the minimum for each singlet design and colorway. The usual sample target is 3–7 days after specifications and usable artwork are confirmed. Bulk timing and shipping are quoted separately.'],
  ['Can you develop a private label range?', 'Yes. Send a fit sample or measurement chart, label artwork, size codes and packaging instructions. Ask for garment, labeling and packing costs separately so you can compare quantities.'],
@@ -23,7 +24,7 @@ export default function Singlets(){
    <div className={s.copy}>
     <p className={s.tag}>TONTON &nbsp; / &nbsp; Teamwear manufacturing</p>
     <h1>Custom <br/>Wrestling<br/>Singlets<span>.</span></h1>
-    <p>From your club crest to a full team order. Develop adult and youth fits, custom graphics and private labels with our factory.</p>
+    <p>Choose adult and youth fits, add your club crest and athlete names, then send your team quantities for a factory quote.</p>
     <a className={s.cta} href="#customize">Customize your singlet <span>↓</span></a>
    </div>
   </header>
@@ -61,7 +62,7 @@ export default function Singlets(){
     <div><p className={s.tag}>04 &nbsp; / &nbsp; Ordering</p><h2>Team order FAQ</h2><a className={s.line} href="/resources/custom-fightwear-size-quantity-planning#quantity-planner">Plan quantities by size →</a></div>
     <div>{questions.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
   </section>
-  <section className={s.wrap}><h2>Team and private-label order resources</h2><p>Confirm fabric weight, neckline, fit, print layout, team quantities and any event-specific uniform requirements on your approved sample.</p><p className={s.orderLinks}><a href="/downloads/tonton-sample-approval-checklist-v1.pdf">Sample approval checklist (PDF)</a><a href="/factory/digital-sublimation-printing">Sublimation workshop</a><a href="/project-builder?product=Wrestling%20Singlets&amp;source=wrestling-guide">Request a wholesale quote</a></p></section>
+  <section className={s.wrap}><h2>Plan a two-color wrestling team order</h2><p>For 18 adult and 6 youth wrestlers who each need a red and a blue singlet, request 48 pieces. List 18 adult and 6 youth sizes for each color. Ask us to confirm minimums separately for each fit and color before you finalize the roster.</p><p className={s.orderLinks}><a href="/sports/custom-teamwear">Custom teamwear</a><a href="/resources/prepare-artwork-for-sublimation">Prepare your club artwork</a><a href="/downloads/tonton-sample-approval-checklist-v1.pdf">Sample approval checklist (PDF)</a><a href="/factory/digital-sublimation-printing">Sublimation workshop</a><a href="/project-builder?product=Wrestling%20Singlets&amp;source=wrestling-guide">Request a wholesale quote</a></p></section>
   <footer className={s.end}><h2>Ready to brief our team?</h2><a className={s.cta} href="#customize">Review your choices <span>↑</span></a></footer>
  </article>
 }

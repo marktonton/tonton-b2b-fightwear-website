@@ -99,20 +99,25 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const seoTitles: Record<string, string> = {
     'sublimated-rash-guards': 'Custom BJJ Rash Guards Manufacturer & Wholesale | TONTON',
     'sublimated-training-shorts': 'Custom Training Shorts Manufacturer | Private Label | TONTON',
-    'sublimated-bjj-mma-shorts': 'Custom MMA & Grappling Shorts Manufacturer | TONTON',
+    'sublimated-bjj-mma-shorts': 'Custom MMA Shorts & Fight Shorts Manufacturer | TONTON',
   };
   const title = seoTitles[category.id] ?? `${category.name} Customization | TONTON Sportswear`;
+  const description = category.id === 'sublimated-rash-guards'
+    ? 'Order custom BJJ rash guards for academies and private labels. Compare sleeve lengths, rank colors and 220 GSM stretch fabric, then request bulk pricing.'
+    : category.id === 'sublimated-bjj-mma-shorts'
+      ? 'Design custom MMA shorts for your gym or brand. Compare side splits, stretch fabrics and optional compression liners. Request a sample and bulk pricing.'
+      : content.seoDescription;
   const socialImage = category.id === 'sublimated-bjj-mma-shorts'
     ? `${SITE_URL}${content.heroImage}`
     : resolveImage(content.heroImage);
   return withPageSocialMetadata({
     title: { absolute: title },
-    description: content.seoDescription,
+    description,
     alternates: { canonical: `${SITE_URL}/customization/${category.id}` },
     robots: { index: true, follow: true },
     openGraph: {
       title,
-      description: content.seoDescription,
+      description,
       url: `${SITE_URL}/customization/${category.id}`,
       type: 'website',
       images: [{ url: socialImage, alt: content.heroAlt }],
@@ -120,7 +125,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
     twitter: {
       card: 'summary_large_image',
       title,
-      description: content.seoDescription,
+      description,
       images: [socialImage],
     },
   });
@@ -265,10 +270,10 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
               <Link href="/">Home</Link><span>/</span><Link href="/collections">Customization</Link><span>/</span><span>{category.name}</span>
             </nav>
             <p className="customization-kicker">{content.kicker}</p>
-            <h1>{isRashGuardPage ? 'Custom BJJ Rash Guard Manufacturer' : isTrainingShortsPage ? 'Custom Training Shorts Manufacturer' : isFightShortsPage ? 'Custom MMA & Grappling Shorts Manufacturer' : `Custom ${category.name}`}</h1>
+            <h1>{isRashGuardPage ? 'Custom BJJ Rash Guards for Teams & Brands' : isTrainingShortsPage ? 'Custom Training Shorts Manufacturer' : isFightShortsPage ? 'Custom MMA Shorts for Fight Teams & Brands' : `Custom ${category.name}`}</h1>
             <p className="customization-hero-lead">{content.heroLead}</p>
             <div className="customization-hero-actions">
-              <Link className="customization-button customization-button-red" href={builderHref}>Request a Custom Quote <span aria-hidden="true">→</span></Link>
+              <Link className="customization-button customization-button-red" href={builderHref}>{isRashGuardPage ? 'Get a Rash Guard Quote' : isFightShortsPage ? 'Get an MMA Shorts Quote' : 'Request a Custom Quote'} <span aria-hidden="true">→</span></Link>
               <Link className="customization-text-link" href="#factory-review">See Factory &amp; Sample Checks <span aria-hidden="true">→</span></Link>
             </div>
           </div>
@@ -698,8 +703,13 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
       <section className="customization-related">
         <div className="customization-shell customization-related-inner">
           <p className="customization-kicker customization-kicker-light">EXPLORE RELATED CUSTOMIZATION</p>
-          <h2>Build a coordinated product range.</h2>
+          <h2>{isRashGuardPage ? 'Order matching no-gi sets for your academy' : isFightShortsPage ? 'Choose a top for your custom MMA trunks' : 'Build a coordinated product range.'}</h2>
+          {isRashGuardPage && <p>For a 24-person academy order, send separate size counts for tops and shorts. A medium rash guard may pair with large shorts. Mark the sleeve color by rank and confirm which athletes need a second top.</p>}
+          {isFightShortsPage && <p>For a team kit, mark the sponsor position on both the shorts and the rash guard. Check the layout with the shirt untucked so its hem does not cover the sponsor on the waistband.</p>}
           <div className="customization-related-links">
+            {isRashGuardPage && <Link href="/blog/how-to-choose-fabric-for-custom-rash-guards">Compare rash guard fabrics →</Link>}
+            {isFightShortsPage && <Link href="/blog/custom-mma-bjj-fightwear-sizing-guide">Check fightwear sizing →</Link>}
+            <Link href="/sports/wrestling-singlets">Custom wrestling singlets →</Link>
             {customizationCategories.filter((item) => item.id !== category.id).map((item) => (
               <Link href={`/customization/${item.id}`} key={item.id}>{item.name}<span aria-hidden="true">→</span></Link>
             ))}
