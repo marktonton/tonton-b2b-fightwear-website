@@ -4,11 +4,19 @@ import {useState,useRef} from 'react';
 const data=[['YXS','25.5-26','23.5-24','27-28','23.5',''],['YS','26-27','24-25.5','28-29.5','24.5','40-60'],['YM','27-29.5','25.5-27','29.5-31.5','25.5','60-75'],['YL','29.5-32','27-28','31.5-33.5','26.5','75-90'],['AXS','32-35','28-29','33.5-35','27.5','90-110'],['AS','35-37.5','29-32','35-37.5','29.5','110-130'],['AM','37.5-41','32-35','37.5-41','30.5','130-155'],['AL','41-44','35-38','41-44','31.5','155-185'],['AXL','44-48.5','38-43','44-47','33','185-225'],['A2XL','48.5-53.5','43-47.5','47-50.5','34','225-275'],['A3XL','53.5-58','47.5-52.5','50.5-53.5','35','275+']];
 export default function Camo(){
  const [q,setQ]=useState<number[]>(()=>data.map(()=>0));
- const [back,setBack]=useState(false), [metric,setMetric]=useState(false), [local,setLocal]=useState(false);
+ const [slide,select]=useState(0), [metric,setMetric]=useState(false), [local,setLocal]=useState(false);
  const dialog=useRef<HTMLDialogElement>(null);
  const base=(local?'/ws001/':'https://assets.tontongear.com/assets/wrestling/tt-ws-001/');
- const src=base+(back?'back':'front')+'.webp';
- const alt=back?'Racerback with vertical gold TONTON SPORTS lettering':'Black camo wrestling singlet with gold chest lettering';
+ const labels=['Front','Back','Size chart'];
+ const media=(i:number)=>i<2?<img width="1086" height="1448" src={base+(i?'back':'front')+'.webp'} onError={()=>setLocal(true)} alt={i?'Black camo racerback with vertical gold TONTON SPORTS lettering':'Black camo singlet front with gold TONTON chest lettering'}/>:
+ <svg viewBox="0 0 480 640" role="img" aria-label="Men’s singlet size chart in inches and pounds" fill="#122431" fontFamily="Arial" fontSize="13">
+ <rect width="480" height="640" fill="white"/><text x="20" y="36" fontSize="21" fontWeight="bold">Men’s singlet sizing</text><text x="460" y="36" textAnchor="end">TONTON SPORTS</text>
+ <path d="M189 66h18q33 117 66 0h18q-2 71 17 84l12 121h-63q-17-95-34 0h-63l12-121q19-13 17-84Z" fill="#edf1f3" stroke="#162938" strokeWidth="2"/>
+ <path d="M173 154H366M168 188H366M165 220H366M135 66V271M127 66h16M127 271h16" stroke="#bd112c" strokeDasharray="4 2"/>
+ <text x="372" y="158">Chest</text><text x="372" y="192">Waist</text><text x="372" y="224">Hips</text><text x="78" y="170">Length</text>
+ <text x="12" y="302">TD-1100   /   Inches · Approx. weight in lb</text>
+ {[['Size','Chest','Waist','Hips','Length','Weight'],...data].map((row,j)=><g key={j} transform={'translate(0 '+(313+j*24)+')'}><rect width="480" height="24" fill={j?j%2?'white':'#eef2f4':'#142431'}/>{row.map((s,k)=><text key={k} x={40+k*80} y="17" textAnchor="middle" fill={j?'#142431':'white'}>{s||'Confirm'}</text>)}</g>)}
+ <text x="12" y="625">Tolerance ±1 inch · Confirm YXS weight with the factory.</text></svg>;
  const total=q.reduce((a,b)=>a+b,0);
  const list=q.map((v,i)=>v?data[i][0]+' × '+v:'').filter(Boolean).join(', ');
  const message=encodeURIComponent('Please quote TT-WS-001 black camo wrestling singlets. '+(total?total+' pcs, '+list:'Quantity to confirm.')+' Please include MOQ, sampling and bulk lead time.');
@@ -19,28 +27,41 @@ export default function Camo(){
 #ws001 .hero h1{font-size:clamp(36px,3.35vw,54px);color:#101c26}
 #ws001 .hero p,#ws001 .hero dd{color:#304354}
 #ws001 .hero dt,#ws001 .hero small{color:#111d26}
-#ws001 .views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-#ws001 .views button{padding:0;background:#f1f3f5;border:1px solid #d8dfe4;color:#152635;cursor:zoom-in;overflow:hidden}
-#ws001 .views button img{width:100%;height:auto;max-height:none;display:block}
-#ws001 .views button span{display:flex;justify-content:space-between;padding:14px;font:700 14px Arial}
-#ws001 .views button:hover,#ws001 .views button:focus-visible{border-color:#ce1230}
+#ws001 .gallery{display:grid;grid-template-columns:16% 81%;gap:3%}
+#ws001 .rail button{display:block;width:100%;padding:0;margin-bottom:10px;font-size:12px}
+#ws001 .rail span{display:block;padding:7px 0}
+#ws001 .rail button[aria-pressed=true]{border-color:#101c26}
+#ws001 .gallery img,#ws001 .gallery svg,#ws001 dialog svg{display:block;width:100%;height:auto;max-height:none;aspect-ratio:3/4}
+#ws001 .stage{position:relative;align-self:start;border:1px solid #e3e6e9;line-height:0}
+#ws001 .stage>button:not(.zoom),#ws001 .zoom span{position:absolute;top:50%;transform:translateY(-50%);left:1%;background:#ffffffe6;color:#101c26;border:0;border-radius:50%;width:40px;height:40px;padding:0;font:22px/40px Arial}
+#ws001 .stage>button:last-child,#ws001 .zoom span{left:auto;right:1%}
+#ws001 .zoom span{top:10px;transform:none}
+#ws001 .artwork h2,#ws001 #quote h2{font-style:italic;text-transform:uppercase}
+#ws001 .artwork ul{padding-left:20px;font-weight:bold;font-style:italic}
+#ws001 .artwork li{margin:18px 0;padding-left:6px}
+#ws001 .artwork li::marker{color:#ce1230}
+#ws001 .artwork img{aspect-ratio:4/3;object-fit:cover}
+#ws001 #quote{max-width:1210px;margin:0 auto 5vw;text-align:center;padding:5% 4%;background:linear-gradient(#06111dcc,#06111ddd),url(/assets/process/04-smart-hanging-line.webp) center/cover,#101c26}
+#ws001 #quote p{margin:12px auto;color:white}
+#ws001 #quote nav{justify-content:center;margin-top:28px}
+#ws001 #quote .wsbtn{background:white;color:#101c26;border-radius:40px}
 #ws001 .pale article img{width:100%;aspect-ratio:3/2;object-fit:cover}
 #ws001 dialog{background:#fff;color:#101c26}
 #ws001 dialog img{object-fit:contain;max-height:81vh}
 #ws001 .wsbtn{background:#bd112c;color:white}
-@media(max-width:900px){#ws001 .hero{grid-template-columns:1fr;gap:20px}#ws001 .views button span{padding:10px}#ws001 .views{max-width:650px;margin:auto}}
+@media(max-width:900px){#ws001 .hero{grid-template-columns:1fr;gap:20px}#ws001 .gallery{max-width:610px;margin:auto}}
+@media(max-width:600px){#ws001 .gallery{display:flex;flex-direction:column;gap:10px}#ws001 .stage{width:100%;order:-1}#ws001 .rail{display:flex;gap:10px}#ws001 .rail button{width:22%;margin:0}#ws001 #quote{padding:40px 6%}}
 `}</style>
 <a style={{display:'block',margin:'22px 5% 0'}} href="/sports/wrestling-singlets">← Custom wrestling singlets</a>
-<section className="pair hero"><div><div className="views">{['Front','Back'].map((side,i)=>
-  <button key={side} type="button" aria-label={'Enlarge '+side+' view'} onClick={()=>{setBack(i===1);dialog.current?.showModal()}}>
-    <img width="1086" height="1448" src={base+side.toLowerCase()+'.webp'} alt={i?'Black camo racerback with vertical gold TONTON SPORTS lettering':'Black camo singlet front with gold TONTON chest lettering'} onError={()=>setLocal(true)}/>
-    <span>{side}<b aria-hidden="true">＋</b></span>
-  </button>)}</div><nav><a href="#sizes">Size chart ↓</a><a href="#quote">Request a quote ↓</a></nav></div>
+<section className="pair hero"><div><div className="gallery">
+ <div className="rail">{labels.map((label,i)=><button key={label} aria-pressed={slide===i} onClick={()=>select(i)}>{media(i)}<span>{label}</span></button>)}</div>
+ <div className="stage"><button className="zoom" aria-label={'Enlarge '+labels[slide]} onClick={()=>dialog.current?.showModal()}>{media(slide)}<span>＋</span></button>
+ <button aria-label="Previous image" onClick={()=>select((slide+2)%3)}>←</button><button aria-label="Next image" onClick={()=>select((slide+1)%3)}>→</button></div></div><nav><a href="#sizes">Size chart ↓</a><a href="#quote">Request a quote ↓</a></nav></div>
 <div><small>TEAM ORDERS　 /　 TT-WS-001</small><h1>Custom Black Camo Wrestling Singlet</h1><p>Give your club crest a clear space on the black chest panel. Olive and sand brushstrokes carry the design down the legs, with room for a vertical team mark on the racerback.</p>
 <dl><dt>Fabric</dt><dd>88% micro polyester / 12% spandex</dd><dt>Fit</dt><dd>Compression · Youth YXS–YL and adult AXS–A3XL (men’s chart)</dd><dt>Construction</dt><dd>Reinforced flatlock stitching and close-fitting leg openings</dd><dt>Decoration</dt><dd>Full sublimation · Custom colors and logos</dd><dt>Bulk orders</dt><dd>Minimums and lead times confirmed by design, color and quantity</dd></dl>
-<nav><a className="wsbtn" href="#sizes">Plan team quantities ↓</a><a href="#quote">Request a sample</a></nav></div></section><dialog ref={dialog}><button onClick={()=>dialog.current?.close()}>Close ×</button><img src={src} alt={alt}/></dialog>
+<nav><a className="wsbtn" href="#sizes">Plan team quantities ↓</a><a href="#quote">Request a sample</a></nav></div></section><dialog ref={dialog}><button onClick={()=>dialog.current?.close()}>Close ×</button>{media(slide)}</dialog>
 <div className="stats"><div><b>2004</b>Established</div><div><b>30+</b>Designers</div><div><b>200+</b>Employees</div><div><b>100,000</b>Pieces per month · Factory capacity</div></div>
-<section className="pair"><div><small>01　 /　 ARTWORK &amp; FIT</small><h2>Where will your crest sit?</h2><p>Send a vector logo or a clear reference. Our Shenzhen team can lay out a chest crest, vertical back name and thigh emblem. Check the longest name on the smallest size so it clears the curved armholes.</p><p>For a private label order, include neck branding, care label language and packing instructions with your artwork.</p><a href="/resources/prepare-artwork-for-sublimation">Prepare your artwork →</a></div><figure><img src="/assets/process/01-project-brief-design.webp" alt="TONTON design team preparing artwork at workstations"/><figcaption>TONTON design team　 /　Artwork preparation</figcaption></figure></section>
+<section className="pair artwork"><div><small>01　 /　 ARTWORK &amp; FIT</small><h2>Where will your crest sit?</h2><p>Send a vector logo or a clear reference. Our Shenzhen team can lay out your artwork before sampling.</p><ul><li>Chest crest and thigh emblem</li><li>Vertical back name checked against the smallest size</li><li>Private labels, care instructions and packaging</li></ul><a href="/resources/prepare-artwork-for-sublimation">Prepare your artwork →</a></div><figure><img src="/assets/process/01-project-brief-design.webp" alt="TONTON design team preparing artwork at workstations"/><figcaption>TONTON design team　 /　Artwork preparation</figcaption></figure></section>
 <section className="dark grid"><img src="/assets/process/02-sublimation-printing.webp" alt="Digital sublimation printer at TONTON"/><div><small>02　 /　 MATERIAL &amp; PRINT</small><h2>Check the print under stretch</h2><p>The lightweight 88/12 knit stretches in four directions and wicks moisture for quick drying. The sublimated graphics have no raised surface layer. Ask for a printed swatch to compare the dark camo at rest and under tension.</p><p>On the fit sample, squat and shoot to check thigh compression and leg opening comfort. Run a finger along the flatlock seams to check for rough edges.</p><strong>Care　 /　Machine wash cold. Hang to dry.</strong></div></section>
 <section id="sizes"><small>03　 /　 TEAM SIZING</small><h2>Build your size breakdown</h2><p>Measure around the fullest chest and hips and the narrowest waist. Keep the tape level. Measure length from the top of the shoulder to the hem. Use weight as a secondary guide.</p><div className="bar"><div><button aria-pressed={!metric} onClick={()=>setMetric(false)}>Inches / lb</button><button aria-pressed={metric} onClick={()=>setMetric(true)}>CM / kg</button></div><strong aria-live="polite">{total} pcs</strong></div>
 <div className="scroll"><table><thead><tr><th>Size</th><th>Qty</th><th>Chest</th><th>Waist</th><th>Hips</th><th>Length</th><th>Approx. weight</th></tr></thead><tbody>{data.map(([size,...cells],i)=><tr key={size}><th scope="row">{size}</th><td><input type="number" min="0" max="99999" aria-label={size+' quantity'} value={q[i]||''} placeholder="0" onChange={e=>{const n=Math.min(99999,Math.max(0,Math.floor(Number(e.target.value)||0)));setQ(prev=>prev.map((a,j)=>j===i?n:a))}}/></td>{cells.map((v,j)=><td key={j}>{v?v.replace(/[0-9.]+/g,n=>metric?String(Math.round(Number(n)*(j===4?0.45359237:2.54)*10)/10):n).replace('-','–'):<em>Confirm</em>}</td>)}</tr>)}</tbody></table></div>
