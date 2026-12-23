@@ -26,7 +26,7 @@ async function build(){
  const source=image.replace(/^https:\/\/assets\.tontongear\.com\//,'').replace(/^\//,'');
  const local='public/'+source;
  const input=!image.startsWith('https:')&&fs.existsSync(local)?fs.readFileSync(local):await download('https://assets.tontongear.com/'+source);
- const name=id+'-'+crypto.createHash('sha256').update(input).update('edge2').digest('hex').slice(0,12)+'.webp';
+ const name=id+'-'+crypto.createHash('sha256').update(input).update(id.startsWith('ice-mesh')?'edge3':'edge2').digest('hex').slice(0,12)+'.webp';
  if(!fs.existsSync(cache+'/'+name)){
  let raw=await sharp(input).rotate().flatten({background:'#fff'}).toColourspace('srgb').resize(1100,1350,{fit:'inside',withoutEnlargement:true}).png().toBuffer();
  const meta=await sharp(raw).metadata();
@@ -55,6 +55,11 @@ async function build(){
  }
  const cut=await sharp(raw).joinChannel(alpha,{raw:{width,height,channels:1}}).png().toBuffer();
  let trimmed=await sharp(cut).trim({threshold:8}).png().toBuffer();
+ if(id==='ice-mesh-silicone-grip-rash-guard'){
+ const m=await sharp(trimmed).metadata();
+ const outline=Buffer.from(`<svg width="${m.width}" height="${m.height}" viewBox="0 0 245 237" preserveAspectRatio="none"><path fill="white" d="M5 40L38 34L67 25L87 16L99 4L106 0L156 0L163 11L186 17L213 25L230 27L245 21L245 237L0 237L0 96L48 96L53 65L15 70Z"/></svg>`);
+ trimmed=await sharp(trimmed).composite([{input:outline,blend:'dest-in'}]).png().toBuffer();
+ }
  if(id==='white-short-sleeve-compression-rash-guard'){
  const m=await sharp(trimmed).metadata();
  trimmed=await sharp(trimmed).extract({left:0,top:0,width:m.width,height:Math.floor(.79*m.height)}).png().toBuffer();
