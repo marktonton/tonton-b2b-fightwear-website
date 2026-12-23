@@ -84,13 +84,14 @@ export default function RootLayout({
               <a href="/products" className="nav-link">Products ▼</a>
               <div className="dropdown-content tt-products"><div>
                 <a href="/products">All Products</a>
+                <a href="/products/category/wrestling-singlets">Wrestling Singlets</a>
                 <a href="/products/category/rash-guards">Rash Guards</a>
                 <a href="/products/category/mma-grappling-shorts">MMA &amp; Grappling Shorts</a>
                 <a href="/products/category/training-shorts">Training Shorts</a>
                 <a href="/products/category/teamwear-sets">Teamwear Sets</a>
                 <a href="/size-guide">Size Guide Center</a></div>
                 <div><a href="/sports">Browse by Sport →</a>
-                {sports.map(item => <a key={item.slug} href={'/sports/' + item.slug}>{item.name}</a>)}</div>
+                {sports.filter(item=>item.slug!=="wrestling-singlets").map(item => <a key={item.slug} href={'/sports/' + item.slug}>{item.name}</a>)}</div>
               </div>
             </div>
             <div className="nav-dropdown">
@@ -137,7 +138,7 @@ export default function RootLayout({
               <summary>Menu</summary>
               <nav aria-label="Mobile navigation">
                 <a href="/">Home</a><a href="/factory">Factory &amp; equipment</a>
-                <a href="/products">Products</a><a href="/sports">Browse by sport</a><a href="/size-guide">Size Guide Center</a><a href="/collections">Customization</a><a href="/sports/wrestling-singlets">Custom Wrestling Singlets</a>
+                <a href="/products">All Products</a><a href="/products/category/wrestling-singlets">Wrestling Singlets</a><a href="/sports">Browse by sport</a><a href="/size-guide">Size Guide Center</a><a href="/collections">Customization</a><a href="/sports/wrestling-singlets">Custom Wrestling Singlets</a>
                 <a href="/cases">Customer cases</a><a href="/about">About TONTON</a>
                 <a href="/blog">Blog</a><a href="/resources">Buyer resources</a>
                 <a href="/service-support">Service &amp; support</a>
