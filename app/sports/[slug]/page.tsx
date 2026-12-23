@@ -1,3 +1,4 @@
+import TeamwearBanner from '../../../components/TeamwearBanner';
 import WholesaleLanding from '../../../components/WholesaleLanding';
 import { wholesaleLandings } from '../../../lib/wholesale-landing';
 import Singlets from '../wrestling/Singlets';
@@ -41,6 +42,7 @@ export default function Style({params}: Props) {
   const note = orderNotes[item.slug];
   const sample = data.products.find(p => p.id === item.sample?.[0]);
   const query = new URLSearchParams({ source:'by-sport', use:item.use, product:item.name, reference:item.name });
+  if(item.slug === 'custom-teamwear') return <TeamwearBanner quote={'/project-builder?'+query}/>;
   return <div className="tt-block tt-directory">
     <p className="tt-label"><a href="/products">Products</a> / <a href="/sports">By sport</a> / {item.discipline}</p>
     <div className="tt-style">
