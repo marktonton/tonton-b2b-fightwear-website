@@ -1,5 +1,5 @@
 'use client';
-import { resolveImage } from '../../../lib/image-resolver';
+import {Crop,Overview,Options,Factory,Related,Inquiry} from './Sections';
 import {useState,useRef} from 'react';
 const data=[['YXS','25.5-26','23.5-24','27-28','23.5',''],['YS','26-27','24-25.5','28-29.5','24.5','40-60'],['YM','27-29.5','25.5-27','29.5-31.5','25.5','60-75'],['YL','29.5-32','27-28','31.5-33.5','26.5','75-90'],['AXS','32-35','28-29','33.5-35','27.5','90-110'],['AS','35-37.5','29-32','35-37.5','29.5','110-130'],['AM','37.5-41','32-35','37.5-41','30.5','130-155'],['AL','41-44','35-38','41-44','31.5','155-185'],['AXL','44-48.5','38-43','44-47','33','185-225'],['A2XL','48.5-53.5','43-47.5','47-50.5','34','225-275'],['A3XL','53.5-58','47.5-52.5','50.5-53.5','35','275+']];
 export default function Camo(){
@@ -7,8 +7,8 @@ export default function Camo(){
  const [slide,select]=useState(0), [metric,setMetric]=useState(false), [local,setLocal]=useState(false);
  const dialog=useRef<HTMLDialogElement>(null);
  const base=(local?'/ws001/':'https://assets.tontongear.com/assets/wrestling/tt-ws-001/');
- const labels=['Front','Back','Size chart'];
- const media=(i:number)=>i<2?<img width="1086" height="1448" src={base+(i?'back':'front')+'.webp'} onError={()=>setLocal(true)} alt={i?'Black camo racerback with vertical gold TONTON SPORTS lettering':'Black camo singlet front with gold TONTON chest lettering'}/>:
+ const labels=['Front','Back','Size chart','Chest','Back print','Leg opening'];
+ const media=(i:number)=>i>2?<Crop index={[0,4,3][i-3]}/>:i<2?<img width="1086" height="1448" src={base+(i?'back':'front')+'.webp'} onError={()=>setLocal(true)} alt={i?'Black camo racerback with vertical gold TONTON SPORTS lettering':'Black camo singlet front with gold TONTON chest lettering'}/>:
  <svg viewBox="0 0 1086 1448" role="img" aria-label="TONTON SPORTS TD-1100 singlet measurement guide and size chart in inches and pounds" fontFamily="Arial,sans-serif" fontSize="16" fontWeight="400" fill="#141414">
  <rect width="1086" height="1448" fill="white"/><rect x="8" y="9" width="1070" height="1432" fill="none" stroke="#bcbcbc" strokeWidth="2"/>
  <text x="31" y="59" fontSize="34" fontWeight="900">SIZING</text><text x="31" y="88" fontSize="24">Mens Singlet</text>
@@ -71,26 +71,65 @@ export default function Camo(){
 #ws001 .sizing .zoom span{right:calc(50% - 20px)}
 #ws001 dialog:has(svg){width:min(96vw,1086px)}
 #ws001 dialog:has(svg) button{float:none;display:block;margin-left:auto}
+
+#ws001 .wsTiles,#ws001 .wsFaces,#ws001 .wsForm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:28px 0}
+#ws001 .wsTiles.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+#ws001 .wsTiles.four>*{background:white;border:1px solid #d9e0e5;padding:20px}
+#ws001 .wsTiles.four a img{object-fit:contain;aspect-ratio:4/5;margin-bottom:12px}
+#ws001 .wsTiles h3{font-size:21px;letter-spacing:-.025em;margin:14px 0 6px}
+#ws001 .wsTiles p{margin:0;font-size:15px}
+#ws001 .wsTiles article>img{aspect-ratio:3/2;object-fit:cover}
+#ws001 .wsFaces,#ws001 .wsForm{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#ws001 .wsBanner{display:block;background:#101c26}
+#ws001 .wsBanner img{height:auto;aspect-ratio:12/5;object-fit:contain}
+#ws001 .wsCrop{position:relative;aspect-ratio:4/3;overflow:hidden}
+#ws001 .wsCrop img{position:absolute;height:auto;max-width:none;max-height:none;aspect-ratio:3/4}
+#ws001 .wsJump{background:white;border-block:1px solid #d8dfe5;padding:16px 5%;margin:0;justify-content:center;gap:clamp(12px,3vw,50px);font:bold 14px Arial}
+#ws001 .wsJump a:hover{color:#b61832}
+#ws001 #production{scroll-margin-top:110px}
+#ws001 .wsForm{padding:clamp(16px,4vw,40px);background:white;color:#10202c;text-align:left;max-width:850px;margin:26px auto;gap:16px}
+#ws001 .wsForm label{font:bold 14px Arial;min-width:0}
+#ws001 .wsForm input,#ws001 .wsForm textarea{display:block;width:100%;margin-top:8px;font:16px Arial;border:1px solid #b6c2cb;background:#fff;color:#14222b;padding:12px;border-radius:0}
+#ws001 .wsForm input:read-only:not([type=file]){background:#edf2f4}
+#ws001 .wsForm .wide{grid-column:1/-1}
+#ws001 .wsForm button{background:#bd112c;color:white;border:0}
+#ws001 .wsForm button:disabled{background:#354b57}
+#ws001 .wsForm a{color:#ac1329}
+#ws001 .wsForm strong{align-self:center}
+#ws001 .rail{max-height:clamp(400px,48vw,680px);overflow:auto}
+#ws001 .gallery .wsCrop,#ws001 dialog .wsCrop{aspect-ratio:3/4;width:100%}
+#ws001 dialog .wsCrop{max-width:58vh;margin:auto}
+#ws001 .rail .wsCrop img,#ws001 .stage .wsCrop img,#ws001 dialog .wsCrop img{height:auto;max-height:none;max-width:none;object-fit:fill}
+@media(max-width:850px){#ws001 .wsTiles,#ws001 .wsTiles.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:600px){#ws001 .wsForm,#ws001 .wsTiles{grid-template-columns:1fr}#ws001 .wsTiles.four>*{padding:12px}#ws001 .rail button{flex:0 0 22%}#ws001 .wsTiles h3{font-size:18px}#ws001 .wsTiles.four{gap:8px}#ws001 .wsJump{justify-content:flex-start}#ws001 .wsForm{margin:18px 0}}
 `}</style>
 <nav aria-label="Breadcrumb" style={{margin:'22px max(5vw, (100vw - 1210px)/2) 0',fontSize:14}}><a href="/products">All Products</a> / <a href="/products/category/wrestling-singlets">Wrestling Singlets</a> / <span aria-current="page">TT-WS-001</span></nav>
-<section className="pair hero"><div><div className="gallery">
+<section id="overview" className="pair hero"><div><div className="gallery">
  <div className="rail">{labels.map((label,i)=><button key={label} aria-pressed={slide===i} onClick={()=>select(i)}>{media(i)}<span>{label}</span></button>)}</div>
  <div className={slide===2?'stage sizing':'stage'}><button className="zoom" aria-label={'Enlarge '+labels[slide]} onClick={()=>dialog.current?.showModal()}>{media(slide)}<span>＋</span></button>
- <button aria-label="Previous image" onClick={()=>select((slide+2)%3)}>←</button><button aria-label="Next image" onClick={()=>select((slide+1)%3)}>→</button></div></div><nav><a href="#sizes">Size chart ↓</a><a href="#quote">Request a quote ↓</a></nav></div>
+ <button aria-label="Previous image" onClick={()=>select((slide+labels.length-1)%labels.length)}>←</button><button aria-label="Next image" onClick={()=>select((slide+1)%labels.length)}>→</button></div></div><nav><a href="#sizes">Size chart ↓</a><a href="#quote">Request a quote ↓</a></nav></div>
 <div><small>TEAM ORDERS　 /　 TT-WS-001</small><h1>Custom Black Camo Wrestling Singlet</h1><p>Give your club crest a clear space on the black chest panel. Olive and sand brushstrokes carry the design down the legs, with room for a vertical team mark on the racerback.</p>
 <dl><dt>Fabric</dt><dd>88% micro polyester / 12% spandex</dd><dt>Fit</dt><dd>Compression · Youth YXS–YL and adult AXS–A3XL (men’s chart)</dd><dt>Construction</dt><dd>Reinforced flatlock stitching and close-fitting leg openings</dd><dt>Decoration</dt><dd>Full sublimation · Custom colors and logos</dd><dt>Bulk orders</dt><dd>Minimums and lead times confirmed by design, color and quantity</dd></dl>
 <nav><a className="wsbtn" href="#sizes">Plan team quantities ↓</a><a href="#quote">Request a sample</a></nav></div></section><dialog ref={dialog}><button onClick={()=>dialog.current?.close()}>Close ×</button>{media(slide)}</dialog>
+<nav className="wsJump" aria-label="Product sections">{[['overview','Overview'],['details','Details'],['material','Fabric'],['options','Customization'],['sizes','Size guide'],['production','Factory'],['faq','FAQ'],['quote','Inquiry']].map(([id,label])=><a key={id} href={'#'+id}>{label}</a>)}</nav>
 <div className="stats"><div><b>2004</b>Established</div><div><b>30+</b>Designers</div><div><b>200+</b>Employees</div><div><b>100,000</b>Pieces per month · Factory capacity</div></div>
-<section className="pair artwork"><div><small>01　 /　 ARTWORK &amp; FIT</small><h2>Where will your crest sit?</h2><p>Send a vector logo or a clear reference. Our Shenzhen team can lay out your artwork before sampling.</p><ul><li>Chest crest and thigh emblem</li><li>Vertical back name checked against the smallest size</li><li>Private labels, care instructions and packaging</li></ul><a href="/resources/prepare-artwork-for-sublimation">Prepare your artwork →</a></div><figure><img src="/assets/process/01-project-brief-design.webp" alt="TONTON design team preparing artwork at workstations"/><figcaption>TONTON design team　 /　Artwork preparation</figcaption></figure></section>
-<section className="dark grid"><img src="/assets/process/02-sublimation-printing.webp" alt="Digital sublimation printer at TONTON"/><div><small>02　 /　 MATERIAL &amp; PRINT</small><h2>Check the print under stretch</h2><p>The lightweight 88/12 knit stretches in four directions and wicks moisture for quick drying. The sublimated graphics have no raised surface layer. Ask for a printed swatch to compare the dark camo at rest and under tension.</p><p>On the fit sample, squat and shoot to check thigh compression and leg opening comfort. Run a finger along the flatlock seams to check for rough edges.</p><strong>Care　 /　Machine wash cold. Hang to dry.</strong></div></section>
-<section id="sizes"><small>03　 /　 TEAM SIZING</small><h2>Build your size breakdown</h2><p>Measure around the fullest chest and hips and the narrowest waist. Keep the tape level. Measure length from the top of the shoulder to the hem. Use weight as a secondary guide.</p><div className="bar"><div><button aria-pressed={!metric} onClick={()=>setMetric(false)}>Inches / lb</button><button aria-pressed={metric} onClick={()=>setMetric(true)}>CM / kg</button></div><strong aria-live="polite">{total} pcs</strong></div>
+<Overview/><section className="dark grid" id="material"><Crop index={2}/><div><small>03　 /　 MATERIAL &amp; PRINT</small><h2>Check the print under stretch</h2><p>The lightweight 88/12 knit stretches in four directions and wicks moisture for quick drying. The sublimated graphics have no raised surface layer. Ask for a printed swatch to compare the dark camo at rest and under tension.</p><p>On the fit sample, squat and shoot to check thigh compression and leg opening comfort. Run a finger along the flatlock seams to check for rough edges.</p><strong>Care　 /　Machine wash cold. Hang to dry.</strong><p><a href="/resources/rash-guard-fabric-construction">Compare stretch fabrics and seams →</a></p></div></section><Options/>
+<section id="sizes"><small>05　 /　 TEAM SIZING</small><h2>Build your size breakdown</h2><p>Measure around the fullest chest and hips and the narrowest waist. Keep the tape level. Measure length from the top of the shoulder to the hem. Use weight as a secondary guide.</p><div className="bar"><div><button aria-pressed={!metric} onClick={()=>setMetric(false)}>Inches / lb</button><button aria-pressed={metric} onClick={()=>setMetric(true)}>CM / kg</button></div><strong aria-live="polite">{total} pcs</strong></div>
 <div className="scroll"><table><thead><tr><th>Size</th><th>Qty</th><th>Chest</th><th>Waist</th><th>Hips</th><th>Length</th><th>Approx. weight</th></tr></thead><tbody>{data.map(([size,...cells],i)=><tr key={size}><th scope="row">{size}</th><td><input type="number" min="0" max="99999" aria-label={size+' quantity'} value={q[i]||''} placeholder="0" onChange={e=>{const n=Math.min(99999,Math.max(0,Math.floor(Number(e.target.value)||0)));setQ(prev=>prev.map((a,j)=>j===i?n:a))}}/></td>{cells.map((v,j)=><td key={j}>{v?v.replace(/[0-9.]+/g,n=>metric?String(Math.round(Number(n)*(j===4?0.45359237:2.54)*10)/10):n).replace('-','–'):<em>Confirm</em>}</td>)}</tr>)}</tbody></table></div>
 <p>Men’s singlet chart · TD-1100 sizing reference. Allow ±1 inch (2.54 cm). <em>Confirm YXS weight with the factory before ordering.</em> Metric values are rounded.</p><a href="#quote" className="wsbtn">Use this breakdown for a quote ↓</a></section>
-<section className="pale"><small>04　 /　 XIANTAO FACTORY</small><h2>From approved sample to bulk order</h2><p>These photos show TONTON’s sportswear production facilities. Use the checks below to agree on the specification for your order.</p><div className="grid"><article><img src="/assets/process/04-smart-hanging-line.webp" alt="TONTON suspended garment production line"/><h3>Cutting and sewing</h3><p>Sign off on the pattern, color swatch and fit sample. Specify the binding color and leg band tension so the sewing team has a reference for each size.</p></article><article><img src={resolveImage('/assets/factory/packing/packing-02.JPG')} alt="TONTON team member sorting garments for packing"/><h3>Packing by team and size</h3><p>Send your roster with each athlete’s name, size and color. We check the finished singlets against the approved sample and confirm how to group them for distribution.</p></article></div><a href="/factory">Explore our factory →</a></section>
-<section className="grid"><div><small>05　 /　 PROCUREMENT</small><h2>Team order FAQ</h2><a href="/sports/wrestling-singlets">Explore team customization →</a></div><div>
-<details open><summary>Can we mix youth and adult sizes?</summary><p>Send both size runs and quantities per color. We will confirm the minimum for each pattern and whether separate fit samples are needed.</p></details>
+<Factory/><section id="faq" className="grid"><div><small>08　 /　 PROCUREMENT</small><h2>Team order FAQ</h2><a href="/sports/wrestling-singlets">Explore team customization →</a></div><div>
+<h3>Fit &amp; artwork</h3>
+<details><summary>How do we check whether the legs ride up?</summary><p>Try a low stance and a full shot in the sample. Mark any movement at the hem before approving the leg opening.</p></details>
+<details><summary>Can we check coverage under stretch?</summary><p>Request a printed swatch and check it under tension in bright light. Confirm coverage in the fitted sample as well.</p></details>
+<details><summary>Can every athlete have a different name?</summary><p>Send a roster with exact spellings and sizes. Check the longest name against the narrowest racerback before printing.</p></details>
+<details><summary>Can we add private labels?</summary><p>Include your neck label, care text and packing requirements in the brief so we can price them separately.</p></details>
+<h3>Samples &amp; bulk orders</h3>
+<details><summary>What is the minimum order?</summary><p>Selected orders start at 10 pieces. The final minimum depends on the fabric, cut and quantity per design and color.</p></details>
+<details><summary>When could our team receive the order?</summary><p>Share your event date, delivery country and size breakdown. Ask for separate estimates for sampling, production after approval and transit.</p></details>
+<details><summary>What should we check before shipment?</summary><p>Compare measurements, seam finish and artwork with your approved sample. Verify names, sizes and packing groups against the final roster.</p></details>
+<details><summary>Can we mix youth and adult sizes?</summary><p>Send both size runs and quantities per color. We will confirm the minimum for each pattern and whether separate fit samples are needed.</p></details>
 <details><summary>How do we approve a sample?</summary><p>Send your event date, destination and artwork. Ask for sample costs and timing separately from the production quote. Approve the physical fit, print and labels before bulk cutting.</p></details>
 <details><summary>How do we reorder for new athletes?</summary><p>Reference the approved artwork revision and size chart. Flag new names, sizes and any sponsor changes so we can confirm the reorder minimum.</p></details></div></section>
-<section className="dark" id="quote"><small>TT-WS-001　 /　 OEM &amp; ODM</small><h2>Get a factory quote</h2><p>{total?total+' pcs · '+list:'Add quantities above or send an estimated order size.'}</p><p>Include your club or brand, colors, destination and delivery date. Attach your logo if available. The email and WhatsApp drafts include your selected quantities.</p><nav><a className="wsbtn" href={'mailto:gary@tontonsportswear.com?subject=TT-WS-001%20Team%20Quote&body='+message}>Request pricing by email →</a><a href={'https://wa.me/8617722438678?text='+message}>WhatsApp</a><a href="/project-builder?product=Wrestling%20Singlets&reference=TT-WS-001&source=singlet-camo">Open project form →</a></nav></section>
+<Related/><section className="dark" id="quote"><small>TT-WS-001　 /　 OEM &amp; ODM</small><h2>Get a factory quote</h2><p>{total?total+' pcs · '+list:'Add quantities above or send an estimated order size.'}</p><p>Include your club or brand, colors, destination and delivery date. Attach your logo if available. The email and WhatsApp drafts include your selected quantities.</p><Inquiry total={total} list={list}/><nav><a className="wsbtn" href={'mailto:gary@tontonsportswear.com?subject=TT-WS-001%20Team%20Quote&body='+message}>Request pricing by email →</a><a href={'https://wa.me/8617722438678?text='+message}>WhatsApp</a><a href="/project-builder?product=Wrestling%20Singlets&reference=TT-WS-001&source=singlet-camo">Open project form →</a></nav></section>
 </div>
 }

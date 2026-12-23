@@ -6,5 +6,6 @@ const images=['front','back'].map(side=>'https://www.tontongear.com/ws001/'+side
 export const metadata={title:{absolute:title},description,alternates:{canonical:url},openGraph:{title,description,url,images}};
 export default function Page(){
  const product={'@context':'https://schema.org','@type':'Product',name:'Custom Black Camo Wrestling Singlet',sku:'TT-WS-001',brand:{'@type':'Brand',name:'TONTON'},material:'88% micro polyester, 12% spandex',image:images,description,url};
- return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(product)}}/><Camo/></>
+ const crumbs={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[['All Products','/products'],['Wrestling Singlets','/products/category/wrestling-singlets'],[product.name,'/products/custom-black-camo-wrestling-singlet']].map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:'https://www.tontongear.com'+path}))};
+ return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(crumbs)}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(product)}}/><Camo/></>
 }
