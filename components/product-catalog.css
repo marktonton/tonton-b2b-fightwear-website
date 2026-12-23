@@ -49,3 +49,7 @@
  .product-catalog .catalog-card{gap:12px}
  .product-catalog .catalog-card-copy{overflow-wrap:anywhere}
 }
+
+.product-catalog,.product-catalog .catalog-card,.product-catalog .catalog-card-copy,.product-catalog .catalog-image,.product-catalog .catalog-image img{background:#fff}
+.product-catalog .catalog-image{aspect-ratio:4/5}
+.product-catalog .catalog-image.white-cover img{width:100%;height:100%;object-fit:contain}
