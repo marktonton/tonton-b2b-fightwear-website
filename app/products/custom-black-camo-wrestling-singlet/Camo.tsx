@@ -9,14 +9,29 @@ export default function Camo(){
  const base=(local?'/ws001/':'https://assets.tontongear.com/assets/wrestling/tt-ws-001/');
  const labels=['Front','Back','Size chart'];
  const media=(i:number)=>i<2?<img width="1086" height="1448" src={base+(i?'back':'front')+'.webp'} onError={()=>setLocal(true)} alt={i?'Black camo racerback with vertical gold TONTON SPORTS lettering':'Black camo singlet front with gold TONTON chest lettering'}/>:
- <svg viewBox="0 0 480 640" role="img" aria-label="Men’s singlet size chart in inches and pounds" fill="#122431" fontFamily="Arial" fontSize="13">
- <rect width="480" height="640" fill="white"/><text x="20" y="36" fontSize="21" fontWeight="bold">Men’s singlet sizing</text><text x="460" y="36" textAnchor="end">TONTON SPORTS</text>
- <path d="M189 66h18q33 117 66 0h18q-2 71 17 84l12 121h-63q-17-95-34 0h-63l12-121q19-13 17-84Z" fill="#edf1f3" stroke="#162938" strokeWidth="2"/>
- <path d="M173 154H366M168 188H366M165 220H366M135 66V271M127 66h16M127 271h16" stroke="#bd112c" strokeDasharray="4 2"/>
- <text x="372" y="158">Chest</text><text x="372" y="192">Waist</text><text x="372" y="224">Hips</text><text x="78" y="170">Length</text>
- <text x="12" y="302">TD-1100   /   Inches · Approx. weight in lb</text>
- {[['Size','Chest','Waist','Hips','Length','Weight'],...data].map((row,j)=><g key={j} transform={'translate(0 '+(313+j*24)+')'}><rect width="480" height="24" fill={j?j%2?'white':'#eef2f4':'#142431'}/>{row.map((s,k)=><text key={k} x={40+k*80} y="17" textAnchor="middle" fill={j?'#142431':'white'}>{s||'Confirm'}</text>)}</g>)}
- <text x="12" y="625">Tolerance ±1 inch · Confirm YXS weight with the factory.</text></svg>;
+ <svg viewBox="0 0 1086 1448" role="img" aria-label="TONTON SPORTS TD-1100 singlet measurement guide and size chart in inches and pounds" fontFamily="Arial,sans-serif" fontSize="16" fontWeight="400" fill="#141414">
+ <rect width="1086" height="1448" fill="white"/><rect x="8" y="9" width="1070" height="1432" fill="none" stroke="#bcbcbc" strokeWidth="2"/>
+ <text x="31" y="59" fontSize="34" fontWeight="900">SIZING</text><text x="31" y="88" fontSize="24">Mens Singlet</text>
+ <text x="757" y="55" fontSize="27" fill="#102e4c" fontWeight="bold">TONTON SPORTS</text>
+ {[[1032,45,1],[456,307,.52]].map(([x,y,s])=><g key={x} transform={'translate('+x+' '+y+') scale('+s+')'} stroke="#101010" strokeWidth="5" fill="none" strokeLinecap="round" strokeLinejoin="round">{[0,120,240].map(r=><path key={r} transform={'rotate('+r+')'} d="M-18 -20L0 -10L18 -20M-22 -15L0 -2L22 -15"/>)}</g>)}
+ <g stroke="#888" strokeWidth="2.5" fill="none">
+ <path d="M362 723V654Q365 562 383 451L387 346Q424 325 421 135L455 124Q508 350 560 124L594 135Q590 325 629 346L632 451Q652 562 653 654V723H539Q536 628 507 628Q478 628 475 723Z"/>
+ <path fill="#999" d="M446 127L456 124Q508 340 559 124L570 127Q556 298 508 298Q460 298 446 127M420 135L428 132Q440 319 384 350V339Q419 319 420 135M594 135L586 132Q574 319 630 350V339Q595 319 594 135"/>
+ <path d="M464 723Q469 613 507 613Q545 613 550 723"/></g>
+ <g stroke="#172734" strokeWidth="2" fill="none"><path d="M482 122H534M483 723H534M572 354V383H975M454 457V486H59M566 590V618H977"/>
+ {[[388,354,626],[388,457,626],[372,590,644],[132,-508,713]].map(([x,y,z])=><g key={y} transform={y<0?'rotate(90)':undefined}><path strokeDasharray="6 4" d={'M'+x+' '+y+'H'+z}/><path fill="#263948" d={'M'+x+' '+y+'l15 -6 -3 6 3 6Z M'+z+' '+y+'l-15 -6 3 6 -3 6Z'}/></g>)}
+ {[[572,354],[454,457],[566,590]].map(([x,y])=><circle key={x} cx={x} cy={y} r="4" fill="#263948"/>)}</g>
+ <text x="707" y="128" fontSize="24" fontWeight="bold">Mens Singlet</text>
+ {['88% Micro Poly / 12% Spandex Performance fabric','Durable, lightweight 4-way stretch technical fabric','responds to your movements','Reinforced stitching for durability and performance','Moisture wicking','Compression fit, secure feel around thighs','','TD-1100'].map((line,i)=><text key={i} x="707" y={164+i*18} fontSize="15">{line}</text>)}
+ {([ [740,418,'Chest','Measure around the fullest part of','your chest, keeping the measuring','tape horizontal'],[60,521,'Waist','Measure around the narrowest part','of your waist, keeping the measuring','tape horizontal'],[760,644,'Hips','Measure the fullest part of hips,','keeping the tape horizontal'],[367,754,'Length','Measure down from the top of your shoulder','straight down your torso to the hem'] ] as const).map(([x,y,title,...lines])=><g key={title}><text x={x} y={y} fontSize="19" fontWeight="bold">{title}</text>{lines.map((line,i)=><text key={i} x={x} y={y+20+i*19}>{line}</text>)}</g>)}
+ <rect x="96" y="846" width="830" height="78" fill="#484f56"/><text fill="white" x="115" y="895" fontSize="23" fontWeight="bold">Size Chart</text>
+ <rect x="96" y="924" width="830" height="13" fill="#cacaca"/>
+ {[['Size','Chest','Waist','Hips','Length','Approx Weight'],...data].map((row,j)=><g key={j} transform={'translate(0 '+(j?974+(j-1)*35.45:937)+')'}>
+ <rect x="96" width="830" height={j?35.5:37} fill={j?j%2?'white':'#f5f5f5':'#2d4153'}/>
+ {row.map((v,k)=><text key={k} x={[115,251,390,530,665,806][k]} y="24" fontSize={j?16:17} fill={j?'#141414':'white'}>{!j||!k?v:k!==5?v.replace('-',' - '):!v?'40 lbs -':v==='275+'?'275 lbs +':v.replace('-',' - ')+' lbs'}</text>)}</g>)}
+ {[231,369,507,645,784].map(x=><path key={x} d={'M'+x+' 974V1364'} stroke="#888"/>)}
+ <rect x="96" y="1364" width="830" height="44" fill="#211d1e"/><text x="115" y="1390" fill="white" fontStyle="italic">Please allow for a tolerance of + or - 1 inch</text>
+ </svg>;
  const total=q.reduce((a,b)=>a+b,0);
  const list=q.map((v,i)=>v?data[i][0]+' × '+v:'').filter(Boolean).join(', ');
  const message=encodeURIComponent('Please quote TT-WS-001 black camo wrestling singlets. '+(total?total+' pcs, '+list:'Quantity to confirm.')+' Please include MOQ, sampling and bulk lead time.');
@@ -51,11 +66,16 @@ export default function Camo(){
 #ws001 .wsbtn{background:#bd112c;color:white}
 @media(max-width:900px){#ws001 .hero{grid-template-columns:1fr;gap:20px}#ws001 .gallery{max-width:610px;margin:auto}}
 @media(max-width:600px){#ws001 .gallery{display:flex;flex-direction:column;gap:10px}#ws001 .stage{width:100%;order:-1}#ws001 .rail{display:flex;gap:10px}#ws001 .rail button{width:22%;margin:0}#ws001 #quote{padding:40px 6%}}
+#ws001 .stage.sizing{padding-bottom:44px}
+#ws001 .stage.sizing>button:not(.zoom),#ws001 .sizing .zoom span{top:auto;bottom:2px;transform:none;background:#edf1f4}
+#ws001 .sizing .zoom span{right:calc(50% - 20px)}
+#ws001 dialog:has(svg){width:min(96vw,1086px)}
+#ws001 dialog:has(svg) button{float:none;display:block;margin-left:auto}
 `}</style>
 <a style={{display:'block',margin:'22px 5% 0'}} href="/sports/wrestling-singlets">← Custom wrestling singlets</a>
 <section className="pair hero"><div><div className="gallery">
  <div className="rail">{labels.map((label,i)=><button key={label} aria-pressed={slide===i} onClick={()=>select(i)}>{media(i)}<span>{label}</span></button>)}</div>
- <div className="stage"><button className="zoom" aria-label={'Enlarge '+labels[slide]} onClick={()=>dialog.current?.showModal()}>{media(slide)}<span>＋</span></button>
+ <div className={slide===2?'stage sizing':'stage'}><button className="zoom" aria-label={'Enlarge '+labels[slide]} onClick={()=>dialog.current?.showModal()}>{media(slide)}<span>＋</span></button>
  <button aria-label="Previous image" onClick={()=>select((slide+2)%3)}>←</button><button aria-label="Next image" onClick={()=>select((slide+1)%3)}>→</button></div></div><nav><a href="#sizes">Size chart ↓</a><a href="#quote">Request a quote ↓</a></nav></div>
 <div><small>TEAM ORDERS　 /　 TT-WS-001</small><h1>Custom Black Camo Wrestling Singlet</h1><p>Give your club crest a clear space on the black chest panel. Olive and sand brushstrokes carry the design down the legs, with room for a vertical team mark on the racerback.</p>
 <dl><dt>Fabric</dt><dd>88% micro polyester / 12% spandex</dd><dt>Fit</dt><dd>Compression · Youth YXS–YL and adult AXS–A3XL (men’s chart)</dd><dt>Construction</dt><dd>Reinforced flatlock stitching and close-fitting leg openings</dd><dt>Decoration</dt><dd>Full sublimation · Custom colors and logos</dd><dt>Bulk orders</dt><dd>Minimums and lead times confirmed by design, color and quantity</dd></dl>
