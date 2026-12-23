@@ -26,7 +26,7 @@ async function build(){
  const source=image.replace(/^https:\/\/assets\.tontongear\.com\//,'').replace(/^\//,'');
  const local='public/'+source;
  const input=!image.startsWith('https:')&&fs.existsSync(local)?fs.readFileSync(local):await download('https://assets.tontongear.com/'+source);
- const name=id+'-'+crypto.createHash('sha256').update(input).digest('hex').slice(0,12)+'.webp';
+ const name=id+'-'+crypto.createHash('sha256').update(input).update('edge2').digest('hex').slice(0,12)+'.webp';
  if(!fs.existsSync(cache+'/'+name)){
  let raw=await sharp(input).rotate().flatten({background:'#fff'}).toColourspace('srgb').resize(1100,1350,{fit:'inside',withoutEnlargement:true}).png().toBuffer();
  const meta=await sharp(raw).metadata();
@@ -42,8 +42,28 @@ async function build(){
  for(let i=0;i<n;i++){mask[i]=Math.round(255*Math.max(0,Math.min(1,(m[i]-.28)/.42)));if(mask[i]>128)count++}
  if(count<n*.035||count>n*.97)throw Error('Check mask');
  const alpha=await sharp(mask,{raw:{width:320,height:320,channels:1}}).resize(width,height,{fit:'fill'}).greyscale().raw().toBuffer();
+ // Preserve low-contrast sleeve panels and skin tones lost by the general mask.
+ const pixels=await sharp(raw).removeAlpha().raw().toBuffer();
+ if(id==='ice-mesh-silicone-grip-rash-guard'||id==='tactical-digital-camo-rash-guard'||id==='two-tone-long-sleeve-rash-guard'||id==='snake-scale-mma-fight-shorts'){
+ for(let i=0;i<alpha.length;i++){
+ const r=pixels[i*3],g=pixels[i*3+1],b=pixels[i*3+2],y=i/alpha.length;
+ if(id.startsWith('ice-mesh')&&y<.45&&b-r>15&&b-g>6)alpha[i]=255;
+ if(id.startsWith('tactical-')&&y>.32&&r-b>19&&r>g+6)alpha[i]=255;
+ if(id.startsWith('two-tone'))alpha[i]=Math.max(alpha[i],Math.min(255,Math.max(0,(248-Math.min(r,g,b))*18)));
+ if(id.startsWith('snake-scale')&&r-b>22&&r>g+10)alpha[i]=0;
+ }
+ }
  const cut=await sharp(raw).joinChannel(alpha,{raw:{width,height,channels:1}}).png().toBuffer();
- const trimmed=await sharp(cut).trim({threshold:8}).png().toBuffer();
+ let trimmed=await sharp(cut).trim({threshold:8}).png().toBuffer();
+ if(id==='white-short-sleeve-compression-rash-guard'){
+ const m=await sharp(trimmed).metadata();
+ trimmed=await sharp(trimmed).extract({left:0,top:0,width:m.width,height:Math.floor(.79*m.height)}).png().toBuffer();
+ }
+ if(id==='cosmic-blast-short-sleeve-rash-guard'){
+ const m=await sharp(trimmed).metadata();
+ const stencil=Buffer.from(`<svg width="${m.width}" height="${m.height}" viewBox="0 0 225 308" preserveAspectRatio="none"><path fill="white" d="M0 0H225V162L213 168L221 187L225 191V308H0V195L25 184L30 167L43 145L49 133L0 132Z M62 149L74 149L82 163L80 230L62 213L54 209Z M162 145L179 168L188 201L166 211Z"/></svg>`);
+ trimmed=await sharp(trimmed).composite([{input:stencil,blend:'dest-in'}]).png().toBuffer();
+ }
  await sharp(trimmed).resize(588,740,{fit:'contain',background:'#fff'}).flatten({background:'#fff'}).extend({left:26,right:26,top:30,bottom:30,background:'#fff'}).webp({quality:91}).toFile(cache+'/'+name);
  }
  fs.copyFileSync(cache+'/'+name,out+'/'+name);covers[id]='/catalog-white/'+name;
