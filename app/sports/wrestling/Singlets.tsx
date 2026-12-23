@@ -28,6 +28,7 @@ export default function Singlets(){
     <a className={s.cta} href="#customize">Customize your singlet <span>↓</span></a>
    </div>
   </header>
+  <a href="/products/custom-black-camo-wrestling-singlet" style={{display:'flex',alignItems:'center',gap:22,padding:16,background:'#f1f3f4',color:'#122231',maxWidth:1120,margin:'24px auto',textDecoration:'none'}}><img src="/ws001/front.webp" width="96" height="128" alt="Black and olive camo wrestling singlet" style={{width:96,height:128,objectFit:'contain'}}/><span><small>TT-WS-001　 /　 TEAM ORDERS</small><strong style={{display:'block',fontSize:22,lineHeight:1.2,margin:'8px 0'}}>Custom Black Camo Wrestling Singlet</strong>View sizes &amp; request a quote →</span></a>
   <Studio/>
   <div className={s.dark}><section className={s.wrap}>
     <p className={s.tag}>02 &nbsp; / &nbsp; Sample review</p><h2>Check the fit in motion</h2>
