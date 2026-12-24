@@ -1,15 +1,7 @@
 import {useState,type FormEvent} from 'react';
-import white from '../../../data/catalog-white.json';
-import catalog from '../../../data/products.json';
-import {resolveImage} from '../../../lib/image-resolver';
-
-export const details=[
+const details=[
  ['Chest artwork','The gold wordmark sits above the camo. Use this space for your club crest.',0,525,415,570],
- ['Neck binding','Check the scoop depth and binding color on your fit sample.',0,550,255,455],
- ['Camo print','Compare olive and sand tones on the printed knit, both relaxed and stretched.',0,548,670,390],
- ['Leg opening','The black band frames the thigh. Test the tension in a low stance.',0,677,1085,330],
  ['Racerback','Check shoulder clearance and the vertical name width on your smallest size.',1,544,386,474],
- ['Thigh mark','Keep the secondary logo clear of the leg band and side seam.',0,702,1023,236]
 ] as const;
 export function Crop({index}:{index:number}){
  const [name,,side,x,y,w]=details[index];
@@ -41,17 +33,10 @@ export function Overview(){return <>
  <Banner/>
  <section className="pair"><div className="wsFaces">{['front','back'].map(side=><img key={side} src={'/ws001/'+side+'.webp'} loading="lazy" alt={'TT-WS-001 '+side}/>)}</div>
  <div><small>01　/　TACTICAL CAMO</small><h2>One team crest. A name on every back.</h2><p>A solid black chest keeps your crest visible against the olive and sand print. The narrow racerback takes a vertical name, leaving the thigh free for a secondary mark.</p><p>For team orders, send the longest name and the smallest size together. Our designers can check the layout before you approve the sample.</p><a href="/resources/prepare-artwork-for-sublimation">Prepare your artwork →</a></div></section>
- <section className="pale" id="details"><small>02　/　DESIGN DETAILS</small><h2>Six details to review on your sample</h2><div className="wsTiles">{details.map(([title,copy],i)=><article key={title}><Crop index={i}/><h3>{title}</h3><p>{copy}</p></article>)}</div></section></>}
-export function Options(){return <section id="options"><small>04　/　OEM &amp; PRIVATE LABEL</small><h2>Customize your singlet</h2><p>Choose what to change from TT-WS-001. We confirm availability, minimums and sample costs for your selection.</p><div className="wsTiles four">{options.map(([title,copy,d])=><article key={title}><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#b71934" strokeWidth="1.5"><path d={d}/></svg><h3>{title}</h3><p>{copy}</p></article>)}</div><a href="/sports/wrestling-singlets">Explore full customization →</a></section>}
-export function Factory(){return <div id="production"><Banner factory/><section><small>06　/　XIANTAO FACTORY</small><h2>From approved sample to bulk order</h2><p>Selected designs start at 10 pieces. Confirm the minimum for each design and color before finalizing your roster.</p><div className="wsTiles">{steps.map(([file,title,copy])=><article key={file}><img loading="lazy" src={'/assets/'+file+'.webp'} alt={'TONTON sportswear production · '+title}/><h3>{title}</h3><p>{copy}</p></article>)}</div><a href="/factory">Tour the factory →</a></section>
- <section className="pale pair"><div><small>07　/　CUSTOMER PROJECT · UNITED STATES</small><h2>How a teamwear reorder works</h2><p>See how a U.S. customer discussed specifications and reordered rash guards and shorts. The anonymized case includes order records and buyer feedback.</p><a href="/cases/us-repeat-customer">Read the customer case →</a></div><a href="/cases/us-repeat-customer"><img loading="lazy" src="https://assets.tontongear.com/assets/cases/us-repeat-customer/case-02-reviews-redacted.png" alt="Anonymized buyer feedback on repeat rash guard and shorts orders"/></a></section></div>}
-export function Related(){
- const images:Record<string,string>=white;
- return <section className="pale"><small>09　/　RELATED TEAMWEAR</small><h2>Complete the training kit</h2><div className="wsTiles four">{['tactical-digital-camo-rash-guard','spec-ops-jungle-short-sleeve-rash-guard','tactical-stripe-camo-scallop-fight-shorts','core-stealth-scallop-training-shorts'].map(id=>{
- const p=catalog.products.find(x=>x.id===id);
- return p?<a key={id} href={'/products/'+id}><img loading="lazy" src={images[id]||resolveImage(p.image)} alt={p.name}/><b>{p.name} →</b></a>:null})}</div></section>
-}
-
+</>}
+export function Options(){return <section id="options"><small>02　/　OEM &amp; PRIVATE LABEL</small><h2>Customize your singlet</h2><p>Choose what to change from TT-WS-001. We confirm availability, minimums and sample costs for your selection.</p><div className="wsTiles four">{options.map(([title,copy,d])=><article key={title}><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#b71934" strokeWidth="1.5"><path d={d}/></svg><h3>{title}</h3><p>{copy}</p></article>)}</div><a href="/sports/wrestling-singlets">Explore full customization →</a></section>}
+export function Factory(){return <div id="production"><Banner factory/><section><small>04　/　XIANTAO FACTORY</small><h2>From approved sample to bulk order</h2><p>Selected designs start at 10 pieces. Confirm the minimum for each design and color before finalizing your roster.</p><div className="wsTiles">{steps.map(([file,title,copy])=><article key={file}><img loading="lazy" src={'/assets/'+file+'.webp'} alt={'TONTON sportswear production · '+title}/><h3>{title}</h3><p>{copy}</p></article>)}</div><a href="/factory">Tour the factory →</a></section>
+</div>}
 export function Inquiry({total,list}:{total:number,list:string}){
  const [status,setStatus]=useState(''),[busy,setBusy]=useState(false),[done,setDone]=useState(false);
  async function submit(e:FormEvent<HTMLFormElement>){
