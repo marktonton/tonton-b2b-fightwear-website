@@ -15,6 +15,7 @@ export function catalogCategoryForProduct(id: string, categoryId: string) {
 export function catalogProducts(slug?: string) {
   const singlet = { id: 'custom-black-camo-wrestling-singlet', categoryId: 'wrestling-singlets', name: 'Custom Black Camo Wrestling Singlet', image: '/ws001/front.webp', description: 'TT-WS-001 · Youth and adult compression fit with a racerback cut.', features: ['88% micro polyester / 12% spandex', 'Full sublimation and reinforced flatlock seams'] };
   const pulse = {...singlet, id:'custom-blue-pink-wrestling-singlet', name:'Custom Blue & Pink Wrestling Singlet', image:'/ws002/front.webp', description:'TT-WS-002 · Blue and pink sublimated graphics with a black racerback and striped leg openings.', features:['Four-way stretch with moisture management','Reinforced flatlock stitching']};
-  return [pulse,singlet,...data.products].filter(p => !slug || catalogCategoryForProduct(p.id,p.categoryId) === slug);
+  const navy = {...singlet, id:'custom-navy-camo-wrestling-singlet', name:'Custom Navy Camo Wrestling Singlet', image:'/ws003/front.webp', description:'TT-WS-003 · Tonal navy brushstrokes, a dark racerback and solid leg bands.', features:['Moisture-wicking four-way stretch','Full sublimation and reinforced flatlock seams']};
+  return [navy,pulse,singlet,...data.products].filter(p => !slug || catalogCategoryForProduct(p.id,p.categoryId) === slug);
 }
 export const CATALOG_DESCRIPTION = 'Choose a category to compare styles, fabrics and sizes for your team or private label.';
