@@ -1,3 +1,4 @@
+import {WrestlingFactory} from '../../../components/WrestlingB2B';
 import {useState,type FormEvent} from 'react';
 const details=[
  ['Chest artwork','The gold wordmark sits above the camo. Use this space for your club crest.',0,525,415,570],
@@ -17,26 +18,16 @@ const options=[
  ['Hang tags','Send tag dimensions and barcode requirements.','M3 3h9l10 10-9 9L3 12z M7 7h2v2H7z'],
  ['Packing','Group by athlete, size or delivery location.','M2 7l10-5 10 5v11l-10 5-10-5zM2 7l10 5 10-5M12 12v11M7 5l10 5']
 ];
-const steps=[
- ['process/01-project-brief-design','Artwork & pattern','Review name lengths, crest size and panel boundaries before sampling.'],
- ['process/02-sublimation-printing','Digital printing','Compare the printed artwork with your approved color reference.'],
- ['factory/rotary-transfer/fabric-paper-loading','Heat transfer','Check the transferred color on the actual stretch fabric.'],
- ['factory/computerized-cutting/cad-panel-cutting','Computerized cutting','Verify the graded pattern and panel orientation for each size.'],
- ['process/04-smart-hanging-line','Sewing line','Use the approved sample to check binding, seams and leg tension.'],
- ['process/03-stitching-size-inspection','Inspection & packing','Match measurements and labels to the roster before packing.']
-];
 export function Banner({factory=false}){
  const url='/ws001/'+(factory?'workshop':'product')+'.webp';
  return <a className="wsBanner" href={url} target="_blank" rel="noopener"><img width="1920" height="800" loading="lazy" src={url} alt={factory?'TONTON factory-direct OEM/ODM production. Selected orders start at 10 pieces.':'TONTON black camo wrestling singlet with full sublimation and breathable stretch fabric'}/></a>
 }
 export function Overview(){return <>
  <Banner/>
- <section className="pair"><div className="wsFaces">{['front','back'].map(side=><img key={side} src={'/ws001/'+side+'.webp'} loading="lazy" alt={'TT-WS-001 '+side}/>)}</div>
- <div><small>01　/　TACTICAL CAMO</small><h2>One team crest. A name on every back.</h2><p>A solid black chest keeps your crest visible against the olive and sand print. The narrow racerback takes a vertical name, leaving the thigh free for a secondary mark.</p><p>For team orders, send the longest name and the smallest size together. Our designers can check the layout before you approve the sample.</p><a href="/resources/prepare-artwork-for-sublimation">Prepare your artwork →</a></div></section>
+ <section id="technical" className="b2bTechnical"><div><small>TECHNICAL SPECIFICATIONS</small><h2>Manufacturing specifications</h2><p>A solid black chest keeps your crest visible against the olive and sand print. The narrow racerback takes a vertical name, leaving the thigh free for a secondary mark.</p><p>For team orders, send the longest name and the smallest size together. Our designers can check the layout before you approve the sample.</p><a href="/resources/prepare-artwork-for-sublimation">Prepare your artwork →</a></div><dl><dt>Fabric</dt><dd>88% micro polyester / 12% spandex</dd><dt>Performance</dt><dd>Four-way stretch, moisture-wicking and quick-dry</dd><dt>Fit &amp; construction</dt><dd>Compression fit, comfortable leg openings and reinforced flatlock seams</dd><dt>Decoration</dt><dd>Full digital sublimation with custom artwork</dd><dt>Branding</dt><dd>Custom team logo, labels and packaging</dd><dt>Size runs</dt><dd>Youth and adult; confirm against approved sample</dd><dt>Service</dt><dd>OEM / ODM, custom sample and bulk production</dd></dl></section>
 </>}
-export function Options(){return <section id="options"><small>02　/　OEM &amp; PRIVATE LABEL</small><h2>Customize your singlet</h2><p>Choose what to change from TT-WS-001. We confirm availability, minimums and sample costs for your selection.</p><div className="wsTiles four">{options.map(([title,copy,d])=><article key={title}><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#b71934" strokeWidth="1.5"><path d={d}/></svg><h3>{title}</h3><p>{copy}</p></article>)}</div><a href="/sports/wrestling-singlets">Explore full customization →</a></section>}
-export function Factory(){return <div id="production"><Banner factory/><section><small>04　/　XIANTAO FACTORY</small><h2>From approved sample to bulk order</h2><p>Selected designs start at 10 pieces. Confirm the minimum for each design and color before finalizing your roster.</p><div className="wsTiles">{steps.map(([file,title,copy])=><article key={file}><img loading="lazy" src={'/assets/'+file+'.webp'} alt={'TONTON sportswear production · '+title}/><h3>{title}</h3><p>{copy}</p></article>)}</div><a href="/factory">Tour the factory →</a></section>
-</div>}
+export function Options(){return <section id="options"><small>OEM &amp; PRIVATE LABEL</small><h2>Customize your singlet</h2><p>Choose what to change from TT-WS-001. We confirm availability, minimums and sample costs for your selection.</p><div className="wsTiles four">{options.map(([title,copy,d])=><article key={title}><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#b71934" strokeWidth="1.5"><path d={d}/></svg><h3>{title}</h3><p>{copy}</p></article>)}</div><a href="/sports/wrestling-singlets">Explore full customization →</a></section>}
+export function Factory(){return <><Banner factory/><WrestlingFactory/></>}
 export function Inquiry({total,list}:{total:number,list:string}){
  const [status,setStatus]=useState(''),[busy,setBusy]=useState(false),[done,setDone]=useState(false);
  async function submit(e:FormEvent<HTMLFormElement>){
