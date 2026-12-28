@@ -1,5 +1,17 @@
 [
   {
+    "path": "/products/category/wrestling-singlets",
+    "title": "Wrestling Singlet Product Catalog",
+    "description": "Compare six custom wrestling singlet styles for adult and youth team orders.",
+    "group": "Products"
+  },
+  {
+    "path": "/products/custom-stealth-black-wrestling-singlet",
+    "title": "Custom Stealth Black Wrestling Singlet",
+    "description": "TT-WS-006 · Black and charcoal sublimated compression singlet for OEM team orders, custom art and private labels.",
+    "group": "Products"
+  },
+  {
     "path": "/size-guide",
     "title": "Size Guide Center",
     "description": "Compare fit references and US / EU size labels, check tolerances and plan team quantities.",

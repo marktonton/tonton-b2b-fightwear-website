@@ -1,6 +1,8 @@
 export const CONTENT_REVIEW_DATE = '2026-09-15';
 
 export const ROUTE_LAST_MODIFIED: Record<string, string> = {
+  '/products/custom-stealth-black-wrestling-singlet': '2026-12-28',
+  '/products/category/wrestling-singlets': '2026-12-28',
   '/products/mono-script-grip-hem-rash-guard': '2026-12-19',
   '/products/ice-mesh-silicone-grip-rash-guard': '2026-12-19',
   '/products/aero-block-short-sleeve-rash-guard': '2026-12-19',
@@ -47,7 +49,7 @@ export const ROUTE_LAST_MODIFIED: Record<string, string> = {
   '/products/dune-code-training-shorts': '2026-12-19',
   '/products/night-bloom-no-gi-kit': '2026-12-19',
   '/products/custom-black-camo-wrestling-singlet': '2026-12-23',
-  '/products': '2026-12-23',
+  '/products': '2026-12-28',
   '/products/category/rash-guards': '2026-12-21',
   '/products/category/mma-grappling-shorts': '2026-12-21',
   '/products/category/training-shorts': '2026-12-21',
