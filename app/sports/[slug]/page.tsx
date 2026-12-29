@@ -24,8 +24,8 @@ export function generateMetadata({params}: Props) {
     return withPageSocialMetadata({title:{absolute:c.title},description:c.intro,alternates:{canonical:'/sports/'+item.slug},openGraph:{images:[{url:c.styles[0].image,alt:c.product+' reference'}]}});
   }
   if(item.slug === 'wrestling-singlets') return withPageSocialMetadata({
-    title:{absolute:'Custom Wrestling Singlets for Teams & Clubs | TONTON'},
-    description:'Design custom wrestling singlets for youth and adult teams. Compare cuts, add names and club logos, and request a factory quote by size and color.',
+    title:{absolute:'Custom Wrestling Singlets Manufacturer | Teams & Clubs | TONTON'},
+    description:'Source custom wrestling singlets from TONTON for clubs, schools and brands. Compare six sublimated designs, adult and youth fits, sample approval and bulk OEM quotes.',
     alternates:{canonical:'/sports/wrestling-singlets'},
     openGraph:{images:[{url:'https://www.tontongear.com/wrestling/print-angle.webp',alt:'Wrestling singlet design reference'}]},
   });
