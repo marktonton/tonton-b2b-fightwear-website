@@ -603,18 +603,67 @@ export default function HomePage() {
       </section>
 
       {/* WHY BRANDS CHOOSE TONTON */}
-      <section className="why-brands-section" aria-labelledby="why-brands-title">
-        <div className="why-brands-copy">
+      <section className="tt-capabilities" aria-labelledby="why-brands-title">
+        <div className="tt-capabilities-intro">
           <p className="eyebrow">Why Brands Choose TONTON</p>
-          <h2 id="why-brands-title">Four capabilities for custom sportswear projects</h2>
-          <p>From design coordination to production support, our team helps turn custom sportswear concepts into clear, production-ready orders.</p>
+          <h2 id="why-brands-title">Your custom sportswear manufacturing partner</h2>
+          <p>From product development and artwork to in-house production and quality control, TONTON supports sportswear brands, clubs and wholesale buyers with OEM and ODM manufacturing.</p>
+          <a className="tt-capabilities-cta" href="/project-builder?source=homepage-capabilities">Discuss your project <span aria-hidden="true">→</span></a>
         </div>
-        <div className="why-brands-visual">
-          <img
-            src={resolveImage('/assets/factory/why-brands-choose-tonton.jpg')}
-            alt="Why brands choose TONTON capabilities"
-            loading="lazy"
-          />
+        <div className="tt-capabilities-grid">
+          {[
+            {
+              title: 'Product Development',
+              image: '/assets/factory/fabric-cutting/laser-cutting-head.webp',
+              alt: 'Precision cutting equipment processing custom sportswear fabric at the TONTON factory',
+              description: 'Develop styles, fit and fabric specifications around your target sport, size requirements and sample brief.',
+              href: '/products',
+              link: 'Explore product collections',
+            },
+            {
+              title: 'Custom Design & Sublimation',
+              image: '/assets/factory/sublimation-printing/printed-pattern-panels.webp',
+              alt: 'Custom sportswear graphics and garment panels prepared for sublimation printing at TONTON',
+              description: 'Coordinate artwork, team colors, logos and full-coverage sublimated graphics before bulk production.',
+              href: '/resources/prepare-artwork-for-sublimation',
+              link: 'Explore artwork preparation',
+            },
+            {
+              title: 'Manufacturing & Quality Control',
+              image: '/assets/factory/intelligent-sewing/sewing-line-aisle.webp',
+              alt: 'Intelligent hanging sewing production line inside TONTON’s Xiantao manufacturing facility',
+              description: 'In-house cutting, printing, sewing and garment inspection support consistent execution across production orders.',
+              href: '/factory',
+              link: 'Explore our factory',
+            },
+            {
+              title: 'OEM, ODM & Private Label Service',
+              image: '/assets/factory/packaging/garment-folding.webp',
+              alt: 'TONTON factory team folding finished custom sportswear for order preparation',
+              description: 'From sampling and order confirmation to private-label production, packaging and delivery coordination.',
+              href: '/service-support',
+              link: 'View manufacturing services',
+            },
+          ].map((capability) => (
+            <article className="tt-capabilities-card" key={capability.title}>
+              <div className="tt-capabilities-image">
+                <img
+                  src={resolveImage(capability.image)}
+                  alt={capability.alt}
+                  width={2048}
+                  height={1365}
+                  loading="lazy"
+                  decoding="async"
+                  onError={(event) => { event.currentTarget.hidden = true; }}
+                />
+              </div>
+              <div className="tt-capabilities-card-body">
+                <h3>{capability.title}</h3>
+                <p>{capability.description}</p>
+                <a href={capability.href}>{capability.link} <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
