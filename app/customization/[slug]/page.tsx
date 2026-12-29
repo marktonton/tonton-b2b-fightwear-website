@@ -97,9 +97,9 @@ export function generateMetadata({ params }: PageProps): Metadata {
     });
   }
   const seoTitles: Record<string, string> = {
-    'sublimated-rash-guards': 'Custom Rash Guard Manufacturer | BJJ & Private Label | TONTON',
+    'sublimated-rash-guards': 'Custom Rash Guard Manufacturer | Wholesale BJJ | TONTON',
     'sublimated-training-shorts': 'Custom Training Shorts Manufacturer | Private Label | TONTON',
-    'sublimated-bjj-mma-shorts': 'Custom MMA & Grappling Shorts Manufacturer | TONTON',
+    'sublimated-bjj-mma-shorts': 'Custom MMA Shorts Manufacturer | Wholesale Grappling Shorts | TONTON',
   };
   const title = seoTitles[category.id] ?? `${category.name} Customization | TONTON Sportswear`;
   const description = category.id === 'sublimated-rash-guards'
@@ -282,12 +282,31 @@ export default function CustomizationCategoryPage({ params }: { params: { slug: 
           </figure>
         </div>
         <div className="customization-shell customization-facts" aria-label="Project benefits">
-          <div><strong>10 PCS</strong><span>Low MOQ</span></div>
+          <div><strong>FROM 10 PCS</strong><span>Selected custom projects</span></div>
           <div><strong>FREE</strong><span>Custom mockup</span></div>
           <div><strong>OEM / ODM</strong><span>Development support</span></div>
           <div><strong>2004</strong><span>Sportswear experience</span></div>
         </div>
       </section>
+      {(isRashGuardPage || isFightShortsPage) && <section className="customization-shell" aria-label="Wholesale sourcing and service" style={{paddingTop:'32px',paddingBottom:'32px'}}>
+        <div style={{border:'1px solid #d9dee2',background:'#f5f6f7',padding:'clamp(18px,3vw,36px)'}}>
+          <p className="customization-kicker">FACTORY DIRECT / OEM · ODM</p>
+          <h2 style={{fontSize:'clamp(25px,3vw,40px)',lineHeight:1.15,margin:'8px 0 12px'}}>{isRashGuardPage ? 'Source wholesale custom rash guards' : 'Source custom MMA fight shorts in bulk'}</h2>
+          <p>{isRashGuardPage ? 'For BJJ academies, gyms, distributors and private-label brands: select your sleeve, fabric and artwork before sampling.' : 'For gyms, combat sports brands and distributors: compare fight-short cuts, fabric and liners before planning your size run.'}</p>
+          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,210px),1fr))',gap:'16px',margin:'24px 0'}}>
+            <div><strong>Low MOQ</strong><p>Selected projects from 10 pieces; confirm per design and color.</p></div>
+            <div><strong>Free design mockup</strong><p>Share artwork and branding for a project-specific visual proof.</p></div>
+            <div><strong>Sample &amp; QC</strong><p>Typical sample target 3–7 days after specifications and artwork are confirmed.</p></div>
+            <div><strong>Bulk &amp; delivery</strong><p>Approve the sample; production, packing and shipping terms are quoted separately.</p></div>
+          </div>
+          <div style={{display:'flex',flexWrap:'wrap',gap:'16px',alignItems:'center'}}>
+            <Link className="customization-button customization-button-red" href={builderHref}>Request a wholesale quote →</Link>
+            <Link className="customization-text-link" href={isRashGuardPage ? '/products/category/rash-guards' : '/products/category/mma-grappling-shorts'}>Browse design references →</Link>
+            <Link className="customization-text-link" href={isRashGuardPage ? '/blog/custom-bjj-rash-guards-academy-buying-guide' : '/blog/how-to-choose-custom-mma-shorts'}>Read the buying guide →</Link>
+            <Link className="customization-text-link" href="/service-support">Review service terms →</Link>
+          </div>
+        </div>
+      </section>}
       <section id="factory-review" className="mill-check">
         <img loading="lazy" width="1600" height="1067"
           src={resolveImage(isRashGuardPage ? '/assets/factory/factory-slider-07.jpg' : isTrainingShortsPage ? '/assets/factory/quality-control/quality-check-01.JPG' : '/assets/factory/factory-slider-04.jpg')}
