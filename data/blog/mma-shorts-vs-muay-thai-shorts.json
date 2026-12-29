@@ -107,6 +107,10 @@
         [
           "Custom Muay Thai shorts development",
           "/sports/muay-thai-shorts"
+        ],
+        [
+          "Muay Thai shorts size guide",
+          "/blog/muay-thai-shorts-size-guide"
         ]
       ]
     },
@@ -208,6 +212,8 @@
     ]
   ],
   "related": [
+    "boxing-shorts-vs-muay-thai-shorts",
+    "muay-thai-shorts-size-guide",
     "custom-mma-fight-shorts-vs-2-in-1-grappling-shorts",
     "custom-fightwear-sample-approval-checklist",
     "custom-fightwear-quality-control-checklist"

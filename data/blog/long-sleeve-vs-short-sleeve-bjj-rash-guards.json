@@ -1,0 +1,181 @@
+{
+  "slug": "long-sleeve-vs-short-sleeve-bjj-rash-guards",
+  "title": "Long Sleeve vs Short Sleeve BJJ Rash Guards: Which Should Your Academy Order?",
+  "seoTitle": "Long vs Short Sleeve BJJ Rash Guards | TONTON",
+  "builderProduct": "Rash Guard",
+  "category": "Fightwear Buying Guide",
+  "description": "Compare sleeve coverage, fit, artwork, training use and sample checks when choosing long or short sleeve custom BJJ rash guards for an academy.",
+  "answer": "Long-sleeve rash guards cover more of the arms, while short-sleeve rash guards leave more skin exposed and have a shorter sleeve pattern. Neither is universally better. Choose based on gym preference, coverage, fabric comfort, sleeve movement and the applicable event rules; sample both cuts if you plan a mixed academy range.",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "author": "TONTON",
+  "hero": {
+    "src": "https://assets.tontongear.com/assets/products/two-tone-long-sleeve-rash-guard/two-tone-long-sleeve-white.webp",
+    "alt": "White two-tone long sleeve rash guard design",
+    "caption": "TONTON long-sleeve design reference; final construction is sample-dependent."
+  },
+  "basis": "Based on TONTON long- and short-sleeve references, its 220 GSM fabric specification and IBJJF uniform information; no claim of injury prevention or comparative lab testing.",
+  "sections": [
+    {
+      "id": "compare",
+      "title": "Long sleeve vs short sleeve at a glance",
+      "paragraphs": [
+        "The key difference is coverage, not an automatic difference in fabric or compression. A garment’s knit, pattern and finish matter independently of sleeve length."
+      ],
+      "table": {
+        "caption": "Sleeve comparison",
+        "columns": [
+          "Decision",
+          "Long sleeve",
+          "Short sleeve"
+        ],
+        "rows": [
+          [
+            "Coverage",
+            "From shoulder toward wrist",
+            "Typically upper arm"
+          ],
+          [
+            "Fit checks",
+            "Wrist opening, elbow bend and sleeve twist",
+            "Bicep opening, armhole and sleeve hem"
+          ],
+          [
+            "Artwork",
+            "Sleeve panels can carry longer graphics",
+            "Limited sleeve area; prioritize chest and back"
+          ],
+          [
+            "Assortment",
+            "Useful where members prefer arm coverage",
+            "Useful where members prefer less sleeve fabric"
+          ],
+          [
+            "Rules",
+            "Confirm event-specific requirements",
+            "Confirm event-specific requirements"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "long-sleeve",
+      "title": "When is a long sleeve worth sampling?",
+      "paragraphs": [
+        "If members prefer greater fabric coverage during mat practice, a long sleeve provides a longer surface between the arm and the mat. This is a clothing-coverage choice, not a guarantee against infection, injury or abrasion.",
+        "Check how the sleeve tracks through an elbow bend. The cuff should align with the desired wrist position without distracting bunching; ask the factory to record sleeve length and cuff opening."
+      ],
+      "links": [
+        [
+          "Two-tone long sleeve reference",
+          "/products/two-tone-long-sleeve-rash-guard"
+        ]
+      ]
+    },
+    {
+      "id": "short-sleeve",
+      "title": "When should an academy choose a short sleeve?",
+      "paragraphs": [
+        "Short sleeves leave the forearm uncovered and simplify the sleeve panel. Some members prefer this feel; others prefer the additional coverage of a long sleeve. Do not assume that short sleeves have better heat management regardless of fabric.",
+        "Inspect the sleeve hem while the arm is bent and raised. Confirm the bicep opening with the intended fit rather than relying on the body size label."
+      ],
+      "image": {
+        "src": "https://assets.tontongear.com/assets/products/cosmic-blast-rash-guard/cosmic-blast-customer-front.webp",
+        "alt": "Customer photograph of TONTON Cosmic Blast short-sleeve rash guard",
+        "caption": "Existing TONTON customer photograph of the short-sleeve rash guard reference."
+      },
+      "links": [
+        [
+          "Cosmic Blast short sleeve reference",
+          "/products/cosmic-blast-short-sleeve-rash-guard"
+        ]
+      ]
+    },
+    {
+      "id": "fabric",
+      "title": "Compare the same material before evaluating the cuts",
+      "paragraphs": [
+        "A like-for-like comparison is more useful than comparing a thick long sleeve with a thin short sleeve. TONTON’s published 220 GSM stretch-knit reference is 85% polyester and 15% spandex; it is one option, not a mandatory specification.",
+        "Order swatches, inspect coverage under stretch and agree on the sewing construction, care instructions and any optional anti-slip hem before the sample."
+      ],
+      "links": [
+        [
+          "220 GSM fabric reference",
+          "/fabrics/220-gsm-stretch-knit"
+        ]
+      ]
+    },
+    {
+      "id": "order",
+      "title": "Plan a coordinated academy range",
+      "paragraphs": [
+        "Use one chest crest, color palette and back identity, then adapt sleeve artwork. Approve each pattern and its size chart separately. Start with a known member size breakdown rather than guessing that each sleeve length will sell equally.",
+        "A practical launch can use one core design in both sleeve lengths and reserve complex sleeve graphics for a second release. Ask whether the fit patterns and decoration setup change the minimum order for each variant."
+      ],
+      "bullets": [
+        "Choose sleeve mix from member preferences and use cases.",
+        "Record fit measurements and the artwork version for each cut.",
+        "Approve fabric swatches, physical samples and size breakdown.",
+        "Confirm reorder continuity and color matching with the factory."
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "What about no-gi competition?",
+      "paragraphs": [
+        "Do not infer competition eligibility from sleeve length alone. Check the organizer’s current clothing requirements, including color and markings, and the effective dates of any changes. Different associations and event divisions may have different rules."
+      ],
+      "links": [
+        [
+          "Custom rash guards for clubs",
+          "/customization/sublimated-rash-guards"
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Is long sleeve better for BJJ?",
+      "It is better only if its additional coverage and fit match the wearer’s preference and intended use."
+    ],
+    [
+      "Are short sleeves cooler?",
+      "Less sleeve fabric can change the feel, but fabric and conditions also matter."
+    ],
+    [
+      "Can we use the same artwork?",
+      "Yes, adapt sleeve placement and approve separate proofs."
+    ],
+    [
+      "Is 220 GSM required?",
+      "No. It is a TONTON reference option; approve material and fit for your project."
+    ]
+  ],
+  "related": [
+    "custom-bjj-rash-guards-academy-buying-guide",
+    "what-is-a-rash-guard",
+    "how-to-choose-fabric-for-custom-rash-guards"
+  ],
+  "links": [
+    [
+      "Custom rash guards",
+      "/customization/sublimated-rash-guards"
+    ],
+    [
+      "Fabric library",
+      "/fabrics/220-gsm-stretch-knit"
+    ]
+  ],
+  "sources": [
+    {
+      "label": "IBJJF — uniform requirements",
+      "url": "https://ibjjf.com/uniform",
+      "note": "Official uniform information; check event and effective-date requirements."
+    },
+    {
+      "label": "TONTON 220 GSM stretch knit",
+      "url": "https://www.tontongear.com/fabrics/220-gsm-stretch-knit",
+      "note": "Published reference material."
+    }
+  ]
+}

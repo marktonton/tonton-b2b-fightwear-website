@@ -1,0 +1,169 @@
+{
+  "slug": "what-are-compression-shirts-made-of",
+  "title": "What Are Compression Shirts Made Of? Fabric, GSM and Custom Fit",
+  "seoTitle": "What Are Compression Shirts Made Of? | TONTON",
+  "builderProduct": "Compression Shirts",
+  "category": "Fightwear Buying Guide",
+  "description": "Understand polyester, nylon, spandex, knit structure and GSM in compression shirts, and learn how to approve materials for a custom private-label order.",
+  "answer": "Compression shirts are commonly made from stretch-knit blends of polyester or nylon with elastane (also called spandex). Composition, knit structure, fabric weight, recovery and pattern all affect how the garment fits. TONTON’s 220 GSM reference is 85% polyester and 15% spandex; it is one material option, not the definition of every compression shirt.",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "author": "TONTON",
+  "hero": {
+    "src": "https://assets.tontongear.com/assets/fabrics/220gsm-stretch-knit/main-fabric.webp",
+    "alt": "TONTON 220 GSM stretch knit fabric detail",
+    "caption": "TONTON fabric library photograph: 85% polyester / 15% spandex reference, not a universal material specification."
+  },
+  "basis": "Based on TONTON’s published stretch-knit and compression shirt references; no comparative performance, pressure or laboratory test results are asserted.",
+  "sections": [
+    {
+      "id": "materials",
+      "title": "What materials are used in compression shirts?",
+      "paragraphs": [
+        "A garment’s stated fiber percentages identify its composition, not the entire fabric performance. A knit made with polyester and elastane may feel different from another knit with the same percentages because yarn, knit structure and finishing can differ."
+      ],
+      "table": {
+        "caption": "Common fibers in stretch-knit apparel",
+        "columns": [
+          "Fiber",
+          "General role",
+          "What buyers should verify"
+        ],
+        "rows": [
+          [
+            "Polyester",
+            "Common base fiber in printed performance knits",
+            "Actual fabric and print compatibility"
+          ],
+          [
+            "Nylon / polyamide",
+            "Alternative synthetic base fiber",
+            "Finish, stretch, care and decoration compatibility"
+          ],
+          [
+            "Elastane / spandex",
+            "Elastic fiber in the blend",
+            "Recovery and actual garment fit"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gsm",
+      "title": "What does 220 GSM mean?",
+      "paragraphs": [
+        "GSM means grams per square metre, a measure of fabric mass per unit area. It does not directly measure opacity, compression level, durability or fabric thickness. Two fabrics at the same GSM can behave differently.",
+        "The TONTON 220 GSM reference is an 85/15 polyester-spandex knit intended for rash guards and compression tops. Compare a swatch and physical sample rather than treating the number alone as a performance specification.",
+        "If a specification lists 220 GSM, ask whether it is the nominal figure and whether a tolerance is agreed. A sample from a different fabric lot should be compared to the agreed material standard before bulk cutting."
+      ],
+      "links": [
+        [
+          "220 GSM stretch-knit fabric",
+          "/fabrics/220-gsm-stretch-knit"
+        ]
+      ]
+    },
+    {
+      "id": "design",
+      "title": "What determines stretch and fit?",
+      "paragraphs": [
+        "Specify the intended fit and verify stretch directions, recovery, neck opening, sleeve opening and body length. A higher elastane percentage does not guarantee a specific pressure or fit. Pattern dimensions and knit construction also influence the result.",
+        "For a private-label order, agree on the selected fabric before grading the pattern. Changing to a different knit after approval can require a new fit sample."
+      ],
+      "image": {
+        "src": "https://assets.tontongear.com/assets/products/white-compression-rash-guard/white-rash-guard-front.webp",
+        "alt": "White short sleeve compression rash guard design",
+        "caption": "TONTON product design reference; check actual fabric and opacity on a sample."
+      },
+      "links": [
+        [
+          "White compression rash guard reference",
+          "/products/white-short-sleeve-compression-rash-guard"
+        ]
+      ]
+    },
+    {
+      "id": "print",
+      "title": "Which material is suitable for sublimation?",
+      "paragraphs": [
+        "Sublimation is commonly selected for compatible polyester-rich fabric. Confirm the actual fabric, print process and color on a physical swatch. Do not assume that every nylon or polyester-blend material accepts the same process and finishing.",
+        "Stretch the approved light-colored print and inspect color and coverage under ordinary lighting. This is a sample inspection, not a standardized opacity or durability test."
+      ]
+    },
+    {
+      "id": "spec",
+      "title": "How to write a fabric brief",
+      "paragraphs": [
+        "Request a fabric code, composition, nominal GSM, knit details and care instructions. If your project requires test values, state the methods and acceptance criteria in the brief rather than converting a marketing description into a technical claim."
+      ],
+      "bullets": [
+        "Fiber percentages, fabric code, nominal weight and agreed tolerance.",
+        "Fit profile, stretch directions and recovery requirements.",
+        "Print method, logo placement and color proof.",
+        "Care instructions, physical swatch and approved fit sample."
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "How should a sportswear brand choose a fabric?",
+      "paragraphs": [
+        "Start from intended use, desired hand feel and fit, then compare suitable swatches and sample garments. Keep the approved fabric reference and pattern version linked for reorders. Contact the manufacturer when a replacement fabric is proposed."
+      ],
+      "links": [
+        [
+          "Custom compression shirts",
+          "/sports/compression-shirts"
+        ],
+        [
+          "Rash guard fabric selection",
+          "/blog/how-to-choose-fabric-for-custom-rash-guards"
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Is spandex the same as elastane?",
+      "They are common names for the elastic fiber category."
+    ],
+    [
+      "Is polyester or nylon always better?",
+      "No. Compare actual knit, finish, print compatibility and intended use."
+    ],
+    [
+      "Does higher GSM mean more compression?",
+      "No. GSM measures fabric mass per area, not garment pressure."
+    ],
+    [
+      "Can a manufacturer customize fabric?",
+      "Discuss available fabric options and approve the selected material and sample before ordering."
+    ]
+  ],
+  "related": [
+    "what-is-a-rash-guard",
+    "what-do-compression-shorts-do",
+    "how-to-choose-fabric-for-custom-rash-guards"
+  ],
+  "links": [
+    [
+      "Compression shirts",
+      "/sports/compression-shirts"
+    ],
+    [
+      "220 GSM stretch knit",
+      "/fabrics/220-gsm-stretch-knit"
+    ]
+  ],
+  "sources": [
+    {
+      "label": "TONTON 220 GSM stretch knit",
+      "url": "https://www.tontongear.com/fabrics/220-gsm-stretch-knit",
+      "note": "Published composition and intended applications."
+    },
+    {
+      "label": "TONTON compression shirts",
+      "url": "https://www.tontongear.com/sports/compression-shirts",
+      "note": "Published customization options."
+    }
+  ]
+}
