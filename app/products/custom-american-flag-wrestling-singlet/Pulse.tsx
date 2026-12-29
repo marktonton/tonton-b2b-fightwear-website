@@ -1,5 +1,5 @@
 'use client';
-import {WrestlingFactory,WrestlingWorkflow,RelatedWrestling} from '../../../components/WrestlingB2B';
+import {WrestlingFactory,WrestlingWorkflow,RelatedWrestling,BuyerServices} from '../../../components/WrestlingB2B';
 import {Overview,Options,Inquiry} from './Sections';
 import {useState,useRef} from 'react';
 const data=[['YXS','25.5-26','23.5-24','27-28','23.5',''],['YS','26-27','24-25.5','28-29.5','24.5','40-60'],['YM','27-29.5','25.5-27','29.5-31.5','25.5','60-75'],['YL','29.5-32','27-28','31.5-33.5','26.5','75-90'],['AXS','32-35','28-29','33.5-35','27.5','90-110'],['AS','35-37.5','29-32','35-37.5','29.5','110-130'],['AM','37.5-41','32-35','37.5-41','30.5','130-155'],['AL','41-44','35-38','41-44','31.5','155-185'],['AXL','44-48.5','38-43','44-47','33','185-225'],['A2XL','48.5-53.5','43-47.5','47-50.5','34','225-275'],['A3XL','53.5-58','47.5-52.5','50.5-53.5','35','275+']];
@@ -7,7 +7,7 @@ export default function Pulse(){
  const [q,setQ]=useState<number[]>(()=>data.map(()=>0));
  const [slide,select]=useState(0), [metric,setMetric]=useState(false);
  const dialog=useRef<HTMLDialogElement>(null);
- const base='/ws004/';
+ const base='https://assets.tontongear.com/assets/wrestling/TT-WS-004/';
  const labels=['Front','Fit front','Fit back','Size chart'];
  const media=(i:number)=>i!==3?<img width="1086" height="1448" src={base+['front','model-front','model-back'][i]+'.webp'} alt={['Black and white American flag wrestling singlet with TONTON chest band','Front fit showing distressed stars and stripes and black leg bands','Rear fit showing the bald eagle on the racerback'][i]}/>:
  <svg viewBox="0 0 1086 1448" role="img" aria-label="TONTON SPORTS TD-1100 singlet measurement guide and size chart in inches and pounds" fontFamily="Arial,sans-serif" fontSize="16" fontWeight="400" fill="#141414">
@@ -57,7 +57,7 @@ export default function Pulse(){
 #ws004 .artwork li{margin:18px 0;padding-left:6px}
 #ws004 .artwork li::marker{color:#ce1230}
 #ws004 .artwork img{aspect-ratio:4/3;object-fit:cover}
-#ws004 #quote{max-width:1210px;margin:0 auto 5vw;text-align:center;padding:5% 4%;background:linear-gradient(#06111dcc,#06111ddd),url(/assets/process/04-smart-hanging-line.webp) center/cover,#101c26}
+#ws004 #quote{max-width:1210px;margin:0 auto 5vw;text-align:center;padding:5% 4%;background:linear-gradient(#06111dcc,#06111ddd),url(https://assets.tontongear.com/assets/factory/intelligent-sewing/sewing-line-aisle.webp) center/cover,#101c26}
 #ws004 #quote p{margin:12px auto;color:white}
 #ws004 #quote nav{justify-content:center;margin-top:28px}
 #ws004 #quote .wsbtn{background:white;color:#101c26;border-radius:40px}
@@ -146,10 +146,10 @@ export default function Pulse(){
  <button aria-label="Previous image" onClick={()=>select((slide+labels.length-1)%labels.length)}>←</button><button aria-label="Next image" onClick={()=>select((slide+1)%labels.length)}>→</button></div></div><nav><a href="#sizes">Size chart ↓</a><a href="#quote">Request a quote ↓</a></nav></div>
 <div><small>FACTORY DIRECT · OEM / ODM　 /　 TT-WS-004</small><h1>Custom American Flag Wrestling Singlet</h1><p>Distressed stars and stripes frame a solid black chest band for your team name. A bald eagle spans the racerback. Keep the monochrome print or send your club colors and crest for a custom layout.</p>
 <div className="b2bQuote"><strong>MOQ from 10 pieces*</strong><p>For teams, clubs, brands and distributors. *Final minimum varies by design, color and material.</p></div><dl><dt>Fabric</dt><dd>88% micro polyester / 12% spandex · Four-way stretch · Moisture-wicking and quick-drying</dd><dt>Fit</dt><dd>Compression · Youth YXS–YL and adult AXS–A3XL (men’s chart)</dd><dt>Construction</dt><dd>Reinforced flatlock stitching and close-fitting leg openings</dd><dt>Decoration</dt><dd>Full sublimation · Custom colors and logos</dd><dt>Private label</dt><dd>Custom logos, team names, labels and packaging</dd><dt>Production</dt><dd>Xiantao, China · Sampling and bulk manufacturing</dd></dl>
-<nav className="b2bActions"><a className="wsbtn" href="#quote">REQUEST FACTORY QUOTE →</a><a className="b2bOutline" href="#quote">Request a custom sample</a><a href="#sizes">Plan team quantities ↓</a></nav></div></section><dialog ref={dialog}><button onClick={()=>dialog.current?.close()}>Close ×</button>{media(slide)}</dialog>
+<nav className="b2bActions"><a className="wsbtn" href="#quote">REQUEST FACTORY QUOTE →</a><a className="b2bOutline" href="#quote">Request a custom sample</a><a href="#sizes">Plan team quantities ↓</a></nav><BuyerServices/></div></section><dialog ref={dialog}><button onClick={()=>dialog.current?.close()}>Close ×</button>{media(slide)}</dialog>
 <nav className="wsJump" aria-label="Product sections">{[['overview','Overview'],['options','Customization'],['technical','Specifications'],['production','Factory'],['order-process','Order process'],['sizes','Size guide'],['related','More styles'],['faq','FAQ'],['quote','Inquiry']].map(([id,label])=><a key={id} href={'#'+id}>{label}</a>)}</nav>
 <div className="stats"><div><b>2004</b>Established</div><div><b>30+</b>Designers</div><div><b>200+</b>Employees</div><div><b>100,000</b>Pieces/month · Factory-wide capacity</div></div>
-<Options/><Overview/><WrestlingFactory/><WrestlingWorkflow/>
+<Options/><Overview/><WrestlingFactory current={4}/><WrestlingWorkflow/>
 <section id="sizes"><small>TEAM ORDER SIZE BREAKDOWN</small><h2>Build your size breakdown</h2><p>Measure around the fullest chest and hips and the narrowest waist. Keep the tape level. Measure length from the top of the shoulder to the hem. Use weight as a secondary guide.</p><div className="bar"><div><button aria-pressed={!metric} onClick={()=>setMetric(false)}>Inches / lb</button><button aria-pressed={metric} onClick={()=>setMetric(true)}>CM / kg</button></div><strong aria-live="polite">{total} pcs</strong></div>
 <div className="scroll"><table><thead><tr><th>Size</th><th>Qty</th><th>Chest</th><th>Waist</th><th>Hips</th><th>Length</th><th>Approx. weight</th></tr></thead><tbody>{data.map(([size,...cells],i)=><tr key={size}><th scope="row">{size}</th><td><input type="number" min="0" max="99999" aria-label={size+' quantity'} value={q[i]||''} placeholder="0" onChange={e=>{const n=Math.min(99999,Math.max(0,Math.floor(Number(e.target.value)||0)));setQ(prev=>prev.map((a,j)=>j===i?n:a))}}/></td>{cells.map((v,j)=><td key={j}>{v?v.replace(/[0-9.]+/g,n=>metric?String(Math.round(Number(n)*(j===4?0.45359237:2.54)*10)/10):n).replace('-','–'):<em>Confirm</em>}</td>)}</tr>)}</tbody></table></div>
 <p>Men’s singlet chart · TD-1100 reference only. Confirm the fit and measurements for this style before ordering. Allow ±1 inch (2.54 cm). <em>Confirm YXS weight with the factory before ordering.</em> Metric values are rounded.</p><a href="#quote" className="wsbtn">Use this breakdown for a quote ↓</a></section>

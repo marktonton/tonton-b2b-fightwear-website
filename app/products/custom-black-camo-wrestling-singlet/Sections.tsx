@@ -6,7 +6,7 @@ const details=[
 ] as const;
 export function Crop({index}:{index:number}){
  const [name,,side,x,y,w]=details[index];
- return <div className="wsCrop"><img loading="lazy" alt={name+' on TT-WS-001'} src={side?'/ws001/back.webp':'/ws001/front.webp'} style={{width:108600/w+'%',left:50-x*100/w+'%',top:50-y*100/w+'%'}}/></div>
+ return <div className="wsCrop"><img loading="lazy" alt={name+' on TT-WS-001'} src={side?'https://assets.tontongear.com/assets/wrestling/TT-WS-001/back.webp':'https://assets.tontongear.com/assets/wrestling/TT-WS-001/front.webp'} style={{width:108600/w+'%',left:50-x*100/w+'%',top:50-y*100/w+'%'}}/></div>
 }
 const options=[
  ['Team colors','Send Pantone codes or a physical swatch.','M4 4h16v16H4z M4 12h16M12 4v16'],
@@ -27,7 +27,7 @@ export function Overview(){return <>
  <section id="technical" className="b2bTechnical"><div><small>TECHNICAL SPECIFICATIONS</small><h2>Manufacturing specifications</h2><p>A solid black chest keeps your crest visible against the olive and sand print. The narrow racerback takes a vertical name, leaving the thigh free for a secondary mark.</p><p>For team orders, send the longest name and the smallest size together. Our designers can check the layout before you approve the sample.</p><a href="/resources/prepare-artwork-for-sublimation">Prepare your artwork →</a></div><dl><dt>Fabric</dt><dd>88% micro polyester / 12% spandex</dd><dt>Performance</dt><dd>Four-way stretch, moisture-wicking and quick-dry</dd><dt>Fit &amp; construction</dt><dd>Compression fit, comfortable leg openings and reinforced flatlock seams</dd><dt>Decoration</dt><dd>Full digital sublimation with custom artwork</dd><dt>Branding</dt><dd>Custom team logo, labels and packaging</dd><dt>Size runs</dt><dd>Youth and adult; confirm against approved sample</dd><dt>Service</dt><dd>OEM / ODM, custom sample and bulk production</dd></dl></section>
 </>}
 export function Options(){return <section id="options"><small>OEM &amp; PRIVATE LABEL</small><h2>Customize your singlet</h2><p>Choose what to change from TT-WS-001. We confirm availability, minimums and sample costs for your selection.</p><div className="wsTiles four">{options.map(([title,copy,d])=><article key={title}><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#b71934" strokeWidth="1.5"><path d={d}/></svg><h3>{title}</h3><p>{copy}</p></article>)}</div><a href="/sports/wrestling-singlets">Explore full customization →</a></section>}
-export function Factory(){return <><Banner factory/><WrestlingFactory/></>}
+export function Factory(){return <><Banner factory/><WrestlingFactory current={1}/></>}
 export function Inquiry({total,list}:{total:number,list:string}){
  const [status,setStatus]=useState(''),[busy,setBusy]=useState(false),[done,setDone]=useState(false);
  async function submit(e:FormEvent<HTMLFormElement>){

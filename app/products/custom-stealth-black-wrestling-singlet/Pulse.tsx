@@ -7,7 +7,7 @@ export default function Pulse(){
  const [q,setQ]=useState<number[]>(()=>data.map(()=>0));
  const [slide,select]=useState(0), [metric,setMetric]=useState(false);
  const dialog=useRef<HTMLDialogElement>(null);
- const base='/ws006/';
+ const base='https://assets.tontongear.com/assets/wrestling/TT-WS-006/';
  const labels=['Front','Back','Fit front','Alternate front','Size chart'];
  const media=(i:number)=>i!==4?<img width="1086" height="1448" src={base+['front','back','model-front','alternate-front'][i]+'.webp'} alt={['TONTON custom stealth black wrestling singlet front with charcoal brushstroke print','Rear racerback view with vertical team logo','Men’s black wrestling singlet on model, front compression fit','Alternate front view of black sublimated wrestling singlet'][i]}/>:
  <svg viewBox="0 0 1086 1448" role="img" aria-label="TONTON SPORTS TD-1100 singlet measurement guide and size chart in inches and pounds" fontFamily="Arial,sans-serif" fontSize="16" fontWeight="400" fill="#141414">
@@ -57,7 +57,7 @@ export default function Pulse(){
 #ws006 .artwork li{margin:18px 0;padding-left:6px}
 #ws006 .artwork li::marker{color:#ce1230}
 #ws006 .artwork img{aspect-ratio:4/3;object-fit:cover}
-#ws006 #quote{max-width:1210px;margin:0 auto 5vw;text-align:center;padding:5% 4%;background:linear-gradient(#06111dcc,#06111ddd),url(/assets/process/04-smart-hanging-line.webp) center/cover,#101c26}
+#ws006 #quote{max-width:1210px;margin:0 auto 5vw;text-align:center;padding:5% 4%;background:linear-gradient(#06111dcc,#06111ddd),url(https://assets.tontongear.com/assets/factory/intelligent-sewing/sewing-line-aisle.webp) center/cover,#101c26}
 #ws006 #quote p{margin:12px auto;color:white}
 #ws006 #quote nav{justify-content:center;margin-top:28px}
 #ws006 #quote .wsbtn{background:white;color:#101c26;border-radius:40px}
@@ -149,7 +149,7 @@ export default function Pulse(){
 <nav className="b2bActions"><a className="wsbtn" href="#quote">REQUEST FACTORY QUOTE →</a><a className="b2bOutline" href="#quote">Request a custom sample</a><a href="#sizes">Plan team quantities ↓</a></nav><BuyerServices/></div></section><dialog ref={dialog}><button onClick={()=>dialog.current?.close()}>Close ×</button>{media(slide)}</dialog>
 <nav className="wsJump" aria-label="Product sections">{[['overview','Overview'],['options','Customization'],['technical','Specifications'],['production','Factory'],['order-process','Order process'],['sizes','Size guide'],['related','More styles'],['faq','FAQ'],['quote','Inquiry']].map(([id,label])=><a key={id} href={'#'+id}>{label}</a>)}</nav>
 <div className="stats"><div><b>2004</b>Established</div><div><b>30+</b>Designers</div><div><b>200+</b>Employees</div><div><b>100,000</b>Pieces/month · Factory-wide capacity</div></div>
-<Options/><Overview/><WrestlingFactory/><WrestlingWorkflow/>
+<Options/><Overview/><WrestlingFactory current={6}/><WrestlingWorkflow/>
 <section id="sizes"><small>TEAM ORDER SIZE BREAKDOWN</small><h2>Build your size breakdown</h2><p>Measure around the fullest chest and hips and the narrowest waist. Keep the tape level. Measure length from the top of the shoulder to the hem. Use weight as a secondary guide.</p><div className="bar"><div><button aria-pressed={!metric} onClick={()=>setMetric(false)}>Inches / lb</button><button aria-pressed={metric} onClick={()=>setMetric(true)}>CM / kg</button></div><strong aria-live="polite">{total} pcs</strong></div>
 <div className="scroll"><table><thead><tr><th>Size</th><th>Qty</th><th>Chest</th><th>Waist</th><th>Hips</th><th>Length</th><th>Approx. weight</th></tr></thead><tbody>{data.map(([size,...cells],i)=><tr key={size}><th scope="row">{size}</th><td><input type="number" min="0" max="99999" aria-label={size+' quantity'} value={q[i]||''} placeholder="0" onChange={e=>{const n=Math.min(99999,Math.max(0,Math.floor(Number(e.target.value)||0)));setQ(prev=>prev.map((a,j)=>j===i?n:a))}}/></td>{cells.map((v,j)=><td key={j}>{v?v.replace(/[0-9.]+/g,n=>metric?String(Math.round(Number(n)*(j===4?0.45359237:2.54)*10)/10):n).replace('-','–'):<em>Confirm</em>}</td>)}</tr>)}</tbody></table></div>
 <p>Men’s singlet chart · TD-1100 reference only. Confirm the fit and measurements for this style before ordering. Allow ±1 inch (2.54 cm). <em>Confirm YXS weight with the factory before ordering.</em> Metric values are rounded.</p><a href="#quote" className="wsbtn">Use this breakdown for a quote ↓</a></section>
