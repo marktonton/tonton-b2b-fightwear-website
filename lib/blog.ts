@@ -1,3 +1,12 @@
+import guideA02 from '../data/blog/boxing-shorts-vs-muay-thai-shorts.json';
+import guideA03 from '../data/blog/long-sleeve-vs-short-sleeve-bjj-rash-guards.json';
+import guideA04 from '../data/blog/vale-tudo-shorts-vs-compression-shorts.json';
+import guideA05 from '../data/blog/wrestling-singlet-size-chart.json';
+import guideA06 from '../data/blog/muay-thai-shorts-size-guide.json';
+import guideA07 from '../data/blog/what-is-a-rash-guard.json';
+import guideA08 from '../data/blog/what-are-compression-shirts-made-of.json';
+import guideA09 from '../data/blog/what-do-compression-shorts-do.json';
+import guideA10 from '../data/blog/best-wrestling-singlets-buying-guide.json';
 import mmaVsMuayThai from '../data/blog/mma-shorts-vs-muay-thai-shorts.json';
 import reorder from '../data/blog/club-fightwear-reorder-sheet.json';
 import womensCapsule from '../data/blog/womens-custom-mma-fightwear-capsule-guide.json';
@@ -38,7 +47,7 @@ export type BlogPost = {
   download?: { href: string; label: string };
 };
 // Register one JSON content file here to publish another article. Dates live in the content.
-export const BLOG_POSTS: BlogPost[] = [mmaVsMuayThai, reorder, nogi, teamKits, womensCapsule, orderTimeline, quoteComparison, ibjjf2027, techPack, skuAssortment, qualityControl, gymLine, highsplit, sublimated, comparison, grappling, artwork, sizing, fabricFit, capsule, academy, selection, construction, fabric, printing, approval, cost];
+export const BLOG_POSTS: BlogPost[] = [mmaVsMuayThai, guideA02, guideA03, guideA04, guideA05, guideA06, guideA07, guideA08, guideA09, guideA10, reorder, nogi, teamKits, womensCapsule, orderTimeline, quoteComparison, ibjjf2027, techPack, skuAssortment, qualityControl, gymLine, highsplit, sublimated, comparison, grappling, artwork, sizing, fabricFit, capsule, academy, selection, construction, fabric, printing, approval, cost];
 export const getBlogPost = (slug: string) => BLOG_POSTS.find(post => post.slug === slug);
 export const blogReadTime = (post: BlogPost) => {
   const words = [post.answer, ...post.sections.flatMap(section => [

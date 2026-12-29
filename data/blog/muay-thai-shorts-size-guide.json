@@ -1,0 +1,208 @@
+{
+  "slug": "muay-thai-shorts-size-guide",
+  "title": "Muay Thai Shorts Size Guide: Waist, Length and Bulk Order Fit",
+  "seoTitle": "Muay Thai Shorts Size Guide | TONTON",
+  "builderProduct": "Muay Thai Shorts",
+  "category": "Fightwear Buying Guide",
+  "description": "Learn how to measure Muay Thai shorts, compare relaxed and stretched waist, choose leg clearance and build a size breakdown for custom orders.",
+  "answer": "Choose Muay Thai shorts by intended waist position, relaxed and stretched waistband, rise, outseam, leg opening and side-split height. Traditional wide-leg and retro cuts can fit differently at the same size label. Request the selected pattern’s actual measurements rather than applying a generic size chart.",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "author": "TONTON",
+  "hero": {
+    "src": "https://assets.tontongear.com/assets/products/midnight-navy-muay-thai-shorts/midnight-navy-muay-thai-shorts-front.webp",
+    "alt": "Midnight Navy Muay Thai shorts with gathered waistband and side openings",
+    "caption": "TONTON Muay Thai shorts design reference; confirm finished fabric and measurements on a physical sample."
+  },
+  "basis": "Based on TONTON Muay Thai customization and Midnight Navy design reference. A verified numeric chart for this style has not been published; the table is a measurement checklist, not invented size ranges.",
+  "sections": [
+    {
+      "id": "measure",
+      "title": "How to measure Muay Thai shorts",
+      "paragraphs": [
+        "Use body waist measurements at the intended waistband position, then compare with the supplier’s finished garment specification. A gathered elastic waist needs both relaxed and stretched measurements; ask how stretched measurements are taken.",
+        "If you have a reliable sample, lay it flat naturally, without stretching it except for the agreed stretch check. Record whether a dimension is flat width or full circumference; confusing those two can create a large sizing error."
+      ],
+      "table": {
+        "caption": "Measurement checklist — request values for each size",
+        "columns": [
+          "Measurement",
+          "How to record",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Body waist",
+            "Circumference at intended position",
+            "Starting point for selecting a size"
+          ],
+          [
+            "Relaxed waist",
+            "Flat width or circumference, clearly labeled",
+            "Baseline elastic fit"
+          ],
+          [
+            "Stretched waist",
+            "Agree on stretch method",
+            "Waist extension and comfort"
+          ],
+          [
+            "Front rise",
+            "Waist top to crotch seam",
+            "Waist position and coverage"
+          ],
+          [
+            "Outseam / inseam",
+            "Agree measurement path",
+            "Overall length"
+          ],
+          [
+            "Leg opening",
+            "Flat opening or circumference",
+            "Leg clearance"
+          ],
+          [
+            "Side opening",
+            "Hem to split top",
+            "Movement and appearance"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cut",
+      "title": "Traditional vs retro fit",
+      "paragraphs": [
+        "Traditional wide cuts may have generous leg volume; shorter retro cuts can alter the rise, length and side opening. Do not assume that a shorter inseam automatically provides a wider range of movement.",
+        "Request drawings or measurements for the two patterns if deciding between them. Keep the same waistband reference position when comparing samples."
+      ],
+      "links": [
+        [
+          "Muay Thai customization styles",
+          "/sports/muay-thai-shorts"
+        ]
+      ]
+    },
+    {
+      "id": "between",
+      "title": "What to do when between sizes",
+      "paragraphs": [
+        "Check the body waist against the approved chart and the sample’s relaxed and stretched waistband. If other measurements point to a different size, ask the factory to review the intended fit.",
+        "Avoid automatically sizing down for a snug waist or sizing up for kicking clearance. The waistband and leg pattern should be considered separately. For team uniforms, consider a size set for the most common sizes."
+      ]
+    },
+    {
+      "id": "sample",
+      "title": "How to test fit before bulk production",
+      "paragraphs": [
+        "Try the physical sample during the intended movement, including a comfortable stance, knee lift and controlled kick. Observe where the waistband sits, whether the leg opening clears movement, and whether the garment feels comfortable.",
+        "The Midnight Navy picture illustrates the intended silhouette rather than a finished measurement. Confirm the fabric, waist recovery, seam finishing and actual dimensions before signing off.",
+        "A club can mark the approved sample with its pattern code and size, then compare the subsequent size set against the agreed grading. Request a finished garment chart from the supplier, including the waist measurement method and the applicable tolerances."
+      ],
+      "image": {
+        "src": "https://assets.tontongear.com/assets/factory/quality-control/quality-check-01.JPG",
+        "alt": "TONTON workshop garment inspection at quality-control table",
+        "caption": "Actual TONTON factory photograph showing general garment inspection; not a product-specific comparative test."
+      },
+      "links": [
+        [
+          "Midnight Navy design",
+          "/products/midnight-navy-muay-thai-shorts"
+        ]
+      ]
+    },
+    {
+      "id": "roster",
+      "title": "Build a team size breakdown",
+      "paragraphs": [
+        "Gather the number of pieces per confirmed size, separating adult and youth or different cuts when applicable. Keep a record of chart revision, fabric, artwork and approved sample."
+      ],
+      "table": {
+        "caption": "Example order recording template — blank values by design",
+        "columns": [
+          "Pattern",
+          "Chart revision",
+          "Size",
+          "Quantity"
+        ],
+        "rows": [
+          [
+            "Traditional",
+            "To confirm",
+            "To confirm",
+            "To confirm"
+          ],
+          [
+            "Retro",
+            "To confirm",
+            "To confirm",
+            "To confirm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conversion",
+      "title": "Do US, UK and EU labels match?",
+      "paragraphs": [
+        "Not reliably across brands and patterns. Use inches or centimeters consistently rather than converting a label without measurements. One inch equals 2.54 cm. Request garment tolerances and confirm the organizer’s uniform requirements for any competition order."
+      ],
+      "links": [
+        [
+          "Sample approval checklist",
+          "/blog/custom-fightwear-sample-approval-checklist"
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Do Muay Thai shorts run small?",
+      "It depends on the maker and cut. Use the exact pattern chart."
+    ],
+    [
+      "Should I size up?",
+      "Not automatically; compare measurements and test fit."
+    ],
+    [
+      "What is the best inseam?",
+      "The desired silhouette and activity determine it; confirm actual measurements."
+    ],
+    [
+      "Can a gym order mixed sizes?",
+      "Provide a confirmed quantity breakdown and ask the factory about design-specific minimums."
+    ]
+  ],
+  "related": [
+    "boxing-shorts-vs-muay-thai-shorts",
+    "mma-shorts-vs-muay-thai-shorts",
+    "custom-fightwear-sample-approval-checklist"
+  ],
+  "links": [
+    [
+      "Custom Muay Thai shorts",
+      "/sports/muay-thai-shorts"
+    ],
+    [
+      "Factory",
+      "/factory"
+    ]
+  ],
+  "sources": [
+    {
+      "label": "TONTON Muay Thai shorts",
+      "url": "https://www.tontongear.com/sports/muay-thai-shorts",
+      "note": "Published customization options."
+    },
+    {
+      "label": "Midnight Navy reference",
+      "url": "https://www.tontongear.com/products/midnight-navy-muay-thai-shorts",
+      "note": "Style reference, not numeric size chart."
+    },
+    {
+      "label": "IFMA — Muaythai rules",
+      "url": "https://muaythai.sport/about-muaythai/muaythai-rules/",
+      "note": "Official rules resource; confirm the applicable edition with the event organizer."
+    }
+  ]
+}
