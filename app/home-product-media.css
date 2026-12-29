@@ -57,3 +57,60 @@
 @media (max-width: 660px) {
   #custom-process .oem-process-step:not(:first-child) figure { aspect-ratio: .94; }
 }
+
+/* Homepage B2B capability cards — visible, crawlable content, independent of photography. */
+.tt-capabilities {
+  width: min(100% - 112px, 1660px);
+  margin: clamp(40px, 5vw, 84px) auto;
+  display: grid;
+  grid-template-columns: minmax(0, .68fr) minmax(0, 1.65fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 76px);
+}
+.tt-capabilities-intro { min-width: 0; }
+.tt-capabilities-intro .eyebrow { color: #d91f31; margin: 0 0 14px; }
+.tt-capabilities-intro h2 {
+  font-size: clamp(32px, 3.2vw, 53px);
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  color: #171717;
+  margin: 0 0 20px;
+  text-wrap: balance;
+}
+.tt-capabilities-intro > p:not(.eyebrow) {
+  font-size: 16px; line-height: 1.75; color: #454545; margin: 0 0 24px; max-width: 46ch;
+}
+.tt-capabilities-cta {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #c91e30; color: #fff; font-weight: 700;
+  padding: 14px 20px; border-radius: 4px; text-decoration: none;
+}
+.tt-capabilities-cta:hover { background: #a91425; color: #fff; }
+.tt-capabilities-grid {
+  min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 1.5vw, 24px);
+}
+.tt-capabilities-card {
+  min-width: 0; display: flex; flex-direction: column; overflow: hidden;
+  margin: 0; background: #fff; border: 1px solid #e3e3e3; border-radius: 9px;
+}
+.tt-capabilities-image { aspect-ratio: 16 / 9; overflow: hidden; background: #f0f1f2; }
+.tt-capabilities-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.tt-capabilities-image img[hidden] { display: none; }
+.tt-capabilities-card-body { display: flex; flex-direction: column; flex: 1; padding: clamp(14px, 1.45vw, 23px); }
+.tt-capabilities-card-body h3 { font-size: clamp(17px, 1.35vw, 23px); line-height: 1.25; margin: 0 0 9px; color: #171717; letter-spacing: -.015em; }
+.tt-capabilities-card-body p { font-size: 14px; line-height: 1.6; color: #454545; margin: 0 0 15px; }
+.tt-capabilities-card-body a { margin-top: auto; align-self: flex-start; color: #ba1729; font-size: 14px; font-weight: 700; text-decoration: none; }
+.tt-capabilities-card-body a:hover { text-decoration: underline; }
+.tt-capabilities a:focus-visible { outline: 2px solid #ba1729; outline-offset: 4px; }
+@media (max-width: 1050px) {
+  .tt-capabilities { width: calc(100% - 56px); grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .tt-capabilities-intro > p:not(.eyebrow) { max-width: 72ch; }
+}
+@media (max-width: 600px) {
+  .tt-capabilities { width: calc(100% - 36px); margin: 40px auto; }
+  .tt-capabilities-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .tt-capabilities-intro h2 { font-size: 34px; }
+  .tt-capabilities-card-body { padding: 17px; }
+  .tt-capabilities-card-body h3 { font-size: 20px; }
+}
