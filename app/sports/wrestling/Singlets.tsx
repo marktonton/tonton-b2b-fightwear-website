@@ -24,11 +24,18 @@ export default function Singlets(){
    <div className={s.copy}>
     <p className={s.tag}>TONTON &nbsp; / &nbsp; Teamwear manufacturing</p>
     <h1>Custom <br/>Wrestling<br/>Singlets<span>.</span></h1>
-    <p>Choose adult and youth fits, add your club crest and athlete names, then send your team quantities for a factory quote.</p>
+    <p>Custom wrestling singlets manufactured for clubs, schools, teams and private-label brands. Choose adult and youth fits, add your club crest and athlete names, then request a factory quote.</p>
     <a className={s.cta} href="#customize">Customize your singlet <span>↓</span></a>
    </div>
   </header>
-  <a href="/products/custom-black-camo-wrestling-singlet" style={{display:'flex',alignItems:'center',gap:22,padding:16,background:'#f1f3f4',color:'#122231',maxWidth:1120,margin:'24px auto',textDecoration:'none'}}><img src="https://assets.tontongear.com/assets/wrestling/TT-WS-001/front.webp" width="96" height="128" alt="Black and olive camo wrestling singlet" style={{width:96,height:128,objectFit:'contain'}}/><span><small>TT-WS-001　 /　 TEAM ORDERS</small><strong style={{display:'block',fontSize:22,lineHeight:1.2,margin:'8px 0'}}>Custom Black Camo Wrestling Singlet</strong>View sizes &amp; request a quote →</span></a>
+  <section className={s.wrap+' '+s.catalog} aria-labelledby="singlet-designs">
+    <div className={s.catalogHead}><div><p className={s.tag}>Wrestling singlet collection</p><h2 id="singlet-designs">Choose your team design</h2><p>Six artwork references for custom sublimated singlets. Change colors, logos and names; confirm the fit and fabric on your own sample before bulk production.</p></div><a className={s.line} href="/products/category/wrestling-singlets">All singlet designs →</a></div>
+    <div className={s.catalogGrid}>{[
+      ['006','stealth-black','Stealth Black'],['001','black-camo','Black Camo'],['002','blue-pink','Blue & Pink'],
+      ['003','navy-camo','Navy Camo'],['004','american-flag','American Flag'],['005','neon-monster','Neon Monster']
+    ].map(([sku,slug,name])=><a key={sku} href={'/products/custom-'+slug+'-wrestling-singlet'} className={s.catalogCard}><img src={'https://assets.tontongear.com/assets/wrestling/TT-WS-'+sku+'/front.webp'} alt={name+' TONTON custom wrestling singlet front design reference'} loading="lazy" width="360" height="480"/><div><small>TT-WS-{sku}</small><h3>{name}</h3><span>View design &amp; specifications →</span></div></a>)}</div>
+    <div className={s.orderBottom}><div><h3>Factory-direct team and wholesale orders</h3><p>Selected projects start at 10 pieces. Free artwork mockup; typical sample target 3–7 days after artwork and specifications are confirmed. Bulk production, shipping and sample charges are confirmed in your written quote.</p><p className={s.orderLinks}><a href="/blog/wrestling-singlet-size-chart">Wrestling singlet size guide</a><a href="/blog/best-wrestling-singlets-buying-guide">Singlet buying guide</a><a href="/service-support">Manufacturing services</a></p></div><a className={s.cta} href="/project-builder?product=Wrestling%20Singlets&amp;source=wrestling-collection">Get a factory quote <span>→</span></a></div>
+  </section>
   <Studio/>
   <div className={s.dark}><section className={s.wrap}>
     <p className={s.tag}>02 &nbsp; / &nbsp; Sample review</p><h2>Check the fit in motion</h2>
